@@ -8,6 +8,27 @@
   <title>Minha Garagem</title>
 </head>
 <body>
+
+<div class="intro-screen" id="introScreen" aria-modal="true" role="dialog" aria-labelledby="introTitle">
+  <div class="intro-card">
+    <div class="intro-brand"><span class="intro-mark">MG</span><span>MINHA <b>GARAGEM</b></span></div>
+    <div class="intro-visual" aria-hidden="true">
+      <div class="intro-orbit orbit-one"></div><div class="intro-orbit orbit-two"></div>
+      <svg viewBox="0 0 360 150"><path d="M35 101 L52 70 Q60 59 80 56 L117 49 L151 20 Q160 12 177 12 H245 Q259 12 269 26 L298 62 L322 72 Q333 77 336 91 L340 111 H24 L28 105 Z" fill="currentColor"/><path d="M128 52 L159 25 Q165 20 178 20 H239 Q250 20 258 31 L280 61 Z" fill="#101923" opacity=".82"/><circle cx="91" cy="109" r="22" fill="#101923" stroke="#91a0ad" stroke-width="7"/><circle cx="279" cy="109" r="22" fill="#101923" stroke="#91a0ad" stroke-width="7"/></svg>
+    </div>
+    <p class="eyebrow">BEM-VINDO À SUA GARAGEM</p>
+    <h1 id="introTitle">Seu carro.<br><em>Seu cuidado.</em></h1>
+    <p class="intro-copy">Organize seus veículos, acompanhe manutenções e tenha os gastos sempre à mão.</p>
+    <div class="intro-features">
+      <div><span>01</span><p><b>Seus veículos</b><small>Fotos, modelos, cores e detalhes</small></p></div>
+      <div><span>02</span><p><b>Manutenção em dia</b><small>Histórico de serviços e despesas</small></p></div>
+      <div><span>03</span><p><b>Seus dados com você</b><small>Backup para guardar seus registros</small></p></div>
+    </div>
+    <button class="primary intro-enter" id="enterGarageBtn">Entrar na minha garagem <span>→</span></button>
+    <label class="intro-remember"><input type="checkbox" id="dontShowIntro"> Não mostrar novamente</label>
+  </div>
+</div>
+
 <header class="topbar"><a class="brand" href="#"><span class="brand-mark">MG</span><span>MINHA <b>GARAGEM</b><small>SEU CARRO, SEU CONTROLE</small></span></a><button id="installBtn" class="install-btn" hidden>Instalar app</button></header>
 <main class="shell">
   <section class="hero"><div><p class="eyebrow">PAINEL DA GARAGEM</p><h1>Seu carro em<br><em>dia.</em></h1><p class="sub">Acompanhe veículos, manutenções e despesas em um só lugar.</p></div><div class="hero-art"><div class="orbit"></div><span>MG</span></div></section>
@@ -27,8 +48,21 @@
   <footer>MINHA GARAGEM <span>•</span> FEITO PARA CUIDAR DO QUE TE LEVA</footer>
 </main>
 <dialog id="vehicleDialog" class="dialog"><form id="vehicleForm" method="dialog"><div class="dialog-head"><div><p class="eyebrow">NOVO CADASTRO</p><h2>Adicionar veículo</h2></div><button type="button" class="close" data-close="vehicleDialog">×</button></div>
-  <div class="preview" id="vehiclePreview"><div class="preview-logo"><img id="previewLogo" alt="Logo da montadora"><span id="previewFallback">VW</span></div><div class="preview-brand" id="previewBrand">VOLKSWAGEN</div><div class="preview-model" id="previewModel">Gol</div><div class="preview-year" id="previewYear">2008</div></div>
-  <label>Montadora<select id="makeSelect" required></select></label><label>Modelo<select id="modelSelect" required></select></label>
+  <div class="preview" id="vehiclePreview">
+    <div class="preview-car-area"><img id="previewPhoto" alt="Foto do veículo" hidden><div class="car-placeholder" id="previewCarPlaceholder" aria-hidden="true"><svg viewBox="0 0 360 150"><path d="M35 101 L52 70 Q60 59 80 56 L117 49 L151 20 Q160 12 177 12 H245 Q259 12 269 26 L298 62 L322 72 Q333 77 336 91 L340 111 H24 L28 105 Z" fill="currentColor"/><path d="M128 52 L159 25 Q165 20 178 20 H239 Q250 20 258 31 L280 61 Z" fill="#101923" opacity=".82"/><circle cx="91" cy="109" r="22" fill="#101923" stroke="#91a0ad" stroke-width="7"/><circle cx="279" cy="109" r="22" fill="#101923" stroke="#91a0ad" stroke-width="7"/></svg></div><div class="preview-car-logo" id="previewCarLogo"></div></div>
+    <div class="preview-info"><div class="preview-brand" id="previewBrand">VOLKSWAGEN</div><div class="preview-model" id="previewModel">Gol</div><div class="preview-year" id="previewYear">2008</div></div>
+  </div>
+  <label>Montadora<select id="makeSelect" required></select></label>
+  <label>Modelo<select id="modelSelect" required></select></label>
+  <button type="button" class="text-action" id="addModelBtn">＋ Meu modelo não está na lista</button>
+  <label id="customModelWrap" hidden>Nome do modelo<input id="customModelInput" maxlength="50" placeholder="Digite o modelo que não está na lista"></label>
+  <label id="customMakeWrap" hidden>Nome da montadora<input id="customMakeInput" maxlength="40" placeholder="Digite a montadora"></label>
+  <label class="upload-label">Foto do carro <span class="optional">(opcional)</span><input id="photoInput" type="file" accept="image/*"><small>A foto fica salva somente neste aparelho.</small></label>
+  <fieldset class="color-field"><legend>Cor do veículo</legend><div class="color-options">
+    <label class="color-option"><input type="radio" name="carColor" value="Prata" checked><span class="color-dot silver"></span><span>Prata</span></label>
+    <label class="color-option"><input type="radio" name="carColor" value="Preto"><span class="color-dot black"></span><span>Preto</span></label>
+    <label class="color-option"><input type="radio" name="carColor" value="Branco"><span class="color-dot white"></span><span>Branco</span></label>
+  </div></fieldset>
   <div class="two-fields"><label>Ano<input id="yearInput" type="number" min="1900" max="2099" value="2008" required></label><label>Placa <span class="optional">(opcional)</span><input id="plateInput" maxlength="8" placeholder="ABC1D23"></label></div>
   <label>Quilometragem atual <span class="optional">(opcional)</span><input id="kmInput" type="number" min="0" placeholder="Ex.: 145000"></label>
   <button class="primary full" type="submit">Salvar veículo</button>
