@@ -1,0 +1,18 @@
+MINHA GARAGEM — BIBLIOTECA DE ILUSTRAÇÕES v21
+
+Ilustrações locais em WebP, organizadas por modelo.
+Os desenhos são representações gráficas conceituais, não imagens oficiais ou fotografias.
+
+Modelos incluídos:
+Volkswagen: Gol G4, Fox (usa ilustração hatch de referência), Polo, Voyage, T-Cross.
+Chevrolet: Onix, Prisma (usa referência de sedã), Cruze, Tracker.
+Fiat: Uno, Argo, Strada, Toro.
+Ford: Ka, Ranger.
+Toyota: Corolla, Hilux.
+Honda: Civic, Fit.
+Hyundai: HB20.
+BMW: Série 3 / 320i.
+Mercedes-Benz: GLA.
+
+Outros modelos continuam funcionando com a ilustração vetorial genérica já existente.
+As imagens são carregadas localmente e sob demanda pelo navegador.

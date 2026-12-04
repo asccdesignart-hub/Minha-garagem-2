@@ -32,7 +32,22 @@ function logoMarkup(make,cls='car-logo'){
   return `<div class="${cls}">${url?`<img src="${url}" alt="Símbolo ${make}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">`:''}<span class="fallback" style="display:${url?'none':'grid'}">${abbr}</span></div>`;
 }
 function carColorHex(color){return ({Prata:'#aeb8c0',Preto:'#343941',Branco:'#e7e9e8'})[color]||'#aeb8c0'}
+const VEHICLE_ART={
+ 'Volkswagen|Gol':'volkswagen-gol-g4','Volkswagen|Fox':'volkswagen-gol-g4','Volkswagen|Polo':'volkswagen-polo','Volkswagen|Voyage':'volkswagen-voyage','Volkswagen|T-Cross':'volkswagen-t-cross',
+ 'Chevrolet|Onix':'chevrolet-onix','Chevrolet|Prisma':'chevrolet-cruze','Chevrolet|Cruze':'chevrolet-cruze','Chevrolet|Tracker':'chevrolet-tracker',
+ 'Fiat|Uno':'fiat-uno','Fiat|Argo':'fiat-argo','Fiat|Strada':'fiat-strada','Fiat|Toro':'fiat-toro',
+ 'Ford|Ka':'ford-ka','Ford|Ranger':'ford-ranger',
+ 'Toyota|Corolla':'toyota-corolla','Toyota|Hilux':'toyota-hilux',
+ 'Honda|Civic':'honda-civic','Honda|Fit':'honda-fit',
+ 'Hyundai|HB20':'hyundai-hb20','BMW|Série 3':'bmw-serie-3','BMW|320i':'bmw-serie-3','Mercedes-Benz|GLA':'mercedes-gla'
+};
+function vehicleArtMarkup(make,model){
+  const key=Object.keys(VEHICLE_ART).find(k=>k.toLowerCase()===`${make}|${model}`.toLowerCase());
+  if(!key)return '';
+  return `<div class="car-placeholder-card car-art"><img class="car-illustration-img" src="./vehicles/${VEHICLE_ART[key]}.webp" alt="Ilustração de ${esc(make+' '+model)}" loading="lazy"></div>`;
+}
 function carPlaceholder(color,make='',model=''){
+  const art=vehicleArtMarkup(make,model);if(art)return art;
   const paint=carColorHex(color);
   const key=String(model||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
   let body='',glass='',details='',wheels=[88,278],category='hatch';
