@@ -20,3 +20,7 @@ RECURSOS:
 
 ATUALIZAÇÃO PARA INSTALAÇÃO:
 Esta versão inclui ícones 192x192 e 512x512 no manifesto para melhorar o reconhecimento como PWA instalável pelo Chrome Android.
+
+
+LOGOTIPOS DAS MONTADORAS
+Os cartões exibem logotipos reais em SVG fornecidos pelo Simple Icons via internet. É necessário estar conectado para carregar esses logotipos; sem conexão, aparece uma identificação abreviada da montadora.
