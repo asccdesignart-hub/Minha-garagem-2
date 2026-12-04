@@ -1,13 +1,9 @@
-MINHA GARAGEM — VERSÃO 10
+MINHA GARAGEM — VERSÃO 12
 
-Nova organização:
-- Aba Manutenções dividida em duas áreas: Manutenções e Aprimoramentos.
-- Manutenções: revisões, trocas, reparos e serviços.
-- Aprimoramentos: estética, peças, acessórios, conforto, tecnologia, desempenho, segurança e outros.
-- Cada registro guarda veículo, descrição, data, valor e observações.
-- Manutenção também permite quilometragem; aprimoramentos usam categoria.
-- Registros antigos são mantidos como Manutenções automaticamente.
-- Backup e dados anteriores preservados; aprimoramentos passam a ser incluídos no mesmo backup e total de gastos.
+Ajuste visual:
+- Removido o texto da cor (ex.: Preto, Branco, Prata) dos cartões dos veículos.
+- A cor continua sendo usada na ilustração vetorial do carro.
+- O restante da versão 11 foi preservado, incluindo os desenhos vetoriais e as abas Manutenções/Aprimoramentos.
 
-Para atualizar: exporte um backup pelo app, extraia o ZIP e substitua os arquivos no GitHub Pages. Mantenha as pastas icons/ e logos/.
-Cache atualizado para v10.
+Para atualizar: faça backup dos dados, extraia o ZIP e substitua os arquivos da raiz no GitHub Pages. Mantenha as pastas icons/ e logos/.
+Cache atualizado para v12.

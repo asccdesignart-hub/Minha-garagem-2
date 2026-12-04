@@ -129,3 +129,16 @@
 .maintenance-item small{display:block;line-height:1.5}
 #upgradeCategoryWrap[hidden],#maintenanceKmWrap[hidden]{display:none}
 @media(max-width:420px){.record-tab{font-size:12px;padding:7px 5px}}
+
+/* v11 — vetores com silhuetas e detalhes próprios por carroceria */
+.vehicle-card .car-placeholder-card{height:112px;margin:3px 0 0;display:flex;align-items:center;justify-content:center;background:transparent}
+.vehicle-card .car-placeholder-card svg{width:100%;height:100%;max-width:300px;overflow:visible;filter:drop-shadow(0 7px 7px #0006)}
+.vehicle-card .car-placeholder-card.pickup svg{max-width:310px}
+.vehicle-card .car-placeholder-card.suv svg{max-width:300px}
+.vehicle-card .car-placeholder-card.sedan svg{max-width:300px}
+.vehicle-card .car-placeholder-card.hatch svg{max-width:290px}
+.vehicle-card .car-placeholder-card path{vector-effect:non-scaling-stroke}
+@media(max-width:620px){.vehicle-card .car-placeholder-card{height:104px}.vehicle-card .car-placeholder-card svg{max-width:270px}}
+
+/* v12 — a cor aparece apenas na ilustração, não como texto no cartão */
+.vehicle-card .car-color-label{display:none!important}

@@ -34,33 +34,55 @@ function logoMarkup(make,cls='car-logo'){
 function carColorHex(color){return ({Prata:'#aeb8c0',Preto:'#343941',Branco:'#e7e9e8'})[color]||'#aeb8c0'}
 function carPlaceholder(color,make='',model=''){
   const paint=carColorHex(color);
-  const key=String(model||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
-  let body,glass,front='M322 104 Q340 108 342 123 L344 132 H18 L22 117 Q25 108 42 104 Z';
+  const key=String(model||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
+  let body='',glass='',details='',wheels=[88,278],category='hatch';
   if(make==='Volkswagen' && key.includes('gol')){
-    // Gol G4: hatch curto, teto mais reto e traseira vertical.
-    body='M34 105 L43 78 Q48 69 68 66 L111 61 L130 34 Q136 26 151 25 L232 25 Q247 26 257 41 L282 68 L318 78 Q331 82 336 101 L340 128 H23 L27 114 Q29 108 34 105 Z';
-    glass='M119 61 L139 35 Q144 31 154 31 H226 Q237 32 245 44 L263 67 Z';
+    // Proporções do Gol G4: teto alto e quase reto, coluna traseira vertical, balanços curtos.
+    body='M27 113 L35 86 Q39 77 55 73 L101 67 L119 42 Q126 32 143 30 L224 30 Q242 31 253 48 L274 72 L314 82 Q331 87 336 108 L339 132 L22 132 Z';
+    glass='M112 66 L131 39 Q136 35 146 35 H219 Q234 36 243 51 L257 68 Z';
+    details='<path d="M143 35 L140 66 M207 36 L213 68 M264 74 L264 112 M110 70 L106 111" class="car-detail"/><path d="M27 113 L48 111 M309 111 L337 114" class="car-light"/><path d="M148 120 H251" class="car-trim"/>';
+    wheels=[85,277];category='hatch';
   }else if(make==='Chevrolet' && key.includes('onix')){
-    // Onix moderno: capô baixo, para-brisa inclinado e linha de teto fluida.
-    body='M30 108 Q39 91 58 85 L105 75 L137 43 Q148 31 169 30 L220 32 Q242 34 254 53 L278 78 L321 88 Q336 92 340 111 L343 130 H18 L22 116 Q24 110 30 108 Z';
-    glass='M116 73 L145 43 Q152 37 169 37 L215 39 Q231 40 241 56 L258 76 Z';
+    // Onix: capô baixo e comprido, para-brisa bem inclinado e traseira arredondada.
+    body='M24 114 Q31 94 48 87 L92 79 L130 45 Q143 34 163 32 L222 35 Q244 38 259 58 L281 82 L319 91 Q335 96 339 114 L341 132 H20 Z';
+    glass='M105 77 L139 48 Q149 39 166 38 L216 41 Q235 43 247 62 L260 79 Z';
+    details='<path d="M160 39 L154 78 M216 42 L225 82 M270 84 L269 115 M99 82 L95 115" class="car-detail"/><path d="M25 111 L53 107 M312 108 L338 115" class="car-light"/><path d="M151 121 H252" class="car-trim"/>';
+    wheels=[83,278];category='hatch';
   }else if(/s10|ranger|hilux|strada|montana|toro|frontier|l200|saveiro|courier/.test(key)){
-    body='M25 99 L45 78 H171 L193 55 H250 L275 81 L320 88 Q337 91 341 109 L344 130 H18 L21 112 Z';
-    glass='M181 77 L201 61 H243 L260 79 Z';
-  }else if(/t-cross|nivus|tiguan|tracker|creta|hr-v|cr-v|renegade|compass|duster|kicks|sw4|rav4|suv|tiggo|eclipse|outlander|pajero|commander|wrangler/.test(key)){
-    body='M28 105 L43 75 Q50 65 72 64 H117 L143 35 Q150 27 166 27 H243 Q260 28 270 45 L291 72 L324 82 Q338 87 341 108 L344 130 H18 L21 115 Z';
-    glass='M125 63 L151 37 Q156 33 168 33 H238 Q251 34 259 49 L271 65 Z';
-  }else if(/corolla|civic|cruze|fusion|jetta|virtus|prisma|versa|sentra|flu ence|azera|classe|a[3456]/.test(key)){
-    body='M27 107 L43 82 Q51 73 75 70 L126 63 L157 39 Q166 31 184 31 H244 Q259 32 271 48 L293 76 L325 85 Q338 89 341 108 L344 130 H18 L21 115 Z';
-    glass='M137 61 L165 39 Q171 35 184 35 H239 Q251 36 261 51 L273 66 Z';
+    category='pickup';wheels=[91,278];
+    body='M22 112 L35 91 H155 L179 62 H255 L278 87 L319 94 Q337 98 340 116 L342 132 H19 Z';
+    glass='M187 86 L201 68 H248 L265 86 Z';
+    details='<path d="M158 63 V111 M181 91 H268 M277 89 V113" class="car-detail"/><path d="M24 111 H48 M312 112 H339" class="car-light"/><path d="M30 94 H151" class="car-trim"/>';
+  }else if(/t-cross|nivus|tiguan|tracker|creta|hr-v|cr-v|renegade|compass|duster|kicks|sw4|rav4|tiggo|eclipse|outlander|pajero|commander|wrangler|jimny|vitara|s-cross/.test(key)){
+    category='suv';wheels=[88,278];
+    body='M24 112 L36 80 Q42 69 62 67 H111 L137 39 Q145 30 163 29 H239 Q258 30 270 49 L291 77 L322 87 Q338 92 341 113 L343 132 H19 Z';
+    glass='M120 65 L145 39 Q151 34 166 34 H235 Q250 35 261 53 L272 68 Z';
+    details='<path d="M143 36 L140 67 M207 34 L213 68 M280 78 L280 113 M115 68 L111 112" class="car-detail"/><path d="M25 108 L49 105 M313 108 L339 114" class="car-light"/><path d="M38 82 H111" class="car-trim"/>';
+  }else if(/corolla|civic|cruze|fusion|jetta|virtus|prisma|versa|sentra|flu ence|azera|classe|a[3456]|logan|siena|grand siena/.test(key)){
+    category='sedan';wheels=[87,280];
+    body='M23 113 L36 89 Q43 79 66 76 L122 68 L160 42 Q170 35 190 35 H246 Q264 36 276 54 L294 81 L323 90 Q338 95 341 114 L343 132 H19 Z';
+    glass='M134 66 L166 44 Q173 40 190 40 H240 Q254 41 266 58 L276 72 Z';
+    details='<path d="M163 42 L158 70 M218 40 L224 74 M283 82 L283 114 M122 70 L117 114" class="car-detail"/><path d="M24 110 L50 107 M314 108 L339 114" class="car-light"/><path d="M158 121 H264" class="car-trim"/>';
   }else{
-    // Hatchback compacto neutro para os demais modelos.
-    body='M31 106 L45 78 Q52 68 73 65 L117 60 L145 34 Q153 27 169 27 H235 Q251 28 263 46 L286 72 L322 82 Q337 87 341 107 L344 130 H18 L22 115 Z';
-    glass='M126 60 L151 36 Q157 32 170 32 H231 Q244 33 253 48 L270 67 Z';
+    category='hatch';wheels=[87,278];
+    body='M24 113 L36 83 Q42 72 63 69 L111 64 L140 38 Q149 30 166 30 H234 Q253 31 265 50 L285 77 L322 87 Q338 92 341 113 L343 132 H19 Z';
+    glass='M122 63 L149 39 Q155 35 168 35 H229 Q244 36 255 53 L269 70 Z';
+    details='<path d="M151 36 L146 66 M210 35 L217 71 M277 79 L277 114 M115 67 L111 114" class="car-detail"/><path d="M25 109 L50 106 M313 108 L339 114" class="car-light"/><path d="M153 121 H254" class="car-trim"/>';
   }
-  return `<div class="car-placeholder-card" style="--vehicle-color:${paint}"><svg viewBox="0 0 360 155" role="img" aria-label="Ilustração simplificada de ${esc(make+' '+model)}" xmlns="http://www.w3.org/2000/svg"><ellipse cx="180" cy="132" rx="145" ry="9" fill="#000" opacity=".18"/><path d="${body}" fill="var(--vehicle-color)" stroke="#ffffff" stroke-opacity=".18" stroke-width="2"/><path d="${glass}" fill="#172431" stroke="#b9c7d1" stroke-opacity=".28" stroke-width="2"/><path d="M28 112 H332" stroke="#ffffff" stroke-opacity=".16" stroke-width="2"/><path d="M44 91 L70 88 M292 89 L319 96" stroke="#f5c66d" stroke-width="4" stroke-linecap="round" opacity=".8"/><circle cx="88" cy="128" r="24" fill="#111923" stroke="#83909b" stroke-width="6"/><circle cx="88" cy="128" r="10" fill="#c1c9ce"/><circle cx="278" cy="128" r="24" fill="#111923" stroke="#83909b" stroke-width="6"/><circle cx="278" cy="128" r="10" fill="#c1c9ce"/></svg></div>`;
+  const [wx1,wx2]=wheels;
+  return `<div class="car-placeholder-card ${category}" style="--vehicle-color:${paint}">
+  <svg viewBox="0 0 360 158" role="img" aria-label="Desenho vetorial de ${esc(make+' '+model)}" xmlns="http://www.w3.org/2000/svg">
+    <defs><linearGradient id="body-${category}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset=".42" stop-color="var(--vehicle-color)"/><stop offset="1" stop-color="#090f16" stop-opacity=".28"/></linearGradient></defs>
+    <ellipse cx="180" cy="139" rx="151" ry="8" fill="#000" opacity=".24"/>
+    <path d="${body}" fill="url(#body-${category})" stroke="#dce5eb" stroke-opacity=".45" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="${glass}" fill="#172b3a" stroke="#aebdc8" stroke-opacity=".68" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="${details.replaceAll('class="car-detail"','fill="none" stroke="#101820" stroke-opacity=".55" stroke-width="1.7"').replaceAll('class="car-light"','fill="none" stroke="#f2c36b" stroke-width="3.5" stroke-linecap="round"').replaceAll('class="car-trim"','fill="none" stroke="#e8edf0" stroke-opacity=".22" stroke-width="2"') }"/>
+    <path d="M22 131 H340" stroke="#101820" stroke-width="2" opacity=".65"/>
+    <g><circle cx="${wx1}" cy="129" r="24" fill="#0c1219" stroke="#8998a4" stroke-width="5"/><circle cx="${wx1}" cy="129" r="12" fill="#b8c3ca"/><circle cx="${wx1}" cy="129" r="5" fill="#596875"/></g>
+    <g><circle cx="${wx2}" cy="129" r="24" fill="#0c1219" stroke="#8998a4" stroke-width="5"/><circle cx="${wx2}" cy="129" r="12" fill="#b8c3ca"/><circle cx="${wx2}" cy="129" r="5" fill="#596875"/></g>
+  </svg></div>`;
 }
-function render(){ $('#vehicleCount').textContent=vehicles.length;$('#maintenanceCount').textContent=maintenance.length;$('#totalSpent').textContent=money(maintenance.reduce((a,m)=>a+Number(m.cost||0),0));$('#maintenanceOnlyCount').textContent=maintenance.filter(m=>(m.kind||'maintenance')==='maintenance').length;$('#upgradeCount').textContent=maintenance.filter(m=>m.kind==='upgrade').length;$('#emptyGarage').hidden=vehicles.length>0;$('#vehicleGrid').innerHTML=vehicles.map(v=>`<article class="vehicle-card" data-id="${v.id}"><div class="car-top"><div class="car-brand">${esc(v.make)}</div>${logoMarkup(v.make,'car-logo')}</div><div class="car-model">${esc(v.model)}</div><div class="car-year">${esc(v.year)}</div>${v.photo?`<img class="car-photo" src="${v.photo}" alt="Foto do ${esc(v.make+' '+v.model)}">`:carPlaceholder(v.color,v.make,v.model)}<div class="car-color-label">${esc(v.color||'Prata')}</div><div class="car-meta"><span>${v.plate?esc(v.plate):'SEM PLACA'}</span><span>${v.km?Number(v.km).toLocaleString('pt-BR')+' KM':'KM NÃO INFORMADA'}</span></div></article>`).join('');const filteredRecords=maintenance.filter(m=>(m.kind||'maintenance')===activeRecordTab).slice().reverse();$('#emptyMaintenance').hidden=filteredRecords.length>0;$('#recordHint').textContent=activeRecordTab==='maintenance'?'Acompanhe o que precisa de revisão, troca ou reparo.':'Planeje melhorias de estética, peças, acessórios e conforto.';$('#maintenanceList').innerHTML=filteredRecords.map(m=>{let v=vehicles.find(x=>x.id===m.vehicleId);const meta=[v?esc(v.make+' '+v.model):'Veículo removido',dateBR(m.date),m.category?esc(m.category):'',m.km?Number(m.km).toLocaleString('pt-BR')+' km':''].filter(Boolean).join(' · ');return `<article class="maintenance-item"><div><b>${esc(m.service)}</b><small>${meta}</small></div><strong>${money(m.cost||0)}</strong></article>`}).join('')}
+function render(){ $('#vehicleCount').textContent=vehicles.length;$('#maintenanceCount').textContent=maintenance.length;$('#totalSpent').textContent=money(maintenance.reduce((a,m)=>a+Number(m.cost||0),0));$('#maintenanceOnlyCount').textContent=maintenance.filter(m=>(m.kind||'maintenance')==='maintenance').length;$('#upgradeCount').textContent=maintenance.filter(m=>m.kind==='upgrade').length;$('#emptyGarage').hidden=vehicles.length>0;$('#vehicleGrid').innerHTML=vehicles.map(v=>`<article class="vehicle-card" data-id="${v.id}"><div class="car-top"><div class="car-brand">${esc(v.make)}</div>${logoMarkup(v.make,'car-logo')}</div><div class="car-model">${esc(v.model)}</div><div class="car-year">${esc(v.year)}</div>${v.photo?`<img class="car-photo" src="${v.photo}" alt="Foto do ${esc(v.make+' '+v.model)}">`:carPlaceholder(v.color,v.make,v.model)}<div class="car-meta"><span>${v.plate?esc(v.plate):'SEM PLACA'}</span><span>${v.km?Number(v.km).toLocaleString('pt-BR')+' KM':'KM NÃO INFORMADA'}</span></div></article>`).join('');const filteredRecords=maintenance.filter(m=>(m.kind||'maintenance')===activeRecordTab).slice().reverse();$('#emptyMaintenance').hidden=filteredRecords.length>0;$('#recordHint').textContent=activeRecordTab==='maintenance'?'Acompanhe o que precisa de revisão, troca ou reparo.':'Planeje melhorias de estética, peças, acessórios e conforto.';$('#maintenanceList').innerHTML=filteredRecords.map(m=>{let v=vehicles.find(x=>x.id===m.vehicleId);const meta=[v?esc(v.make+' '+v.model):'Veículo removido',dateBR(m.date),m.category?esc(m.category):'',m.km?Number(m.km).toLocaleString('pt-BR')+' km':''].filter(Boolean).join(' · ');return `<article class="maintenance-item"><div><b>${esc(m.service)}</b><small>${meta}</small></div><strong>${money(m.cost||0)}</strong></article>`}).join('')}
 function money(n){return Number(n||0).toLocaleString('pt-BR',{style:'currency',currency:'BRL'})}function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}function dateBR(s){if(!s)return '';return new Date(s+'T12:00:00').toLocaleDateString('pt-BR')}
 let selectedPhoto='';
 function selectedColor(){return document.querySelector('input[name="carColor"]:checked')?.value||'Prata'}
