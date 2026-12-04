@@ -96,3 +96,36 @@
  .vehicle-card .car-watermark{right:8px;top:42px;width:82px;height:82px}
  .vehicle-card .car-model{max-width:68%;font-size:20px}
 }
+
+/* v9 — ilustração do veículo em destaque e logo discreto */
+.vehicle-card{min-height:226px}
+.vehicle-card .car-top{display:flex;align-items:center;justify-content:space-between;min-height:38px;position:relative;z-index:3}
+.vehicle-card .car-top .car-logo{display:grid!important;width:34px;height:34px;padding:3px!important;background:transparent!important;border:0!important;border-radius:0!important;opacity:.9}
+.vehicle-card .car-top .car-logo img{width:100%;height:100%;object-fit:contain;filter:grayscale(1) brightness(0) invert(1)!important;opacity:.88}
+.vehicle-card .car-top .car-logo .fallback{display:none!important}
+.vehicle-card .car-watermark{display:none!important}
+.vehicle-card .car-model{margin-top:7px;max-width:100%;font-size:23px}
+.vehicle-card .car-year{margin-bottom:0}
+.vehicle-card .car-placeholder-card{width:100%;height:102px;margin:3px 0 0;display:flex;align-items:center;justify-content:center;position:relative;z-index:1;background:transparent}
+.vehicle-card .car-placeholder-card svg{width:100%;height:100%;max-width:290px;filter:drop-shadow(0 7px 8px #0005)}
+.vehicle-card .car-photo{width:100%;height:102px;object-fit:contain;object-position:center;margin:3px 0 0;position:relative;z-index:1}
+.vehicle-card .car-color-label{position:relative;z-index:2;margin-top:0}
+.preview-car-logo{width:42px;height:42px;opacity:.9}
+@media(max-width:620px){
+ .vehicle-card{min-height:220px}
+ .vehicle-card .car-top .car-logo{width:30px;height:30px}
+ .vehicle-card .car-model{font-size:21px}
+ .vehicle-card .car-placeholder-card,.vehicle-card .car-photo{height:92px}
+}
+
+/* v10 — separação entre manutenção e aprimoramentos */
+.record-tabs{display:flex;gap:9px;padding:5px;background:#17232f;border:1px solid var(--line);border-radius:13px;margin:18px 0 10px}
+.record-tab{flex:1;min-height:44px;border:1px solid transparent;border-radius:9px;background:transparent;color:var(--muted);font:600 13px inherit;cursor:pointer;padding:8px 10px}
+.record-tab span{display:inline-grid;place-items:center;min-width:22px;height:22px;margin-left:5px;padding:0 5px;border-radius:20px;background:#263543;color:#b8c4cd;font:11px 'DM Mono'}
+.record-tab.active{background:#263543;border-color:#405263;color:var(--text)}
+.record-tab.active span{background:var(--accent);color:#17202a}
+.record-hint{margin:0 2px 15px;color:var(--muted);font-size:12px}
+.maintenance-item{align-items:center}
+.maintenance-item small{display:block;line-height:1.5}
+#upgradeCategoryWrap[hidden],#maintenanceKmWrap[hidden]{display:none}
+@media(max-width:420px){.record-tab{font-size:12px;padding:7px 5px}}
