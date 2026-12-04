@@ -1,4 +1,4 @@
-const CACHE='minha-garagem-v13';
+const CACHE='minha-garagem-v14';
 const LOGOS=['volkswagen','chevrolet','fiat','ford','honda','toyota','hyundai','jeep','nissan','renault','bmw','mercedes','audi','mitsubishi','peugeot','citroen','byd','kia','chery','suzuki'];
 const CORE=['./','./index.html','./styles.css','./app.js','./manifest.json','./icons/icon-192.png','./icons/icon-512.png',...LOGOS.map(x=>`./logos/${x}.svg`)];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE))));

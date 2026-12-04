@@ -165,3 +165,9 @@
 .detail-actions-records button{min-height:44px;font-size:11px;padding:10px 8px}
 .detail-delete{width:100%;margin-top:10px}
 @media(max-width:620px){.vehicle-card{min-height:225px;padding:14px 11px 12px}.vehicle-card .vehicle-card-logo{height:82px}.vehicle-card .vehicle-card-logo .car-logo{max-width:150px}.vehicle-card .car-model{font-size:20px}.detail-brand-logo{height:92px}}
+
+/* v14 — fabricante discreta no topo e logotipo proporcional */
+.vehicle-card .car-brand-label{position:relative;z-index:2;width:100%;text-align:center;color:var(--muted);font:500 8px 'DM Mono';letter-spacing:1.5px;text-transform:uppercase;line-height:1.2;margin-bottom:5px}
+.vehicle-card .vehicle-card-logo{height:66px!important;margin:0 auto}
+.vehicle-card .vehicle-card-logo .car-logo{max-width:125px!important;padding:3px!important}
+@media(max-width:620px){.vehicle-card .vehicle-card-logo{height:58px!important}.vehicle-card .vehicle-card-logo .car-logo{max-width:112px!important}.vehicle-card .car-brand-label{font-size:7px;margin-bottom:4px}}
