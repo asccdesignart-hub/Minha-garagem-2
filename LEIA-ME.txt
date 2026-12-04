@@ -1,9 +1,15 @@
-MINHA GARAGEM — VERSÃO 12
+MINHA GARAGEM — VERSÃO 11
 
-Ajuste visual:
-- Removido o texto da cor (ex.: Preto, Branco, Prata) dos cartões dos veículos.
-- A cor continua sendo usada na ilustração vetorial do carro.
-- O restante da versão 11 foi preservado, incluindo os desenhos vetoriais e as abas Manutenções/Aprimoramentos.
+Correção das ilustrações:
+- Desenho vetorial mais trabalhado, com contornos, vidros, rodas, faróis, linhas de portas e detalhes de carroceria.
+- Gol G4: hatch com teto mais reto, traseira vertical e balanços curtos.
+- Onix: hatch mais baixo, para-brisa inclinado e traseira arredondada.
+- SUVs, sedãs, picapes e outros hatches recebem silhuetas próprias por categoria.
+- A cor escolhida no cadastro é aplicada ao desenho.
+- Fotos pessoais continuam substituindo a ilustração quando cadastradas.
 
-Para atualizar: faça backup dos dados, extraia o ZIP e substitua os arquivos da raiz no GitHub Pages. Mantenha as pastas icons/ e logos/.
-Cache atualizado para v12.
+Nota: são ilustrações estilizadas aproximadas, não desenhos técnicos ou imagens oficiais exatas de cada versão/modelo.
+
+A divisão Manutenções/Aprimoramentos da v10 foi preservada.
+Para atualizar: faça backup dos dados, extraia o ZIP e substitua os arquivos da raiz no GitHub Pages. Mantenha icons/ e logos/.
+Cache atualizado para v11.
