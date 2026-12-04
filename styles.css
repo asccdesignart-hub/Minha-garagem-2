@@ -142,3 +142,26 @@
 
 /* v12 — a cor aparece apenas na ilustração, não como texto no cartão */
 .vehicle-card .car-color-label{display:none!important}
+
+
+/* v13 — cards sem ilustração, logotipo central e detalhes completos */
+.vehicle-card{min-height:238px;display:flex;flex-direction:column;align-items:center;text-align:center;padding:18px 16px 14px}
+.vehicle-card:after{display:none}
+.vehicle-card .vehicle-card-logo{width:100%;height:92px;display:grid;place-items:center;position:relative;z-index:1}
+.vehicle-card .vehicle-card-logo .car-logo{width:100%;height:100%;max-width:180px;background:transparent!important;border:0!important;border-radius:0!important;padding:8px!important;display:grid;place-items:center}
+.vehicle-card .vehicle-card-logo .car-logo img{width:100%;height:100%;object-fit:contain;filter:grayscale(1) brightness(0) invert(1)!important;opacity:.96}
+.vehicle-card .vehicle-card-logo .car-logo .fallback{display:grid!important;place-items:center;color:var(--text);font:800 30px 'DM Mono';background:transparent}
+.vehicle-card .car-model{margin:7px 0 1px;max-width:100%;font-size:23px;line-height:1.12}
+.vehicle-card .car-year{color:var(--accent2);font:600 13px 'DM Mono'}
+.vehicle-card .car-color-label{position:static!important;display:inline-flex!important;margin-top:8px;padding:4px 9px;border:1px solid #ffffff20;border-radius:20px;color:var(--muted);font:9px 'DM Mono';}
+.vehicle-card .car-meta{width:100%;justify-content:space-between;margin-top:auto;padding-top:11px;font-size:9px}
+.detail-brand{display:flex;flex-direction:column;align-items:center;text-align:center;gap:5px;margin:12px 0 22px}
+.detail-brand-logo{width:100%;height:104px;max-width:190px;display:grid;place-items:center;background:transparent!important;border:0!important;padding:8px!important}
+.detail-brand-logo img{width:100%;height:100%;object-fit:contain;filter:grayscale(1) brightness(0) invert(1)!important;opacity:1}
+.detail-brand-logo .fallback{display:grid!important;place-items:center;color:var(--text);font:800 32px 'DM Mono';background:transparent}
+.detail-brand h2{font-size:26px;margin:0}
+.detail-brand p{color:var(--accent2);font:11px 'DM Mono';margin:0}
+.detail-actions-records{display:grid;grid-template-columns:1fr 1fr;margin-top:20px}
+.detail-actions-records button{min-height:44px;font-size:11px;padding:10px 8px}
+.detail-delete{width:100%;margin-top:10px}
+@media(max-width:620px){.vehicle-card{min-height:225px;padding:14px 11px 12px}.vehicle-card .vehicle-card-logo{height:82px}.vehicle-card .vehicle-card-logo .car-logo{max-width:150px}.vehicle-card .car-model{font-size:20px}.detail-brand-logo{height:92px}}
