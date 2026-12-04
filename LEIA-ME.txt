@@ -1,26 +1,15 @@
-MINHA GARAGEM — VERSÃO MOBILE (PWA)
+MINHA GARAGEM — PACOTE COMPLETO
 
-COMO TESTAR:
-- Para uso como aplicativo instalável, publique esta pasta em um serviço de hospedagem HTTPS (ex.: GitHub Pages ou Netlify).
-- Abra o endereço pelo Chrome no Android.
-- Use o menu do Chrome > "Adicionar à tela inicial" ou "Instalar app".
-- O service worker permite abrir a aplicação offline depois do primeiro carregamento.
+Arquivos:
+- index.html, styles.css, app.js, manifest.json e sw.js na raiz do repositório.
+- icons/: ícones do aplicativo (192 e 512 px).
+- logos/: símbolos vetoriais locais das montadoras usados nos cartões e na prévia do cadastro.
 
 IMPORTANTE:
-- Esta é uma PWA (aplicação web instalável), não um APK Android nativo.
-- Os dados ficam no armazenamento local do navegador/aplicativo. Faça backup em Configurações.
-- Se limpar os dados do navegador ou desinstalar sem exportar backup, os registros locais podem ser perdidos.
+1. Envie o CONTEÚDO desta pasta para a raiz do repositório GitHub Pages, preservando as pastas icons e logos.
+2. Não envie o ZIP como um único arquivo.
+3. O app usa armazenamento local do navegador. Exporte um backup antes de substituir a versão publicada.
+4. Os símbolos das montadoras estão incluídos localmente; não dependem de CDN ou internet para aparecer.
+5. Os símbolos vetoriais são representações gráficas simplificadas para identificação visual, não arquivos oficiais de marca.
 
-RECURSOS:
-- Cadastro e edição simples de veículos
-- Cadastro de manutenções, status e despesas
-- Histórico por veículo e geral
-- Resumo de gastos e pendências
-- Exportação/importação de backup JSON
-
-ATUALIZAÇÃO PARA INSTALAÇÃO:
-Esta versão inclui ícones 192x192 e 512x512 no manifesto para melhorar o reconhecimento como PWA instalável pelo Chrome Android.
-
-
-LOGOTIPOS DAS MONTADORAS
-Os cartões exibem logotipos reais em SVG fornecidos pelo Simple Icons via internet. É necessário estar conectado para carregar esses logotipos; sem conexão, aparece uma identificação abreviada da montadora.
+Cartão: símbolo da montadora + nome da montadora em tamanho pequeno; modelo em destaque; ano abaixo.
