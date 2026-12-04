@@ -1,23 +1,24 @@
-MINHA GARAGEM — VERSÃO 7
+MINHA GARAGEM — VERSÃO 8 (CORREÇÃO DA UI)
+
+Correções:
+- Reorganizei o cartão do veículo: montadora pequena no alto à esquerda, modelo e ano abaixo.
+- Símbolo da montadora maior à direita, sem caixa branca nem filtro monocromático.
+- Corrigi o slug da Mercedes-Benz para mercedes-benz.svg.
+- Corrigi o fallback: se um SVG remoto não carregar, aparecem as iniciais da marca.
+- Ajustei também a prévia do cadastro para usar a mesma apresentação.
+
+Logos:
+- Usa os arquivos SVG do repositório https://github.com/diegojasso/car-logos-SVG/tree/main/logos
+- Os logos são carregados por jsDelivr, então precisam de internet para aparecer no primeiro carregamento.
+- Esta versão não inclui os SVGs localmente; o restante do app continua funcionando offline conforme o cache do PWA.
 
 Atualização:
-- Cartões com símbolo grande à direita, sem caixa ou fundo branco.
-- Modelo e ano em destaque à esquerda.
-- Usa os SVGs da coleção diegojasso/car-logos-SVG para as 15 marcas presentes nela.
-- Renault, Citroën, Peugeot, Chery e Suzuki ficam com iniciais, pois não estão nessa coleção.
-- A tela de boas-vindas e os recursos anteriores foram preservados.
+1. Faça backup dos dados no aplicativo.
+2. Extraia o ZIP.
+3. Substitua no GitHub Pages os arquivos index.html, app.js, styles.css, manifest.json e sw.js.
+4. Mantenha também a pasta icons/ e os arquivos de ícone.
+5. Atualize a página. O cache agora é v8.
 
-IMPORTANTE SOBRE OS LOGOS:
-Os SVGs são carregados do CDN do GitHub (jsDelivr). Portanto, precisam de internet para aparecer e não ficam disponíveis offline no primeiro carregamento. Os dados dos veículos continuam salvos localmente no navegador.
-
-Para atualizar:
-1. Faça backup dos dados pelo próprio app.
-2. Extraia este ZIP.
-3. Envie/substitua os arquivos na raiz do repositório do GitHub Pages.
-4. Mantenha as pastas icons/ e os arquivos index.html, app.js, styles.css, manifest.json e sw.js.
-5. Atualize a página. O cache foi alterado para v7.
-
-Fonte dos SVGs:
-https://github.com/diegojasso/car-logos-SVG/tree/main/logos
-
-Os logotipos são marcas registradas de seus respectivos proprietários.
+Fonte dos SVGs e créditos:
+https://github.com/diegojasso/car-logos-SVG
+Os logotipos pertencem aos respectivos titulares das marcas.
