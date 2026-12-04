@@ -1,0 +1,22 @@
+MINHA GARAGEM — VERSÃO MOBILE (PWA)
+
+COMO TESTAR:
+- Para uso como aplicativo instalável, publique esta pasta em um serviço de hospedagem HTTPS (ex.: GitHub Pages ou Netlify).
+- Abra o endereço pelo Chrome no Android.
+- Use o menu do Chrome > "Adicionar à tela inicial" ou "Instalar app".
+- O service worker permite abrir a aplicação offline depois do primeiro carregamento.
+
+IMPORTANTE:
+- Esta é uma PWA (aplicação web instalável), não um APK Android nativo.
+- Os dados ficam no armazenamento local do navegador/aplicativo. Faça backup em Configurações.
+- Se limpar os dados do navegador ou desinstalar sem exportar backup, os registros locais podem ser perdidos.
+
+RECURSOS:
+- Cadastro e edição simples de veículos
+- Cadastro de manutenções, status e despesas
+- Histórico por veículo e geral
+- Resumo de gastos e pendências
+- Exportação/importação de backup JSON
+
+ATUALIZAÇÃO PARA INSTALAÇÃO:
+Esta versão inclui ícones 192x192 e 512x512 no manifesto para melhorar o reconhecimento como PWA instalável pelo Chrome Android.

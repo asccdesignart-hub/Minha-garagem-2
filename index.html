@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Controle de veículos, manutenções e despesas.">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+  <title>Minha Garagem</title>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><div class="brand-mark">MG</div><div><strong>Minha Garagem</strong><small>Cuide bem do seu caminho</small></div></div>
+    <button class="icon-btn" id="installBtn" aria-label="Instalar aplicativo" hidden>↓</button>
+  </header>
+
+  <main>
+    <section class="screen active" id="homeScreen">
+      <div class="greeting"><div><p class="eyebrow">PAINEL GERAL</p><h1>Sua garagem</h1><p class="muted">Tudo sobre seus veículos em um só lugar.</p></div><button class="primary small" id="newVehicleBtn">＋ Veículo</button></div>
+      <div class="stats">
+        <article class="stat"><span>Veículos</span><strong id="vehicleCount">0</strong><small>na garagem</small></article>
+        <article class="stat"><span>Pendências</span><strong id="pendingCount">0</strong><small>serviços abertos</small></article>
+        <article class="stat"><span>Gastos registrados</span><strong id="totalSpent">R$ 0</strong><small>no histórico</small></article>
+      </div>
+      <div class="section-heading"><div><p class="eyebrow">SEUS CARROS</p><h2>Veículos cadastrados</h2></div></div>
+      <div id="vehicleCards" class="vehicle-list"></div>
+      <div class="section-heading"><div><p class="eyebrow">ACOMPANHAMENTO</p><h2>Próximas atenções</h2></div></div>
+      <div id="upcomingList" class="upcoming-list"></div>
+    </section>
+
+    <section class="screen" id="vehicleScreen">
+      <button class="back-btn" data-go="homeScreen">← Voltar</button>
+      <div id="vehicleDetail"></div>
+    </section>
+
+    <section class="screen" id="historyScreen">
+      <div class="greeting"><div><p class="eyebrow">REGISTROS</p><h1>Manutenções</h1><p class="muted">Consulte os serviços de todos os veículos.</p></div></div>
+      <div class="filter-row"><select id="historyFilter"><option value="all">Todos os veículos</option></select></div>
+      <div id="allHistory" class="history-list"></div>
+    </section>
+
+    <section class="screen" id="profileScreen">
+      <p class="eyebrow">APLICATIVO</p><h1>Configurações</h1>
+      <article class="settings-card"><h3>Seus dados ficam no aparelho</h3><p>Esta versão salva os veículos e manutenções localmente no navegador do celular. Não há conta nem sincronização em nuvem.</p><button class="secondary full" id="exportBtn">Exportar backup (JSON)</button><label class="secondary full import-label">Importar backup<input id="importInput" type="file" accept="application/json"></label></article>
+      <article class="settings-card"><h3>Sobre o Minha Garagem</h3><p>Versão inicial para organização pessoal de veículos, revisões, serviços e despesas.</p><p class="muted tiny">Dica: use “Adicionar à tela inicial” no menu do navegador para abrir como aplicativo.</p></article>
+    </section>
+  </main>
+
+  <button class="fab" id="quickAdd" aria-label="Adicionar manutenção">＋</button>
+  <nav class="bottom-nav">
+    <button class="nav-item selected" data-screen="homeScreen"><span>⌂</span>Início</button>
+    <button class="nav-item" data-screen="historyScreen"><span>▤</span>Histórico</button>
+    <button class="nav-item" data-screen="profileScreen"><span>⚙</span>Config.</button>
+  </nav>
+
+  <dialog id="vehicleDialog">
+    <form id="vehicleForm" method="dialog">
+      <div class="dialog-head"><div><p class="eyebrow">SUA GARAGEM</p><h2>Novo veículo</h2></div><button type="button" class="close-btn" data-close="vehicleDialog">×</button></div>
+      <label>Nome / modelo<input name="name" placeholder="Ex.: Volkswagen Gol G4" required></label>
+      <div class="two-col"><label>Ano<input name="year" placeholder="2008"></label><label>Placa<input name="plate" placeholder="ABC1D23" autocapitalize="characters"></label></div>
+      <label>Quilometragem atual<input name="km" type="number" min="0" placeholder="150000"></label>
+      <label>Observações<textarea name="notes" rows="2" placeholder="Motor, versão, detalhes..."></textarea></label>
+      <button class="primary full" type="submit">Salvar veículo</button>
+    </form>
+  </dialog>
+
+  <dialog id="maintenanceDialog">
+    <form id="maintenanceForm" method="dialog">
+      <div class="dialog-head"><div><p class="eyebrow">CONTROLE DE SERVIÇOS</p><h2 id="maintenanceDialogTitle">Nova manutenção</h2></div><button type="button" class="close-btn" data-close="maintenanceDialog">×</button></div>
+      <label>Veículo<select name="vehicleId" id="maintenanceVehicle" required></select></label>
+      <label>Serviço / item<input name="title" placeholder="Ex.: Troca de óleo" required></label>
+      <div class="two-col"><label>Categoria<select name="category"><option>Motor</option><option>Suspensão</option><option>Freios</option><option>Elétrica</option><option>Pneus</option><option>Documentação</option><option>Outros</option></select></label><label>Status<select name="status"><option>Pendente</option><option>Agendada</option><option>Concluída</option></select></label></div>
+      <div class="two-col"><label>Data<input name="date" type="date"></label><label>Quilometragem<input name="km" type="number" min="0" placeholder="KM"></label></div>
+      <div class="two-col"><label>Valor (R$)<input name="cost" inputmode="decimal" placeholder="0,00"></label><label>Oficina<input name="workshop" placeholder="Opcional"></label></div>
+      <label>Observações<textarea name="notes" rows="2" placeholder="Peças, detalhes e recomendações..."></textarea></label>
+      <button class="primary full" type="submit">Salvar manutenção</button>
+    </form>
+  </dialog>
+  <div id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
