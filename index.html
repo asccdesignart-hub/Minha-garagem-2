@@ -17,7 +17,7 @@
 
   <main>
     <section class="screen active" id="homeScreen">
-      <div class="greeting"><div><p class="eyebrow">PAINEL GERAL</p><h1>Sua garagem</h1><p class="muted">Tudo sobre seus veículos em um só lugar.</p></div><button class="primary small" id="newVehicleBtn">＋ Veículo</button></div>
+      <div class="greeting"><div><p class="eyebrow">PAINEL GERAL</p><h1>Sua garagem</h1><p class="muted">Manutenção sob controle. Seu carro, seu histórico.</p></div><button class="primary small" id="newVehicleBtn">＋ Veículo</button></div>
       <div class="stats">
         <article class="stat"><span>Veículos</span><strong id="vehicleCount">0</strong><small>na garagem</small></article>
         <article class="stat"><span>Pendências</span><strong id="pendingCount">0</strong><small>serviços abertos</small></article>
@@ -57,7 +57,11 @@
   <dialog id="vehicleDialog">
     <form id="vehicleForm" method="dialog">
       <div class="dialog-head"><div><p class="eyebrow">SUA GARAGEM</p><h2>Novo veículo</h2></div><button type="button" class="close-btn" data-close="vehicleDialog">×</button></div>
-      <label>Nome / modelo<input name="name" placeholder="Ex.: Volkswagen Gol G4" required></label>
+      <div class="two-col">
+        <label>Montadora<select name="make" id="vehicleMake" required><option value="">Selecione</option></select></label>
+        <label>Modelo<select name="model" id="vehicleModel" required disabled><option value="">Escolha a montadora</option></select></label>
+      </div>
+      <label>Nome de exibição<input name="name" placeholder="Ex.: Gol G4" required></label>
       <div class="two-col"><label>Ano<input name="year" placeholder="2008"></label><label>Placa<input name="plate" placeholder="ABC1D23" autocapitalize="characters"></label></div>
       <label>Quilometragem atual<input name="km" type="number" min="0" placeholder="150000"></label>
       <label>Observações<textarea name="notes" rows="2" placeholder="Motor, versão, detalhes..."></textarea></label>
