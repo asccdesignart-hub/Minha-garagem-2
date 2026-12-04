@@ -33,7 +33,7 @@
 <main class="shell">
   <section class="hero"><div><p class="eyebrow">PAINEL DA GARAGEM</p><h1>Seu carro em<br><em>dia.</em></h1><p class="sub">Acompanhe veículos, manutenções e despesas em um só lugar.</p></div><div class="hero-art"><div class="orbit"></div><span>MG</span></div></section>
   <section class="stats"><article><span>VEÍCULOS</span><strong id="vehicleCount">0</strong></article><article><span>MANUTENÇÕES</span><strong id="maintenanceCount">0</strong></article><article><span>GASTOS REGISTRADOS</span><strong id="totalSpent">R$ 0,00</strong></article></section>
-  <nav class="tabs"><button class="tab active" data-tab="garage">Minha garagem</button><button class="tab" data-tab="maintenance">Manutenções</button></nav>
+  <nav class="tabs"><button class="tab active" data-tab="garage">Minha garagem</button><button class="tab" data-tab="maintenance">Manutenções</button><button class="tab" data-tab="pending">Pendências</button></nav>
   <section id="garagePanel" class="panel">
     <div class="section-head"><div><p class="eyebrow">SEUS VEÍCULOS</p><h2>Garagem</h2></div><button id="newVehicleBtn" class="primary">＋ Adicionar carro</button></div>
     <div id="vehicleGrid" class="vehicle-grid"></div>
@@ -48,6 +48,13 @@
     <p class="record-hint" id="recordHint">Acompanhe o que precisa de revisão, troca ou reparo.</p>
     <div id="maintenanceList" class="maintenance-list"></div>
     <div id="emptyMaintenance" class="empty"><div class="empty-icon">⌁</div><h3>Nenhum registro ainda</h3><p>Adicione manutenções, melhorias estéticas, peças e acessórios do seu veículo.</p></div>
+  </section>
+  <section id="pendingPanel" class="panel" hidden>
+    <div class="section-head"><div><p class="eyebrow">O QUE PRECISA DE ATENÇÃO</p><h2>Pendências</h2></div><button id="newPendingBtn" class="primary">＋ Nova pendência</button></div>
+    <div class="pending-summary"><div><strong id="pendingOpenCount">0</strong><span>EM ABERTO</span></div><div><strong id="pendingDoneCount">0</strong><span>RESOLVIDAS</span></div><div><strong id="pendingEstimate">R$ 0,00</strong><span>VALOR ESTIMADO</span></div></div>
+    <div class="pending-filters"><button class="pending-filter active" data-pending-filter="open">Em aberto</button><button class="pending-filter" data-pending-filter="done">Resolvidas</button><button class="pending-filter" data-pending-filter="all">Todas</button></div>
+    <div id="pendingList" class="pending-list"></div>
+    <div id="emptyPending" class="empty"><div class="empty-icon">✓</div><h3>Nenhuma pendência por aqui</h3><p>Registre algo que precisa de atenção no seu veículo.</p><button class="primary" id="emptyPendingAdd">Adicionar pendência</button></div>
   </section>
   <section class="data-tools"><div><b>Seus dados ficam neste aparelho.</b><small>Faça um backup para não perder seus registros.</small></div><div class="tool-actions"><button id="exportBtn" class="secondary">Exportar backup</button><label class="secondary file-label">Importar backup<input id="importFile" type="file" accept="application/json"></label></div></section>
   <footer>MINHA GARAGEM <span>•</span> FEITO PARA CUIDAR DO QUE TE LEVA</footer>
@@ -81,5 +88,13 @@
   <label>Observações <span class="optional">(opcional)</span><textarea id="notesInput" rows="3" placeholder="Detalhes, marca da peça, acabamento, etc."></textarea></label><button class="primary full" type="submit">Salvar registro</button>
 </form></dialog>
 <dialog id="detailDialog" class="dialog"><div id="detailContent"></div></dialog>
+<dialog id="pendingDialog" class="dialog"><form id="pendingForm" method="dialog"><div class="dialog-head"><div><p class="eyebrow">CUIDADOS DO VEÍCULO</p><h2>Nova pendência</h2></div><button type="button" class="close" data-close="pendingDialog">×</button></div>
+  <label>Veículo<select id="pendingVehicle" required></select></label>
+  <label>O que precisa ser resolvido?<input id="pendingTitle" maxlength="90" placeholder="Ex.: Verificar suspensão" required></label>
+  <div class="two-fields"><label>Categoria<select id="pendingCategory"><option>Mecânica</option><option>Elétrica</option><option>Suspensão</option><option>Pneus e rodas</option><option>Lataria e pintura</option><option>Documentação</option><option>Estética e acessórios</option><option>Outros</option></select></label><label>Prioridade<select id="pendingPriority"><option value="low">Baixa</option><option value="medium" selected>Média</option><option value="high">Alta</option></select></label></div>
+  <div class="two-fields"><label>Prazo desejado<input id="pendingDue" type="date"></label><label>Valor estimado (R$)<input id="pendingCost" type="number" min="0" step="0.01" placeholder="0,00"></label></div>
+  <label>Observações <span class="optional">(opcional)</span><textarea id="pendingNotes" rows="3" placeholder="Detalhes, sintomas ou o que verificar..."></textarea></label>
+  <button class="primary full" type="submit">Salvar pendência</button>
+</form></dialog>
 <script src="app.js"></script>
 </body></html>

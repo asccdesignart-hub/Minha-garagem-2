@@ -1,15 +1,22 @@
-MINHA GARAGEM — VERSÃO 11
+MINHA GARAGEM — VERSÃO 20
 
-Correção das ilustrações:
-- Desenho vetorial mais trabalhado, com contornos, vidros, rodas, faróis, linhas de portas e detalhes de carroceria.
-- Gol G4: hatch com teto mais reto, traseira vertical e balanços curtos.
-- Onix: hatch mais baixo, para-brisa inclinado e traseira arredondada.
-- SUVs, sedãs, picapes e outros hatches recebem silhuetas próprias por categoria.
-- A cor escolhida no cadastro é aplicada ao desenho.
-- Fotos pessoais continuam substituindo a ilustração quando cadastradas.
+Esta versão parte da v19 e adiciona a área de Pendências do Veículo.
 
-Nota: são ilustrações estilizadas aproximadas, não desenhos técnicos ou imagens oficiais exatas de cada versão/modelo.
+NOVIDADES
+- Nova aba Pendências.
+- Cadastro de pendências por veículo.
+- Categorias: Mecânica, Elétrica, Suspensão, Pneus e rodas, Lataria e pintura, Documentação, Estética e acessórios e Outros.
+- Prioridade baixa, média ou alta.
+- Prazo desejado, valor estimado e observações.
+- Filtros para pendências em aberto, resolvidas e todas.
+- Ação para concluir ou excluir uma pendência.
+- Resumo de pendências abertas, resolvidas e valores estimados.
+- Backup exportado inclui os dados de pendências; importação de backups antigos continua compatível.
 
-A divisão Manutenções/Aprimoramentos da v10 foi preservada.
-Para atualizar: faça backup dos dados, extraia o ZIP e substitua os arquivos da raiz no GitHub Pages. Mantenha icons/ e logos/.
-Cache atualizado para v11.
+IMPORTANTE
+- Os dados continuam salvos localmente neste aparelho/navegador (localStorage). Esta versão ainda não possui contas, sincronização em nuvem ou banco de dados remoto.
+- O cadastro pela placa continua manual. Consulta automática de dados oficiais exige integração autorizada com uma fonte de dados; não foi simulada nesta versão.
+- Antes de atualizar o site, exporte um backup pelo aplicativo.
+
+ATUALIZAÇÃO
+Substitua os arquivos do projeto pelos arquivos desta versão, mantendo a estrutura das pastas icons/ e logos/. Faça commit no GitHub Pages e aguarde a publicação.
