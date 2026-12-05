@@ -1,22 +1,20 @@
-MINHA GARAGEM — VERSÃO 22 (PRÉVIA)
+MINHA GARAGEM v22 — pacote de melhorias
 
-Esta versão parte do pacote v21 e adiciona um assistente de voz acessível somente na tela principal. A estrutura visual e as funcionalidades existentes foram preservadas.
+Base: v21 com assistente de voz e quatro silhuetas genéricas personalizáveis.
 
-NOVIDADES
-- Botão Comando de voz na tela principal.
-- Reconhecimento de fala em português (pt-BR), quando suportado pelo navegador.
-- Campo editável para revisar ou digitar o comando.
-- Consultas de gastos registrados, pendências e última manutenção.
-- Criação de pendências e registros de manutenção após confirmação.
-- Atualização da quilometragem após confirmação.
-- Respostas somente em texto; não há resposta falada.
-- Ações não são salvas sem confirmação explícita.
+NOVO NESTA VERSÃO
+- Assistente de voz na tela principal: toque no microfone para iniciar a captura.
+- Comandos reconhecidos são exibidos na mesma tela; ações de escrita exigem confirmação.
+- Quatro silhuetas vetoriais genéricas: hatch, sedan, picape e moto; sem catálogo de imagens por modelo.
+- Cor independente para carroceria, vidros e rodas, escolhida no cadastro.
+- A categoria e as cores são armazenadas junto ao veículo.
+- Os dados antigos continuam compatíveis: veículos já cadastrados usam categoria inferida quando necessário.
 
-LIMITAÇÕES IMPORTANTES
-- O reconhecimento depende do suporte do navegador e da permissão de microfone. Em navegadores sem suporte, o comando pode ser digitado manualmente. Alguns navegadores podem processar a fala por serviços próprios; esta implementação não contrata nem inclui API paga.
-- O assistente usa regras locais e comandos conhecidos; não é um chatbot com IA.
-- O cadastro de abastecimentos e a integração automática de placa/FIPE não foram adicionados nesta entrega.
-- Os dados continuam salvos no localStorage deste aparelho/navegador, sem contas ou sincronização em nuvem.
+FIPE E PLACA
+Esta compilação não faz decodificação automática de placa. A consulta FIPE depende de marca, modelo e ano e não está incluída nesta compilação consolidada; não foi ativada nenhuma API paga.
 
-ATUALIZAÇÃO
-Antes de substituir os arquivos publicados, exporte um backup pelo aplicativo. Depois, substitua os arquivos do projeto pelos desta versão, mantendo as pastas icons/, logos/ e vehicles/. Faça commit no GitHub Pages. O cache do service worker foi atualizado para v22.
+INSTALAÇÃO
+Extraia todos os arquivos e envie a pasta completa ao GitHub Pages, mantendo icons/ e logos/. A pasta vehicles/ não é necessária nesta versão.
+Antes de substituir a versão publicada, exporte um backup pelo próprio aplicativo.
+
+O reconhecimento de voz depende do suporte do navegador e da permissão de microfone.
