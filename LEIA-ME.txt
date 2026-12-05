@@ -1,20 +1,8 @@
-MINHA GARAGEM v22 — pacote de melhorias
+MINHA GARAGEM v22.3 — pacote de recuperação
 
-Base: v21 com assistente de voz e quatro silhuetas genéricas personalizáveis.
+Base funcional da v21 preservada, com comando de voz na tela principal.
+A pasta vehicles/ e o catálogo antigo de imagens por modelo foram removidos.
+As ilustrações genéricas vetoriais existentes no código são usadas como fallback.
 
-NOVO NESTA VERSÃO
-- Assistente de voz na tela principal: toque no microfone para iniciar a captura.
-- Comandos reconhecidos são exibidos na mesma tela; ações de escrita exigem confirmação.
-- Quatro silhuetas vetoriais genéricas: hatch, sedan, picape e moto; sem catálogo de imagens por modelo.
-- Cor independente para carroceria, vidros e rodas, escolhida no cadastro.
-- A categoria e as cores são armazenadas junto ao veículo.
-- Os dados antigos continuam compatíveis: veículos já cadastrados usam categoria inferida quando necessário.
-
-FIPE E PLACA
-Esta compilação não faz decodificação automática de placa. A consulta FIPE depende de marca, modelo e ano e não está incluída nesta compilação consolidada; não foi ativada nenhuma API paga.
-
-INSTALAÇÃO
-Extraia todos os arquivos e envie a pasta completa ao GitHub Pages, mantendo icons/ e logos/. A pasta vehicles/ não é necessária nesta versão.
-Antes de substituir a versão publicada, exporte um backup pelo próprio aplicativo.
-
-O reconhecimento de voz depende do suporte do navegador e da permissão de microfone.
+Atenção: reconhecimento de voz depende do suporte do navegador e pode exigir internet.
+Faça backup dos dados locais antes de substituir arquivos publicados.
