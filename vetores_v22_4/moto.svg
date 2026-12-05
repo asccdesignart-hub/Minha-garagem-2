@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 300" role="img" aria-label="Silhueta minimalista de motocicleta urbana">
+<defs><style>:root{--body:#F4F4F2;--glass:#383D43;--wheel:#777D84}.body{fill:var(--body)}.glass{fill:var(--glass)}.detail{fill:none;stroke:#111820;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}.tire{fill:#111315}.rim{fill:var(--wheel)}.hub{fill:#22272d}</style></defs>
+<circle class="tire" cx="151" cy="218" r="59"/><circle class="tire" cx="470" cy="218" r="59"/><circle class="rim" cx="151" cy="218" r="38"/><circle class="rim" cx="470" cy="218" r="38"/><circle class="hub" cx="151" cy="218" r="10"/><circle class="hub" cx="470" cy="218" r="10"/>
+<path class="detail" d="m151 218 100-93 105 93-83 0-61-78m144 78 44-113 70 113m-68-113-20-31m20 31 38-4"/>
+<path class="body" d="m222 121 58-45q32-22 72-10l54 18-34 43-74 16-45-11z"/>
+<path class="body" d="m302 139 75-17 37 25-18 25H282z"/>
+<path class="glass" d="m348 72 30-34 32 8-13 43z"/>
+<path class="detail" d="m252 125-30-26m138-27 48 8m-82 97-18 41m112-83 50 83"/>
+</svg>
