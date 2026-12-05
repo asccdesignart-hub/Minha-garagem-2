@@ -24,7 +24,7 @@
       <div><span>02</span><p><b>Manutenção em dia</b><small>Histórico de serviços e despesas</small></p></div>
       <div><span>03</span><p><b>Seus dados com você</b><small>Backup para guardar seus registros</small></p></div>
     </div>
-    <button class="primary intro-enter" id="enterGarageBtn">Entrar na minha garagem <span>→</span></button>
+    <button class="primary intro-enter" id="enterGarageBtn" type="button" onclick="(function(){var intro=document.getElementById('introScreen');var remember=document.getElementById('dontShowIntro');if(remember&&remember.checked){try{localStorage.setItem('mg_intro_seen','1')}catch(e){}}if(intro){intro.classList.add('is-hidden');intro.setAttribute('aria-hidden','true')}})()">Entrar na minha garagem <span>→</span></button>
     <label class="intro-remember"><input type="checkbox" id="dontShowIntro"> Não mostrar novamente</label>
   </div>
 </div>
@@ -66,17 +66,22 @@
     <div class="preview-car-area"><img id="previewPhoto" alt="Foto do veículo" hidden><div class="car-placeholder" id="previewCarPlaceholder" aria-hidden="true"><svg viewBox="0 0 360 150"><path d="M35 101 L52 70 Q60 59 80 56 L117 49 L151 20 Q160 12 177 12 H245 Q259 12 269 26 L298 62 L322 72 Q333 77 336 91 L340 111 H24 L28 105 Z" fill="currentColor"/><path d="M128 52 L159 25 Q165 20 178 20 H239 Q250 20 258 31 L280 61 Z" fill="#101923" opacity=".82"/><circle cx="91" cy="109" r="22" fill="#101923" stroke="#91a0ad" stroke-width="7"/><circle cx="279" cy="109" r="22" fill="#101923" stroke="#91a0ad" stroke-width="7"/></svg></div><div class="preview-car-logo" id="previewCarLogo"></div></div>
     <div class="preview-info"><div class="preview-brand" id="previewBrand">VOLKSWAGEN</div><div class="preview-model" id="previewModel">Gol</div><div class="preview-year" id="previewYear">2008</div></div>
   </div>
+  <label>Tipo de veículo<select id="vehicleType"><option value="hatch">Hatch</option><option value="sedan">Sedan</option><option value="picape">Picape</option><option value="moto">Moto</option></select></label>
   <label>Montadora<select id="makeSelect" required></select></label>
   <label>Modelo<select id="modelSelect" required></select></label>
   <button type="button" class="text-action" id="addModelBtn">＋ Meu modelo não está na lista</button>
   <label id="customModelWrap" hidden>Nome do modelo<input id="customModelInput" maxlength="50" placeholder="Digite o modelo que não está na lista"></label>
   <label id="customMakeWrap" hidden>Nome da montadora<input id="customMakeInput" maxlength="40" placeholder="Digite a montadora"></label>
   <label class="upload-label">Foto do carro <span class="optional">(opcional)</span><input id="photoInput" type="file" accept="image/*"><small>A foto fica salva somente neste aparelho.</small></label>
-  <fieldset class="color-field"><legend>Cor do veículo</legend><div class="color-options">
-    <label class="color-option"><input type="radio" name="carColor" value="Prata" checked><span class="color-dot silver"></span><span>Prata</span></label>
-    <label class="color-option"><input type="radio" name="carColor" value="Preto"><span class="color-dot black"></span><span>Preto</span></label>
-    <label class="color-option"><input type="radio" name="carColor" value="Branco"><span class="color-dot white"></span><span>Branco</span></label>
+  <fieldset class="color-field"><legend>Cor da carroceria</legend><div class="color-options color-options-wrap">
+    <label class="color-option"><input type="radio" name="carColor" value="Branco" ><span class="color-dot" style="background:#F4F4F2"></span><span>Branco</span></label>
+    <label class="color-option"><input type="radio" name="carColor" value="Prata" checked><span class="color-dot" style="background:#BFC4C9"></span><span>Prata</span></label>
+    <label class="color-option"><input type="radio" name="carColor" value="Cinza" ><span class="color-dot" style="background:#777D84"></span><span>Cinza</span></label>
+    <label class="color-option"><input type="radio" name="carColor" value="Grafite" ><span class="color-dot" style="background:#383D43"></span><span>Grafite</span></label>
+    <label class="color-option"><input type="radio" name="carColor" value="Preto" ><span class="color-dot" style="background:#111315"></span><span>Preto</span></label>
+    <label class="color-option"><input type="radio" name="carColor" value="Azul" ><span class="color-dot" style="background:#174A91"></span><span>Azul</span></label>
   </div></fieldset>
+  <div class="two-fields"><label>Vidros<select id="glassColor"><option value="Claro">Claro</option><option value="Médio" selected>Médio</option><option value="Escuro">Escuro</option><option value="Fumê">Fumê</option></select></label><label>Rodas<select id="wheelColor"><option value="Prata" selected>Prata</option><option value="Cinza">Cinza</option><option value="Grafite">Grafite</option><option value="Preta">Preta</option><option value="Branca">Branca</option></select></label></div>
   <div class="two-fields"><label>Ano<input id="yearInput" type="number" min="1900" max="2099" value="2008" required></label><label>Placa <span class="optional">(opcional)</span><input id="plateInput" maxlength="8" placeholder="ABC1D23"></label></div>
   <label>Quilometragem atual <span class="optional">(opcional)</span><input id="kmInput" type="number" min="0" placeholder="Ex.: 145000"></label>
   <button class="primary full" type="submit">Salvar veículo</button>

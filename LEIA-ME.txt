@@ -1,8 +1,7 @@
-MINHA GARAGEM v22.3 — pacote de recuperação
+MINHA GARAGEM — v22.5
 
-Base funcional da v21 preservada, com comando de voz na tela principal.
-A pasta vehicles/ e o catálogo antigo de imagens por modelo foram removidos.
-As ilustrações genéricas vetoriais existentes no código são usadas como fallback.
-
-Atenção: reconhecimento de voz depende do suporte do navegador e pode exigir internet.
-Faça backup dos dados locais antes de substituir arquivos publicados.
+Atualização incremental sobre a base v22.4.
+Inclui vetores minimalistas por categoria e personalização de carroceria, vidros e rodas.
+Cores da carroceria: Branco, Prata, Cinza, Grafite, Preto e Azul.
+Vidros: Claro, Médio, Escuro e Fumê. Rodas: Prata, Cinza, Grafite, Preta e Branca.
+Os dados existentes em localStorage são preservados. Faça backup pelo botão Exportar antes de atualizar.
