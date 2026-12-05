@@ -137,6 +137,57 @@ $('#pendingList').addEventListener('click',e=>{const done=e.target.closest('[dat
 $('#exportBtn').onclick=()=>{let blob=new Blob([JSON.stringify({vehicles,maintenance,pending,version:2},null,2)],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='backup-minha-garagem.json';a.click();URL.revokeObjectURL(a.href)};
 $('#importFile').onchange=async e=>{let f=e.target.files[0];if(!f)return;try{let d=JSON.parse(await f.text());if(!Array.isArray(d.vehicles)||!Array.isArray(d.maintenance))throw Error();if(confirm('Importar backup? Isso substituirá os dados atuais.')){vehicles=d.vehicles;maintenance=d.maintenance;pending=Array.isArray(d.pending)?d.pending:[];save()}}catch{alert('Não foi possível ler esse backup.')}e.target.value=''};
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;$('#installBtn').hidden=false});$('#installBtn').onclick=async()=>{if(!deferredPrompt)return;deferredPrompt.prompt();await deferredPrompt.userChoice;deferredPrompt=null;$('#installBtn').hidden=true};
+
+// Assistente de voz v22: reconhecimento local no navegador + interpretação por regras.
+let voiceAction=null;
+const voiceDialog=$('#voiceDialog');
+function normalizeVoice(s){return String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim()}
+function moneyBR(n){return Number(n||0).toLocaleString('pt-BR',{style:'currency',currency:'BRL'})}
+function matchVehicle(text){const t=normalizeVoice(text);return vehicles.find(v=>t.includes(normalizeVoice(v.model))||t.includes(normalizeVoice(v.make+' '+v.model)))|| (vehicles.length===1?vehicles[0]:null)}
+function showVoiceResult(html,action=null){$('#voiceResult').innerHTML=html;$('#voiceResult').hidden=false;voiceAction=action;$('#confirmVoiceBtn').disabled=!action;}
+function openVoiceAssistant(){ $('#voiceTranscript').value='';$('#voiceResult').hidden=true;$('#voiceStatus').textContent='Pronto para ouvir.';voiceAction=null;$('#confirmVoiceBtn').disabled=true;voiceDialog.showModal(); }
+$('#voiceAssistantBtn')?.addEventListener('click',openVoiceAssistant);
+$('#startVoiceBtn')?.addEventListener('click',()=>{
+ const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+ if(!SR){$('#voiceStatus').textContent='Este navegador não oferece reconhecimento de voz. Digite seu comando no campo abaixo.';$('#voiceTranscript').focus();return;}
+ const rec=new SR();rec.lang='pt-BR';rec.interimResults=false;rec.maxAlternatives=1;
+ $('#voiceStatus').textContent='Ouvindo...';$('#startVoiceBtn').disabled=true;
+ rec.onresult=e=>{$('#voiceTranscript').value=e.results[0][0].transcript;$('#voiceStatus').textContent='Comando reconhecido. Revise o texto e toque em Interpretar comando.'};
+ rec.onerror=e=>{$('#voiceStatus').textContent=e.error==='not-allowed'?'Permita o acesso ao microfone nas configurações do navegador.':'Não consegui reconhecer. Tente novamente ou digite o comando.'};
+ rec.onend=()=>{$('#startVoiceBtn').disabled=false};rec.start();
+});
+function interpretVoiceCommand(){
+ const raw=$('#voiceTranscript').value.trim(),t=normalizeVoice(raw);if(!t){showVoiceResult('Fale ou digite um comando primeiro.');return}
+ const v=matchVehicle(raw);let m;
+ if(/quanto gastei|gastos|despesas|total gasto/.test(t)){
+   const list=v?maintenance.filter(x=>x.vehicleId===v.id):maintenance;const total=list.reduce((s,x)=>s+Number(x.cost||0),0);const label=v?`${v.make} ${v.model}`:'todos os veículos';showVoiceResult(`<b>Resumo de gastos</b><br>Veículo: ${esc(label)}<br>Registros com valor: ${list.filter(x=>Number(x.cost)>0).length}<br>Total registrado: <b>${moneyBR(total)}</b><br><small>Considera os valores salvos nos registros de manutenção e aprimoramentos.</small>`);return;
+ }
+ if(/pendencias|pendencia|o que falta|problemas/.test(t)){
+   const list=pending.filter(x=>!x.done&&(!v||x.vehicleId===v.id));showVoiceResult(`<b>Pendências em aberto: ${list.length}</b>${list.length?'<ul>'+list.map(x=>`<li>${esc(x.title)}</li>`).join('')+'</ul>':'<br>Nenhuma pendência em aberto encontrada.'}`);return;
+ }
+ if(/ultima troca|ultima manutenc|quando fiz|historico/.test(t)){
+   const list=maintenance.filter(x=>(x.kind||'maintenance')==='maintenance'&&(!v||x.vehicleId===v.id)).sort((x,y)=>(y.date||'').localeCompare(x.date||''));const last=list[0];showVoiceResult(last?`<b>Última manutenção registrada</b><br>${esc(last.service)}<br>Data: ${esc(last.date||'Não informada')}<br>Valor: ${moneyBR(last.cost)}${v?'':'<br><small>Todos os veículos.</small>'}`:'Não encontrei manutenções registradas.');return;
+ }
+ if(/quilometragem| km\b|atualize.*km/.test(t)){
+   const num=raw.match(/([0-9][0-9. ]{2,})\s*(?:km|quilometros)?/i);if(!v){showVoiceResult(vehicles.length?'Não consegui identificar o veículo. Mencione o modelo.':'Cadastre um veículo antes de atualizar a quilometragem.');return}if(!num){showVoiceResult('Não identifiquei o número da quilometragem. Exemplo: “Meu Gol está com 130 mil km”.');return}let km=Number(num[1].replace(/[. ]/g,''));if(/mil/.test(t)&&km<1000)km*=1000;showVoiceResult(`<b>Atualizar quilometragem?</b><br>Veículo: ${esc(v.make+' '+v.model)}<br>Nova quilometragem: ${km.toLocaleString('pt-BR')} km`,{type:'km',vehicleId:v.id,km});return;
+ }
+ if(/adicion|crie|registr|anote/.test(t)&&/pendencia|problema/.test(t)){
+   if(!v){showVoiceResult(vehicles.length?'Não consegui identificar o veículo. Mencione o modelo.':'Cadastre um veículo primeiro.');return}let title=raw.replace(/^(adicion(e|a)|crie|registr(e|a)|anot(e|a))\s+(uma?\s+)?(pendencia|problema)(\s+(de|na|no))?\s*/i,'').trim();if(!title)title='Pendência identificada por comando de voz';showVoiceResult(`<b>Criar pendência?</b><br>Veículo: ${esc(v.make+' '+v.model)}<br>Descrição: ${esc(title)}`,{type:'pending',vehicleId:v.id,title});return;
+ }
+ if(/troca de oleo|revisao|manutenc|registr(e|a).*servico/.test(t)){
+   if(!v){showVoiceResult(vehicles.length?'Não consegui identificar o veículo. Mencione o modelo.':'Cadastre um veículo primeiro.');return}let service=raw.replace(/^(registr(e|a)|anot(e|a))\s+/i,'').trim();showVoiceResult(`<b>Registrar manutenção?</b><br>Veículo: ${esc(v.make+' '+v.model)}<br>Serviço: ${esc(service)}`,{type:'maintenance',vehicleId:v.id,service});return;
+ }
+ showVoiceResult('Ainda não reconheço esse tipo de comando. Posso consultar gastos, manutenções e pendências, ou atualizar quilometragem e criar registros de manutenção e pendências.');
+}
+$('#interpretVoiceBtn')?.addEventListener('click',interpretVoiceCommand);
+$('#confirmVoiceBtn')?.addEventListener('click',()=>{
+ if(!voiceAction)return;const act=voiceAction,v=vehicles.find(x=>x.id===act.vehicleId);if(!v)return;
+ if(act.type==='km'){v.km=String(act.km)}
+ if(act.type==='pending'){pending.push({id:crypto.randomUUID(),vehicleId:v.id,title:act.title,category:'Outros',priority:'medium',due:'',cost:'',notes:'Criada pelo assistente de voz.',createdAt:new Date().toISOString(),done:false})}
+ if(act.type==='maintenance'){maintenance.push({id:crypto.randomUUID(),kind:'maintenance',vehicleId:v.id,service:act.service,date:new Date().toISOString().slice(0,10),cost:'',km:v.km||'',notes:'Registrada pelo assistente de voz.'})}
+ save();showVoiceResult('<b>Registro salvo!</b><br>Os dados foram atualizados na sua garagem.');voiceAction=null;$('#confirmVoiceBtn').disabled=true;
+});
+
 if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(console.error));render();
 
 
