@@ -1,2 +1,0 @@
-hatch: original.png é a arte aprovada. body_mask, glass_mask e wheels_mask são máscaras PNG para recoloração.
-As seis prévias de carroceria foram geradas por tonalização da máscara corporal. Revisar máscaras antes de uso final, especialmente vidros/rodas.
