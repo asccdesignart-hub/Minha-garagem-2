@@ -1,7 +1,13 @@
-MINHA GARAGEM — v22.5
+MINHA GARAGEM v22.7 — ATUALIZAÇÃO DE ABASTECIMENTO E PAINEL
 
-Atualização incremental sobre a base v22.4.
-Inclui vetores minimalistas por categoria e personalização de carroceria, vidros e rodas.
-Cores da carroceria: Branco, Prata, Cinza, Grafite, Preto e Azul.
-Vidros: Claro, Médio, Escuro e Fumê. Rodas: Prata, Cinza, Grafite, Preta e Branca.
-Os dados existentes em localStorage são preservados. Faça backup pelo botão Exportar antes de atualizar.
+Novidades:
+- Cards minimalistas: logo da montadora, modelo, indicador circular da cor cadastrada, ano, placa e quilometragem. As ilustrações dos veículos deixam de aparecer nos cards.
+- Abastecimentos: posto, data, veículo, combustível, litros, valor total e quilometragem; histórico e resumo de gastos/litros/preço médio.
+- Painel: velocidade GPS, velocidade máxima, distância aproximada e duração da sessão.
+- Área de mídia preparada para Media Session do navegador/Android. O controle efetivo de Spotify/YouTube Music requer integração nativa Android e não é simulado nesta versão web.
+
+Dados novos de abastecimento são salvos em localStorage (mg_fuel). Os registros anteriores de veículos, manutenção e pendências permanecem nas respectivas chaves.
+
+Antes de substituir a versão publicada, exporte um backup pelo próprio aplicativo. O GPS exige HTTPS e permissão de localização. A distância é estimada pelos pontos GPS e pode variar conforme o sinal.
+
+Validação realizada: sintaxe JavaScript (app.js, enhancements.js, sw.js) e integridade do ZIP. Não foi realizado teste visual em navegador Android nem compilação APK nesta etapa.

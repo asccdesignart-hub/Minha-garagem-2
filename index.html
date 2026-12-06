@@ -35,7 +35,7 @@
   <button id="voiceAssistantBtn" class="voice-assistant-btn" type="button" aria-label="Começar comando de voz"><span class="voice-mic">🎙</span><span><b>Comando de voz</b><small>Toque e fale — sem abrir outra tela</small></span></button>
   <div id="voiceInline" class="voice-inline" hidden><p id="voiceStatus" class="voice-status" aria-live="polite">Preparando microfone...</p><div id="voiceTranscriptWrap" hidden><label class="voice-transcript-label" for="voiceTranscript">Comando reconhecido</label><textarea id="voiceTranscript" rows="2" placeholder="Digite seu comando"></textarea><button id="interpretVoiceBtn" class="secondary" type="button">Interpretar</button></div><div id="voiceResult" class="voice-result" hidden aria-live="polite"></div><button id="confirmVoiceBtn" class="primary voice-confirm" type="button" hidden>Confirmar e salvar</button></div></div><div class="hero-art"><div class="orbit"></div><span>MG</span></div></section>
   <section class="stats"><article><span>VEÍCULOS</span><strong id="vehicleCount">0</strong></article><article><span>MANUTENÇÕES</span><strong id="maintenanceCount">0</strong></article><article><span>GASTOS REGISTRADOS</span><strong id="totalSpent">R$ 0,00</strong></article></section>
-  <nav class="tabs"><button class="tab active" data-tab="garage">Minha garagem</button><button class="tab" data-tab="maintenance">Manutenções</button><button class="tab" data-tab="pending">Pendências</button></nav>
+  <nav class="tabs"><button class="tab active" data-tab="garage">Minha garagem</button><button class="tab" data-tab="maintenance">Manutenções</button><button class="tab" data-tab="pending">Pendências</button><button class="tab" data-tab="fuel">Abastecimentos</button><button class="tab" data-tab="dashboard">Painel</button></nav>
   <section id="garagePanel" class="panel">
     <div class="section-head"><div><p class="eyebrow">SEUS VEÍCULOS</p><h2>Garagem</h2></div><button id="newVehicleBtn" class="primary">＋ Adicionar carro</button></div>
     <div id="vehicleGrid" class="vehicle-grid"></div>
@@ -58,6 +58,18 @@
     <div id="pendingList" class="pending-list"></div>
     <div id="emptyPending" class="empty"><div class="empty-icon">✓</div><h3>Nenhuma pendência por aqui</h3><p>Registre algo que precisa de atenção no seu veículo.</p><button class="primary" id="emptyPendingAdd">Adicionar pendência</button></div>
   </section>
+  <section id="fuelPanel" class="panel" hidden>
+    <div class="section-head"><div><p class="eyebrow">CONSUMO E DESPESAS</p><h2>Abastecimentos</h2></div><button id="newFuelBtn" class="primary">＋ Registrar</button></div>
+    <div class="fuel-summary"><article><span>TOTAL ABASTECIDO</span><strong id="fuelTotal">R$ 0,00</strong></article><article><span>LITROS</span><strong id="fuelLiters">0,0 L</strong></article><article><span>PREÇO MÉDIO</span><strong id="fuelAverage">R$ 0,00/L</strong></article></div>
+    <div id="fuelList" class="maintenance-list"></div><div id="fuelEmpty" class="empty"><h3>Nenhum abastecimento registrado</h3><p>Registre o primeiro para acompanhar consumo e gastos.</p></div>
+  </section>
+  <section id="dashboardPanel" class="panel" hidden>
+    <div class="section-head"><div><p class="eyebrow">CENTRAL DO VEÍCULO</p><h2>Painel</h2></div><button id="gpsStartBtn" class="primary">Ativar GPS</button></div>
+    <div class="drive-dashboard"><div class="speed-gauge"><strong id="gpsSpeed">0</strong><span>KM/H</span><small id="gpsStatus">GPS desligado</small></div><div class="drive-stats"><article><span>VELOCIDADE MÁXIMA</span><b id="gpsMax">0 km/h</b></article><article><span>DISTÂNCIA DA VIAGEM</span><b id="gpsDistance">0,0 km</b></article><article><span>TEMPO DE VIAGEM</span><b id="gpsDuration">00:00</b></article></div></div>
+    <div class="player-card"><div><p class="eyebrow">MÍDIA DO APARELHO</p><h3 id="mediaTitle">Nenhuma mídia identificada</h3><p id="mediaArtist">Abra seu aplicativo de música para iniciar a reprodução.</p></div><div class="player-controls"><button id="mediaPrev" type="button" aria-label="Faixa anterior">|◀</button><button id="mediaPlay" type="button" aria-label="Reproduzir ou pausar">▶</button><button id="mediaNext" type="button" aria-label="Próxima faixa">▶|</button></div><small id="mediaHint">O controle de outros aplicativos depende da integração nativa Android.</small></div>
+  </section>
+  <dialog id="fuelDialog" class="dialog"><form id="fuelForm" method="dialog"><div class="dialog-head"><div><p class="eyebrow">REGISTRO DE COMBUSTÍVEL</p><h2>Novo abastecimento</h2></div><button type="button" class="close" data-close="fuelDialog">×</button></div>
+    <label>Veículo<select id="fuelVehicle" required></select></label><label>Posto<input id="fuelStation" maxlength="80" placeholder="Nome do posto"></label><div class="two-fields"><label>Data<input id="fuelDate" type="date" required></label><label>Quilometragem<input id="fuelKm" type="number" min="0" required placeholder="Ex.: 145000"></label></div><div class="two-fields"><label>Litros<input id="fuelLitersInput" type="number" min="0.01" step="0.01" required></label><label>Valor total (R$)<input id="fuelCost" type="number" min="0.01" step="0.01" required></label></div><label>Combustível<select id="fuelType"><option>Gasolina</option><option>Etanol</option><option>Diesel</option><option>GNV</option><option>Flex</option><option>Outro</option></select></label><button class="primary full" type="submit">Salvar abastecimento</button></form></dialog>
   <section class="data-tools"><div><b>Seus dados ficam neste aparelho.</b><small>Faça um backup para não perder seus registros.</small></div><div class="tool-actions"><button id="exportBtn" class="secondary">Exportar backup</button><label class="secondary file-label">Importar backup<input id="importFile" type="file" accept="application/json"></label></div></section>
   <footer>MINHA GARAGEM <span>•</span> FEITO PARA CUIDAR DO QUE TE LEVA</footer>
 </main>
@@ -103,5 +115,5 @@
   <label>Observações <span class="optional">(opcional)</span><textarea id="pendingNotes" rows="3" placeholder="Detalhes, sintomas ou o que verificar..."></textarea></label>
   <button class="primary full" type="submit">Salvar pendência</button>
 </form></dialog>
-<script src="app.js"></script>
+<script src="app.js"></script><script src="enhancements.js"></script>
 </body></html>
