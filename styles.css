@@ -197,3 +197,12 @@
 .vehicle-card .car-placeholder-card svg,.preview-car-area .car-placeholder svg{width:100%;height:100%;display:block;object-fit:contain}
 .vehicle-card .car-placeholder-card{overflow:hidden}
 .preview-car-area .car-placeholder{color:inherit}
+
+/* Ilustrações PNG aprovadas com máscaras de personalização */
+.vehicle-png-art{position:relative;width:100%;height:100%;min-height:90px;display:flex;align-items:center;justify-content:center;overflow:visible}
+.vehicle-png-base{display:block;width:100%;height:100%;max-width:100%;object-fit:contain;position:relative;z-index:1}
+.vehicle-png-mask{position:absolute;inset:0;display:block;pointer-events:none;z-index:2;-webkit-mask-image:var(--mask-url);mask-image:var(--mask-url);-webkit-mask-size:contain;mask-size:contain;-webkit-mask-position:center;mask-position:center;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
+.vehicle-png-mask.glass-mask{background:var(--glass-tint)}
+.vehicle-png-mask.wheel-mask{background:var(--wheel-tint);z-index:3}
+.preview-car-area .vehicle-png-art{width:100%;height:100%;min-height:115px}
+.vehicle-card .vehicle-png-art{height:100%;min-height:88px}
