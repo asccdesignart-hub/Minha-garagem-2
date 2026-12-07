@@ -141,12 +141,13 @@
 @media(max-width:620px){.vehicle-card .car-placeholder-card{height:104px}.vehicle-card .car-placeholder-card svg{max-width:270px}}
 
 /* v19: logotipo compacto na tela de detalhes */
-.detail-brand{display:flex;flex-direction:column;align-items:center;text-align:center;gap:5px;margin:12px 0 22px}
+.detail-brand{display:flex;flex-direction:row;align-items:center;justify-content:flex-start;text-align:left;gap:16px;margin:12px 0 22px}
 .detail-brand-logo{flex:0 0 76px!important;width:76px!important;height:76px!important;min-width:76px!important;max-width:76px!important;max-height:76px!important;display:grid;place-items:center;overflow:hidden;background:transparent!important;border:0!important;padding:4px!important}
 .detail-brand-logo img{display:block;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain;filter:grayscale(1) brightness(0) invert(1)!important;opacity:1}
-.detail-brand-logo .fallback{display:grid!important;place-items:center;color:var(--text);font:800 32px 'DM Mono';background:transparent}
-.detail-brand h2{font-size:26px;margin:0}
-.detail-brand p{color:var(--accent2);font:11px 'DM Mono';margin:0}
+.detail-brand-logo .fallback{display:none!important}
+.detail-brand-info{display:flex;flex-direction:column;align-items:flex-start;gap:5px;min-width:0}
+.detail-brand-info h2{font-size:26px;margin:0;overflow-wrap:anywhere}
+.detail-brand-info p{color:var(--accent2);font:11px 'DM Mono';margin:0}
 .detail-actions-records{display:grid;grid-template-columns:1fr 1fr;margin-top:20px}
 .detail-actions-records #detailTechSearch{grid-column:1 / -1}
 .detail-actions-records button{min-height:44px;font-size:11px;padding:10px 8px}
