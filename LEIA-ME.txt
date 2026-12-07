@@ -1,15 +1,16 @@
-MINHA GARAGEM v22.7.6 — RESPONSIVIDADE MOBILE-FIRST
+MINHA GARAGEM — v22.7.8
 
-Atualização focada na experiência em celulares:
-- Página e conteúdo limitados à largura da tela, sem rolagem horizontal involuntária.
-- Cabeçalho, apresentação e indicadores adaptados a telas estreitas.
-- Abas com rolagem horizontal por toque.
-- Cards de veículos em uma única coluna no celular.
-- Listas, resumos, painel GPS e player reorganizados para telas pequenas.
-- Formulários e janelas com largura e altura limitadas à tela, rolagem interna e campos empilhados em celulares estreitos.
-- Botões, backup e ações reorganizados para não ultrapassar a largura disponível.
-- Layout de telas maiores preservado pelas regras responsivas.
+Melhorias desta versão:
+- Categoria do veículo identificada automaticamente a partir da montadora e modelo.
+- Removida a seleção manual de tipo/categoria no cadastro.
+- Adicionado campo opcional de versão/motorização para melhorar a identificação técnica.
+- Detalhes do veículo mostram a categoria detectada.
+- Atalho de pesquisa online com marca, modelo, ano e motorização para localizar especificações técnicas.
 
-Não foram alterados os arquivos de logotipos nem os dados salvos. A atualização não limpa o localStorage.
+Importante sobre a consulta técnica:
+A pesquisa abre resultados na internet; esta versão ainda não possui uma API integrada que devolva especificações verificadas automaticamente. Não apresenta óleo/capacidade como recomendação confirmada sem fonte. A integração automática depende de uma base/API confiável, cobertura para veículos brasileiros e condições de acesso.
 
-Validação realizada: node --check em app.js, enhancements.js e sw.js; revisão da estrutura do ZIP. Não foi possível concluir um teste visual automatizado em navegador nesta execução. Recomenda-se validar no Android antes de publicar.
+Compatibilidade:
+- Mantém os dados locais existentes e as chaves atuais do armazenamento.
+- Backups antigos continuam compatíveis.
+- Service worker atualizado para renovar o cache.

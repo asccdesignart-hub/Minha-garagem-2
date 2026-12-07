@@ -78,7 +78,6 @@
     <div class="preview-car-area"><img id="previewPhoto" alt="Foto do veículo" hidden><div class="car-placeholder" id="previewCarPlaceholder" aria-hidden="true"><svg viewBox="0 0 360 150"><path d="M35 101 L52 70 Q60 59 80 56 L117 49 L151 20 Q160 12 177 12 H245 Q259 12 269 26 L298 62 L322 72 Q333 77 336 91 L340 111 H24 L28 105 Z" fill="currentColor"/><path d="M128 52 L159 25 Q165 20 178 20 H239 Q250 20 258 31 L280 61 Z" fill="#101923" opacity=".82"/><circle cx="91" cy="109" r="22" fill="#101923" stroke="#91a0ad" stroke-width="7"/><circle cx="279" cy="109" r="22" fill="#101923" stroke="#91a0ad" stroke-width="7"/></svg></div><div class="preview-car-logo" id="previewCarLogo"></div></div>
     <div class="preview-info"><div class="preview-brand" id="previewBrand">VOLKSWAGEN</div><div class="preview-model" id="previewModel">Gol</div><div class="preview-year" id="previewYear">2008</div></div>
   </div>
-  <label>Tipo de veículo<select id="vehicleType"><option value="hatch">Hatch</option><option value="sedan">Sedan</option><option value="suv">SUV</option><option value="picape">Picape</option><option value="moto">Moto</option></select></label>
   <label>Montadora<select id="makeSelect" required></select></label>
   <label>Modelo<select id="modelSelect" required></select></label>
   <button type="button" class="text-action" id="addModelBtn">＋ Meu modelo não está na lista</button>
@@ -94,6 +93,7 @@
     <label class="color-option"><input type="radio" name="carColor" value="Azul" ><span class="color-dot" style="background:#174A91"></span><span>Azul</span></label>
   </div></fieldset>
   <div class="two-fields"><label>Vidros<select id="glassColor"><option value="Claro">Claro</option><option value="Médio" selected>Médio</option><option value="Escuro">Escuro</option><option value="Fumê">Fumê</option></select></label><label>Rodas<select id="wheelColor"><option value="Prata" selected>Prata</option><option value="Cinza">Cinza</option><option value="Grafite">Grafite</option><option value="Preta">Preta</option><option value="Branca">Branca</option></select></label></div>
+  <label>Versão / motorização <span class="optional">(opcional, ajuda na consulta técnica)</span><input id="engineInput" maxlength="80" placeholder="Ex.: 1.0 MPI, 1.6 16V, 2.0 turbo"></label>
   <div class="two-fields"><label>Ano<input id="yearInput" type="number" min="1900" max="2099" value="2008" required></label><label>Placa <span class="optional">(opcional)</span><input id="plateInput" maxlength="8" placeholder="ABC1D23"></label></div>
   <label>Quilometragem atual <span class="optional">(opcional)</span><input id="kmInput" type="number" min="0" placeholder="Ex.: 145000"></label>
   <button class="primary full" type="submit">Salvar veículo</button>

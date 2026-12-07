@@ -1,4 +1,4 @@
-const CACHE='minha-garagem-v22-7-7-white-logos';
+const CACHE='minha-garagem-v22-7-8-cadastro-inteligente';
 const LOGOS=['volkswagen','chevrolet','fiat','ford','honda','toyota','hyundai','jeep','nissan','renault','bmw','mercedes','audi','mitsubishi','peugeot','citroen','byd','kia','chery','suzuki'];
 const CORE=['./','./index.html','./styles.css','./app.js','./enhancements.js','./manifest.json','./icons/icon-192.png','./icons/icon-512.png',...LOGOS.map(x=>`./logos/${x}.svg`),...['hatch','sedan','suv','picape','moto'].flatMap(v=>['original.png','body_mask.png','glass_mask.png','wheels_mask.png',...['branco','prata','cinza','grafite','preto','azul'].map(c=>`carroceria_${c}.png`)].map(f=>`./veiculos_png/${v}/${f}`))];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting())));
