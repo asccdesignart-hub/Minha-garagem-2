@@ -25,7 +25,7 @@ let vehicles=JSON.parse(localStorage.getItem('mg_vehicles')||'[]');let maintenan
 function save(){localStorage.setItem('mg_vehicles',JSON.stringify(vehicles));localStorage.setItem('mg_maintenance',JSON.stringify(maintenance));localStorage.setItem('mg_pending',JSON.stringify(pending));render()}
 function logoUrl(make){
   const slug=CATALOG[make]?.slug;
-  return slug ? `https://cdn.jsdelivr.net/gh/diegojasso/car-logos-SVG@main/logos/${slug}.svg` : '';
+  return slug ? `./logos/${slug}.svg` : '';
 }
 function logoMarkup(make,cls='car-logo'){
   const brand=CATALOG[make],url=logoUrl(make),abbr=brand?.abbr||make.slice(0,3).toUpperCase();
