@@ -148,6 +148,7 @@
 .detail-brand h2{font-size:26px;margin:0}
 .detail-brand p{color:var(--accent2);font:11px 'DM Mono';margin:0}
 .detail-actions-records{display:grid;grid-template-columns:1fr 1fr;margin-top:20px}
+.detail-actions-records #detailTechSearch{grid-column:1 / -1}
 .detail-actions-records button{min-height:44px;font-size:11px;padding:10px 8px}
 .detail-delete{width:100%;margin-top:10px}
 @media(max-width:620px){.vehicle-card{min-height:225px;padding:14px 11px 12px}.vehicle-card .vehicle-card-logo{height:82px}.vehicle-card .vehicle-card-logo .car-logo{max-width:150px}.vehicle-card .car-model{font-size:20px}}
@@ -481,3 +482,7 @@ button,input,select,textarea{font:inherit;max-width:100%}
   color:#fff !important;
   background:transparent !important;
 }
+
+
+/* v22.7.9 — emblemas locais corrigidos e cache-bust dos arquivos de marca */
+.car-logo img, .detail-brand-logo img, .preview-logo img, .preview-logo-inner img{object-fit:contain;max-width:100%;max-height:100%}
