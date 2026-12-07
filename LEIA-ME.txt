@@ -1,13 +1,15 @@
-MINHA GARAGEM v22.7 — ATUALIZAÇÃO DE ABASTECIMENTO E PAINEL
+MINHA GARAGEM v22.7.6 — RESPONSIVIDADE MOBILE-FIRST
 
-Novidades:
-- Cards minimalistas: logo da montadora, modelo, indicador circular da cor cadastrada, ano, placa e quilometragem. As ilustrações dos veículos deixam de aparecer nos cards.
-- Abastecimentos: posto, data, veículo, combustível, litros, valor total e quilometragem; histórico e resumo de gastos/litros/preço médio.
-- Painel: velocidade GPS, velocidade máxima, distância aproximada e duração da sessão.
-- Área de mídia preparada para Media Session do navegador/Android. O controle efetivo de Spotify/YouTube Music requer integração nativa Android e não é simulado nesta versão web.
+Atualização focada na experiência em celulares:
+- Página e conteúdo limitados à largura da tela, sem rolagem horizontal involuntária.
+- Cabeçalho, apresentação e indicadores adaptados a telas estreitas.
+- Abas com rolagem horizontal por toque.
+- Cards de veículos em uma única coluna no celular.
+- Listas, resumos, painel GPS e player reorganizados para telas pequenas.
+- Formulários e janelas com largura e altura limitadas à tela, rolagem interna e campos empilhados em celulares estreitos.
+- Botões, backup e ações reorganizados para não ultrapassar a largura disponível.
+- Layout de telas maiores preservado pelas regras responsivas.
 
-Dados novos de abastecimento são salvos em localStorage (mg_fuel). Os registros anteriores de veículos, manutenção e pendências permanecem nas respectivas chaves.
+Não foram alterados os arquivos de logotipos nem os dados salvos. A atualização não limpa o localStorage.
 
-Antes de substituir a versão publicada, exporte um backup pelo próprio aplicativo. O GPS exige HTTPS e permissão de localização. A distância é estimada pelos pontos GPS e pode variar conforme o sinal.
-
-Validação realizada: sintaxe JavaScript (app.js, enhancements.js, sw.js) e integridade do ZIP. Não foi realizado teste visual em navegador Android nem compilação APK nesta etapa.
+Validação realizada: node --check em app.js, enhancements.js e sw.js; revisão da estrutura do ZIP. Não foi possível concluir um teste visual automatizado em navegador nesta execução. Recomenda-se validar no Android antes de publicar.
