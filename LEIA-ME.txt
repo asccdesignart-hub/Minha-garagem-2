@@ -14,3 +14,7 @@ Compatibilidade:
 - Mantém os dados locais existentes e as chaves atuais do armazenamento.
 - Backups antigos continuam compatíveis.
 - Service worker atualizado para renovar o cache.
+
+
+v22.8.1 — Seletor de anos por modelo
+O seletor agora consulta vehicle-years.json e exibe somente os anos cadastrados para a montadora/modelo escolhido. O atalho “Pesquisar dados técnicos” foi preservado.
