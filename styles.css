@@ -487,3 +487,14 @@ button,input,select,textarea{font:inherit;max-width:100%}
 
 /* v22.7.9 — emblemas locais corrigidos e cache-bust dos arquivos de marca */
 .car-logo img, .detail-brand-logo img, .preview-logo img, .preview-logo-inner img{object-fit:contain;max-width:100%;max-height:100%}
+
+/* Seletor visual de ano - v22.8.0 */
+.year-picker-trigger{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 14px;border:1px solid var(--line,#34414e);border-radius:12px;background:var(--surface,#17232f);color:var(--text,#f4f6f8);font:inherit;font-weight:700;text-align:left;cursor:pointer}
+.year-picker-trigger span:last-child{color:var(--accent,#f4c542);font-size:1.2rem}
+.year-picker{margin:10px 0 16px;padding:14px;border:1px solid var(--line,#34414e);border-radius:14px;background:var(--surface,#17232f)}
+.year-picker[hidden]{display:none}
+.year-picker-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.year-picker-head h3{margin:0;font-size:1.05rem}.year-picker-note{font-size:.82rem;color:var(--muted,#a6b1bc);margin:8px 0 12px}
+.year-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;max-height:240px;overflow:auto;padding:2px;overscroll-behavior:contain}
+.year-option{min-height:40px;border:1px solid var(--line,#34414e);border-radius:9px;background:#111c27;color:var(--text,#f4f6f8);font:inherit;font-weight:600;cursor:pointer}
+.year-option:active,.year-option.selected{background:var(--accent,#f4c542);border-color:var(--accent,#f4c542);color:#101923}
+@media(min-width:560px){.year-grid{grid-template-columns:repeat(6,minmax(0,1fr));max-height:280px}}

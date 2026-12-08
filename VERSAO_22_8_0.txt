@@ -1,0 +1,6 @@
+Minha Garagem v22.8.0
+
+- Substituído o campo de digitação do ano por seletor visual em grade.
+- Anos disponíveis: 1900 a 2026.
+- Criado technical-data.json com 146 modelos do catálogo real e estrutura para dados técnicos por ano/versão.
+- Dados técnicos estão explicitamente pendentes de pesquisa; nenhuma especificação foi inventada.

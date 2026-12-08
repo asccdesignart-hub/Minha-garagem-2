@@ -1,0 +1,3805 @@
+{
+  "schema_version": "1.0",
+  "app_base_version": "22.7.13",
+  "catalog_source": "CATALOG de app.js da versão 22.7.13",
+  "last_year_in_selector": 2026,
+  "note": "Estrutura de trabalho. Nenhuma especificação técnica foi presumida ou marcada como confirmada. Cada versão/motorização precisa de fonte verificável.",
+  "brands": [
+    {
+      "brand": "Volkswagen",
+      "model": "Gol",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Fox",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Polo",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Voyage",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Saveiro",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Golf",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Jetta",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "T-Cross",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Nivus",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Virtus",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Tiguan",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Up!",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Chevrolet",
+      "model": "Celta",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Chevrolet",
+      "model": "Corsa",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Chevrolet",
+      "model": "Prisma",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Chevrolet",
+      "model": "Onix",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Chevrolet",
+      "model": "Spin",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Chevrolet",
+      "model": "Cruze",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Chevrolet",
+      "model": "Tracker",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Chevrolet",
+      "model": "S10",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Chevrolet",
+      "model": "Montana",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Chevrolet",
+      "model": "Meriva",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Chevrolet",
+      "model": "Astra",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Fiat",
+      "model": "Uno",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Fiat",
+      "model": "Palio",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Fiat",
+      "model": "Siena",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Fiat",
+      "model": "Strada",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Fiat",
+      "model": "Argo",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Fiat",
+      "model": "Mobi",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Fiat",
+      "model": "Cronos",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Fiat",
+      "model": "Toro",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Fiat",
+      "model": "Punto",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Fiat",
+      "model": "Idea",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Fiat",
+      "model": "Grand Siena",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Ford",
+      "model": "Ka",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Ford",
+      "model": "Fiesta",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Ford",
+      "model": "EcoSport",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Ford",
+      "model": "Ranger",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Ford",
+      "model": "Fusion",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Ford",
+      "model": "Territory",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Ford",
+      "model": "Courier",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Ford",
+      "model": "Fiesta Sedan",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Honda",
+      "model": "City",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Honda",
+      "model": "Fit",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Honda",
+      "model": "HR-V",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Honda",
+      "model": "WR-V",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Honda",
+      "model": "CR-V",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Honda",
+      "model": "Accord",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Etios",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Yaris",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Hilux",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Toyota",
+      "model": "SW4",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Toyota",
+      "model": "RAV4",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla Cross",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "HB20",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "HB20S",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Creta",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "i30",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Tucson",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Hyundai",
+      "model": " ix35",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Azera",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Santa Fe",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Jeep",
+      "model": "Renegade",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Jeep",
+      "model": "Compass",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Jeep",
+      "model": "Commander",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Jeep",
+      "model": "Wrangler",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Jeep",
+      "model": "Cherokee",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Nissan",
+      "model": "March",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Nissan",
+      "model": "Versa",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Nissan",
+      "model": "Kicks",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Nissan",
+      "model": "Sentra",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Nissan",
+      "model": "Frontier",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Nissan",
+      "model": "Livina",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Renault",
+      "model": "Kwid",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Renault",
+      "model": "Sandero",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Renault",
+      "model": "Logan",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Renault",
+      "model": "Duster",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Renault",
+      "model": "Captur",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Renault",
+      "model": "Oroch",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Renault",
+      "model": "Fluence",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Renault",
+      "model": "Clio",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "BMW",
+      "model": "Série 1",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "BMW",
+      "model": "Série 3",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "BMW",
+      "model": "Série 5",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "BMW",
+      "model": "X1",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "BMW",
+      "model": "X3",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "BMW",
+      "model": "X5",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "BMW",
+      "model": "320i",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "Classe A",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "Classe C",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "Classe E",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "GLA",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "GLC",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "GLE",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "Sprinter",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Audi",
+      "model": "A3",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Audi",
+      "model": "A4",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Audi",
+      "model": "A5",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Audi",
+      "model": "A6",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Audi",
+      "model": "Q3",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Audi",
+      "model": "Q5",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Audi",
+      "model": "Q7",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Mitsubishi",
+      "model": "Lancer",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Mitsubishi",
+      "model": "ASX",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Mitsubishi",
+      "model": "Outlander",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Mitsubishi",
+      "model": "Pajero",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Mitsubishi",
+      "model": "L200 Triton",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Mitsubishi",
+      "model": "Eclipse Cross",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Peugeot",
+      "model": "206",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Peugeot",
+      "model": "207",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Peugeot",
+      "model": "208",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Peugeot",
+      "model": "2008",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Peugeot",
+      "model": "307",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Peugeot",
+      "model": "308",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Peugeot",
+      "model": "3008",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Peugeot",
+      "model": "Partner",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Citroën",
+      "model": "C3",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Citroën",
+      "model": "C4",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Citroën",
+      "model": "C4 Cactus",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Citroën",
+      "model": "Aircross",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Citroën",
+      "model": "C4 Lounge",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Citroën",
+      "model": "Berlingo",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "BYD",
+      "model": "Dolphin",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "BYD",
+      "model": "Dolphin Mini",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "BYD",
+      "model": "Yuan Plus",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "BYD",
+      "model": "Song Plus",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "BYD",
+      "model": "Seal",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "BYD",
+      "model": "King",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Kia",
+      "model": "Picanto",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Kia",
+      "model": "Cerato",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Kia",
+      "model": "Sportage",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Kia",
+      "model": "Sorento",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Kia",
+      "model": "Soul",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Kia",
+      "model": "Bongo",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Chery",
+      "model": "Tiggo 2",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Chery",
+      "model": "Tiggo 5X",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Chery",
+      "model": "Tiggo 7",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Chery",
+      "model": "Tiggo 8",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Chery",
+      "model": "Arrizo 6",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Suzuki",
+      "model": "Jimny",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Suzuki",
+      "model": "Vitara",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Suzuki",
+      "model": "S-Cross",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    },
+    {
+      "brand": "Suzuki",
+      "model": "Swift",
+      "year_ranges": [],
+      "variants": [],
+      "technical_data": {
+        "engine_oil": null,
+        "transmission_oil": null,
+        "coolant": null,
+        "brake_fluid": null,
+        "filters": {
+          "oil": null,
+          "air": null,
+          "fuel": null,
+          "cabin": null
+        },
+        "spark_plugs": null,
+        "battery": null,
+        "tires": null,
+        "tire_pressures": null,
+        "bulbs": null,
+        "maintenance_intervals": null
+      },
+      "sources": [],
+      "verification_status": "not_researched"
+    }
+  ]
+}

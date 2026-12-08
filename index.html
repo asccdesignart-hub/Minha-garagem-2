@@ -4,7 +4,7 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#101923"><meta name="description" content="Controle seus veículos, manutenções e gastos.">
   <link rel="manifest" href="manifest.json"><link rel="icon" href="icons/icon-192.png">
-  <link rel="apple-touch-icon" href="icons/icon-192.png"><link rel="stylesheet" href="styles.css?v=22.7.6">
+  <link rel="apple-touch-icon" href="icons/icon-192.png"><link rel="stylesheet" href="styles.css?v=22.8.0">
   <title>Minha Garagem</title>
 </head>
 <body>
@@ -94,7 +94,8 @@
   </div></fieldset>
   <div class="two-fields"><label>Vidros<select id="glassColor"><option value="Claro">Claro</option><option value="Médio" selected>Médio</option><option value="Escuro">Escuro</option><option value="Fumê">Fumê</option></select></label><label>Rodas<select id="wheelColor"><option value="Prata" selected>Prata</option><option value="Cinza">Cinza</option><option value="Grafite">Grafite</option><option value="Preta">Preta</option><option value="Branca">Branca</option></select></label></div>
   <label>Versão / motorização <span class="optional">(opcional, ajuda na consulta técnica)</span><input id="engineInput" maxlength="80" placeholder="Ex.: 1.0 MPI, 1.6 16V, 2.0 turbo"></label>
-  <div class="two-fields"><label>Ano<input id="yearInput" type="number" min="1900" max="2099" value="2008" required></label><label>Placa <span class="optional">(opcional)</span><input id="plateInput" maxlength="8" placeholder="ABC1D23"></label></div>
+  <div class="two-fields"><label>Ano do veículo<button type="button" id="yearPickerTrigger" class="year-picker-trigger" aria-haspopup="dialog" aria-expanded="false"><span id="yearPickerValue">2026</span><span aria-hidden="true">▦</span></button><input id="yearInput" type="hidden" value="2026"><small>Selecione o ano na grade, sem digitar.</small></label><label>Placa <span class="optional">(opcional)</span><input id="plateInput" maxlength="8" placeholder="ABC1D23"></label></div>
+  <div id="yearPicker" class="year-picker" hidden role="dialog" aria-modal="true" aria-labelledby="yearPickerTitle"><div class="year-picker-head"><div><p class="eyebrow">ANO DO VEÍCULO</p><h3 id="yearPickerTitle">Escolha o ano</h3></div><button type="button" id="yearPickerClose" class="close" aria-label="Fechar seletor">×</button></div><div class="year-picker-note">Toque no ano correspondente ao documento do veículo. A lista vai até 2026.</div><div id="yearGrid" class="year-grid"></div></div>
   <label>Quilometragem atual <span class="optional">(opcional)</span><input id="kmInput" type="number" min="0" placeholder="Ex.: 145000"></label>
   <button class="primary full" type="submit">Salvar veículo</button>
 </form></dialog>
