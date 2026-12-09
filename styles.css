@@ -498,3 +498,30 @@ button,input,select,textarea{font:inherit;max-width:100%}
 .year-option{min-height:40px;border:1px solid var(--line,#34414e);border-radius:9px;background:#111c27;color:var(--text,#f4f6f8);font:inherit;font-weight:600;cursor:pointer}
 .year-option:active,.year-option.selected{background:var(--accent,#f4c542);border-color:var(--accent,#f4c542);color:#101923}
 @media(min-width:560px){.year-grid{grid-template-columns:repeat(6,minmax(0,1fr));max-height:280px}}
+
+
+/* v22.8.4 — Combustíveis Inteligentes (web) */
+.smart-fuel{margin:22px 0 26px;padding:17px;border:1px solid var(--line);border-radius:15px;background:linear-gradient(145deg,#1b2936,#121d28)}
+.smart-fuel-heading,.fuel-source-tools{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.smart-fuel-heading h3,.fuel-history-head h3{margin:3px 0 5px;font-size:20px;color:var(--text)}
+.smart-fuel-sub{margin:0;color:var(--muted);font-size:11px;line-height:1.5}
+.fuel-controls{display:grid;grid-template-columns:1.3fr .8fr auto;align-items:end;gap:10px;margin:16px 0}
+.fuel-controls label,.communityFuelForm label{display:grid;gap:6px;font-size:11px;color:var(--muted)}
+.fuel-controls select,.smart-fuel input,.smart-fuel select{width:100%;min-width:0;padding:11px 12px;border:1px solid var(--line);border-radius:9px;background:#101923;color:var(--text);font:inherit}
+.fuel-map{height:310px;width:100%;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#101923;z-index:0}
+.fuel-map-status{margin:9px 0 14px;color:var(--muted);font-size:10px;line-height:1.5}
+.fuel-source-tools{padding:13px 0;border-top:1px solid var(--line)}
+.fuel-source-tools>div{display:grid;gap:4px;min-width:0}.fuel-source-tools b{font-size:12px;color:var(--text)}.fuel-source-tools small{font-size:10px;color:var(--muted);line-height:1.45}
+.fuel-source-tools .file-label,.fuel-source-tools button{flex:0 0 auto;white-space:nowrap}
+.fuel-price-tabs{display:flex;gap:8px;margin:12px 0;overflow:auto}
+.fuel-price-tab{padding:8px 13px;border:1px solid var(--line);border-radius:20px;background:#ffffff08;color:var(--muted);font-size:10px;white-space:nowrap}
+.fuel-price-tab.active{background:var(--accent);border-color:var(--accent);color:#101923;font-weight:700}
+.smart-fuel-results{display:grid;gap:9px}
+.smart-price-card{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px;border:1px solid var(--line);border-radius:11px;background:#ffffff06}
+.smart-price-main{min-width:0;display:grid;gap:4px}.smart-price-main b{font-size:12px;color:var(--text)}.smart-price-main small{font-size:10px;color:var(--muted);line-height:1.4}
+.smart-price-value{text-align:right;flex:0 0 auto}.smart-price-value strong{display:block;font-size:18px;color:var(--accent)}.smart-price-value small{display:block;font-size:9px;color:var(--muted)}
+.fuel-source-badge{display:inline-flex;width:max-content;padding:3px 7px;border-radius:20px;background:#ffffff12;color:#c6d3df;font-size:8px;font-weight:700;letter-spacing:.4px}
+.fuel-source-badge.community{background:#234538;color:#a9e6c3}.fuel-data-note{margin:14px 0 0;color:var(--muted);font-size:9px;line-height:1.55}
+.fuel-history-head{margin:25px 0 12px}.fuel-history-head h3{font-size:16px}
+.leaflet-container{font:12px 'DM Sans',sans-serif}.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#172431;color:#f4f6f8}.leaflet-popup-content{margin:10px 12px}.leaflet-control-attribution{font-size:8px!important}
+@media(max-width:620px){.smart-fuel{padding:13px}.smart-fuel-heading{align-items:flex-start;flex-wrap:wrap}.smart-fuel-heading h3{font-size:18px}.fuel-controls{grid-template-columns:1fr 1fr}.fuel-controls button{grid-column:1/-1;width:100%}.fuel-map{height:270px}.fuel-source-tools{align-items:flex-start;flex-wrap:wrap}.fuel-source-tools .file-label,.fuel-source-tools button{width:100%;text-align:center}.smart-price-card{align-items:flex-start}.smart-price-value strong{font-size:16px}}

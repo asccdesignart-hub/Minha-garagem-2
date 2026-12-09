@@ -18,3 +18,6 @@ Compatibilidade:
 
 v22.8.1 — Seletor de anos por modelo
 O seletor agora consulta vehicle-years.json e exibe somente os anos cadastrados para a montadora/modelo escolhido. O atalho “Pesquisar dados técnicos” foi preservado.
+
+
+v22.8.2 — Removida a opção de foto do veículo no cadastro e nos detalhes. A ilustração automática e as demais funções foram preservadas.

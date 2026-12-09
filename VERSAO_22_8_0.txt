@@ -1,10 +1,14 @@
-Minha Garagem v22.8.1
+Minha Garagem v22.8.2
 
-- Seletor visual de ano agora é filtrado pela montadora e pelo modelo.
-- Cada modelo do catálogo possui intervalos de anos para seleção.
-- Modelos com períodos interrompidos exibem somente os anos dos intervalos cadastrados.
-- Mantido o botão “Pesquisar dados técnicos” e a navegação para pesquisa online.
-- Mantidos os dados locais, o backup e a estrutura geral do aplicativo.
+- Removida a opção de adicionar foto ao cadastrar um veículo.
+- Removida a exibição de foto nos detalhes do veículo.
+- Mantida a ilustração automática do veículo no cadastro, com personalização de cor, vidros e rodas.
+- Mantidos os cards, dados dos veículos, histórico, backup e demais funcionalidades.
+- Mantido o botão “Pesquisar dados técnicos”.
+- Mantido o seletor de anos filtrado por montadora e modelo (v22.8.1).
 
-Observação:
-Os intervalos de anos são uma base inicial de comercialização no Brasil. Modelos importados e mudanças de geração podem exigir conferência de ano-modelo/documentação.
+
+Versão 22.8.3
+- Removido o rótulo genérico “Veículo” dos cards principais da garagem.
+- Mantida a identificação pelo nome do modelo, cor, ano, placa e quilometragem.
+- Campo de foto do veículo permanece removido do cadastro.
