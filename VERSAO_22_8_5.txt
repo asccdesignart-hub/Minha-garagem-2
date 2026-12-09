@@ -1,0 +1,5 @@
+MINHA GARAGEM — VERSÃO 22.8.5 WEB
+
+Combustíveis Inteligentes: mapa MapLibre com estilo Dark do OpenFreeMap, sem chave/API paga; marcadores com preço quando há registro recente; consulta de postos com três endpoints Overpass alternativos; contribuição de preço vinculada ao posto selecionado; parser ANP com conversão de preços e datas brasileiras.
+
+Os preços colaborativos continuam salvos localmente neste aparelho. Para compartilhar preços entre usuários, é necessário conectar um backend. Preços ANP continuam dependendo de importação manual e não são em tempo real.

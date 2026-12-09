@@ -1,0 +1,6 @@
+MINHA GARAGEM — VERSÃO 22.8.6
+
+Identidade visual atualizada com o novo logotipo minimalista: silhueta frontal de Gol G4, faróis em dourado e fundo azul-petróleo alinhado à interface.
+
+Atualizados: ícones PWA 192/512, favicon, ícone Apple Touch, marca do cabeçalho e marca da tela de boas-vindas.
+Mantida a estrutura WEB em HTML, CSS e JavaScript e as funcionalidades existentes.
