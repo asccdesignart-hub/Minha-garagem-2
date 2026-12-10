@@ -1,0 +1,6 @@
+MINHA GARAGEM — VERSÃO 22.8.8
+
+Identidade visual atualizada com o símbolo sem texto: silhueta frontal de automóvel, faróis dourados e fundo azul-petróleo.
+Atualizados: ícones PWA 192/512, favicon, ícone Apple Touch, marca do cabeçalho e tela de boas-vindas.
+Mantida a estrutura WEB em HTML, CSS e JavaScript e as funcionalidades existentes.
+Cache do service worker atualizado para carregar os novos recursos.

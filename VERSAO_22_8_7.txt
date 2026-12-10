@@ -1,0 +1,1 @@
+MINHA GARAGEM — VERSÃO 22.8.7\n\nBusca de postos reforçada: quatro servidores Overpass, tentativa POST/GET por servidor, timeout ampliado e mensagem de erro mais clara. Mantidos mapa MapLibre, identidade visual e dados locais.\n
