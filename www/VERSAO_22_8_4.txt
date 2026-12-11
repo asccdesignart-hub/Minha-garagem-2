@@ -1,0 +1,15 @@
+MINHA GARAGEM — V22.8.4 WEB
+
+Base: v22.8.3.
+Novidade: Combustíveis Inteligentes na aba Abastecimentos.
+Formato: HTML + CSS + JavaScript (PWA/web).
+
+- Mapa de postos próximos via OpenStreetMap/Overpass.
+- Geolocalização do navegador.
+- Filtro por combustível e raio de busca.
+- Importação manual da planilha oficial ANP por posto (CSV/XLSX).
+- Preços colaborativos identificados separadamente.
+- Registros de preços antigos (>45 dias) não são exibidos como recentes.
+- Histórico pessoal de abastecimentos preservado.
+
+Observações: preços colaborativos ficam locais neste navegador; não são compartilhados. A ANP publica pesquisas periódicas, não preços em tempo real.

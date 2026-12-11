@@ -1,0 +1,23 @@
+{
+  "name": "minha-garagem",
+  "version": "22.8.9",
+  "private": true,
+  "description": "Minha Garagem - aplicativo Android baseado na versao web",
+  "scripts": {
+    "android:add": "cap add android",
+    "android:sync": "cap sync android",
+    "android:build": "cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3",
+    "@capacitor/geolocation": "^7.1.5",
+    "@capacitor/local-notifications": "^7.0.3",
+    "@capacitor/share": "^7.0.2",
+    "@capacitor/filesystem": "^7.1.4",
+    "@capacitor/splash-screen": "^7.0.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}

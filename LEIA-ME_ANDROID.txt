@@ -1,0 +1,35 @@
+MINHA GARAGEM 22.8.8 - PROJETO ANDROID (CAPACITOR)
+
+O QUE ESTA PRONTO
+- Aplicativo web original preservado em www/ (HTML, CSS, JavaScript e dados).
+- Configuracao Capacitor com identificador br.com.minhagaragem.app.
+- Nome do aplicativo: Minha Garagem.
+- Icone aprovado em resources/icon.png.
+- Script PREPARAR_ANDROID.bat para instalar dependencias, criar a plataforma Android, sincronizar e abrir no Android Studio.
+- Estrutura preparada para gerar APK/AAB pelo Android Studio.
+
+REQUISITOS NO COMPUTADOR
+1. Node.js LTS e npm.
+2. Android Studio atualizado, com Android SDK instalado.
+3. JDK 21 (normalmente fornecido pelo Android Studio/Gradle).
+4. Internet na primeira preparacao para baixar dependencias.
+
+COMO PREPARAR
+1. Extraia esta pasta para um local simples, por exemplo C:\Projetos\MinhaGaragem.
+2. Instale Node.js LTS e Android Studio.
+3. Dê dois cliques em PREPARAR_ANDROID.bat.
+4. Aguarde o Capacitor criar a pasta android e abrir o Android Studio.
+5. No Android Studio, aguarde a sincronizacao do Gradle.
+6. Para gerar APK: Build > Build Bundle(s) / APK(s) > Build APK(s).
+
+PARA ATUALIZAR O APP DEPOIS DE ALTERAR O SITE
+Execute no terminal dentro desta pasta:
+  npm install
+  npx cap sync android
+
+OBSERVACOES IMPORTANTES
+- Este pacote e o projeto-fonte Android preparado, nao um APK ja compilado.
+- A compilacao final exige Android SDK/Gradle no computador.
+- A versao WEB permanece dentro de www/ e pode continuar sendo publicada separadamente.
+- Recursos que consultam mapas, postos e servicos externos precisam de internet. O conteudo local e os registros do app permanecem no aparelho conforme a implementacao web existente.
+- A integracao nativa de controles de midia de outros aplicativos ainda depende de desenvolvimento Android especifico; o proprio app ja informa essa limitacao na interface.

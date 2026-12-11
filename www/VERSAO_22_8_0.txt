@@ -1,0 +1,14 @@
+Minha Garagem v22.8.2
+
+- Removida a opção de adicionar foto ao cadastrar um veículo.
+- Removida a exibição de foto nos detalhes do veículo.
+- Mantida a ilustração automática do veículo no cadastro, com personalização de cor, vidros e rodas.
+- Mantidos os cards, dados dos veículos, histórico, backup e demais funcionalidades.
+- Mantido o botão “Pesquisar dados técnicos”.
+- Mantido o seletor de anos filtrado por montadora e modelo (v22.8.1).
+
+
+Versão 22.8.3
+- Removido o rótulo genérico “Veículo” dos cards principais da garagem.
+- Mantida a identificação pelo nome do modelo, cor, ano, placa e quilometragem.
+- Campo de foto do veículo permanece removido do cadastro.

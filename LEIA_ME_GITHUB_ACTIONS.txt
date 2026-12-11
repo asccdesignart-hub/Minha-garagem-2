@@ -1,0 +1,21 @@
+MINHA GARAGEM — COMPILACAO ANDROID SEM ANDROID STUDIO
+
+1. Crie um repositorio no GitHub (ou use o existente).
+2. Envie TODOS os arquivos e pastas deste ZIP para a RAIZ do repositorio.
+   Atenção: www/, package.json, capacitor.config.json e .github/ devem ficar na raiz.
+3. Abra o repositorio > Actions > Gerar APK Android > Run workflow.
+4. Espere a compilacao terminar e abra o job concluido.
+5. Em Artifacts, baixe Minha-Garagem-Android-debug. Extraia e instale app-debug.apk no Android.
+
+O APK e de testes (debug), assinado automaticamente pelo ambiente de compilacao.
+Nao serve como pacote de publicacao na Play Store; para distribuir atualizacoes
+confiaveis sera necessario configurar assinatura release persistente.
+
+IMPORTANTE: este fluxo gera o APK. Ele NAO adiciona automaticamente
+funcionalidades nativas como notificacoes, GPS em segundo plano, backup
+por e-mail ou controles de musica. Essas integracoes precisam ser implementadas
+e testadas separadamente. Mapas e consulta de postos continuam dependendo
+de internet e de servicos externos.
+
+Se o repositorio ja contem uma versao antiga da aplicacao, faça backup antes
+de substituir os arquivos.

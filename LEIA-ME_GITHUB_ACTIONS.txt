@@ -1,0 +1,18 @@
+MINHA GARAGEM 22.8.9 — PACOTE ANDROID / GITHUB ACTIONS
+
+Este pacote preserva a aplicação web existente em www/ e prepara a compilação Android com Capacitor 7.
+
+COMPILAÇÃO
+- O workflow .github/workflows/android-apk.yml valida app.js e enhancements.js, instala as dependências, cria o projeto Android e gera app-debug.apk.
+- Não exige Android Studio no computador do usuário. A compilação ocorre no GitHub Actions.
+- O APK debug é para instalação/testes. Publicação na Play Store exige assinatura release e configuração de distribuição.
+
+RECURSOS PREPARADOS
+- Identidade visual nova aplicada aos ícones PWA, favicon e ícone de compilação Android.
+- Dependências Capacitor para geolocalização, notificações locais, compartilhamento, sistema de arquivos e splash screen.
+- Tela de abertura nativa configurada.
+
+IMPORTANTE — HONESTIDADE DE IMPLEMENTAÇÃO
+A inclusão dos plugins e a geração do APK não significa que todos os fluxos nativos já estejam conectados à interface. GPS atualmente tem implementação web; integração nativa de geolocalização, notificações agendadas, compartilhamento de backup por e-mail e controles de mídia Android precisam de integração e testes específicos antes de serem considerados concluídos.
+
+Os preços colaborativos ainda são locais ao aparelho e a pesquisa de postos depende de serviços externos. Não há backend compartilhado neste pacote.

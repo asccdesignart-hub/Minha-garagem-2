@@ -1,0 +1,527 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--bg:#101923;--panel:#172330;--panel2:#1d2b39;--line:#2b3b4b;--text:#f3f5f6;--muted:#91a0ad;--accent:#e8a84a;--accent2:#f3c477;--green:#78c6a3}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#1b2d3c 0,transparent 38%),var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;min-height:100vh}.topbar{height:76px;border-bottom:1px solid #ffffff12;display:flex;align-items:center;justify-content:space-between;padding:0 max(22px,calc((100% - 1120px)/2));}.brand{display:flex;gap:12px;align-items:center;color:var(--text);text-decoration:none;font-size:13px;letter-spacing:1.5px}.brand small{display:block;color:var(--muted);font:9px 'DM Mono';letter-spacing:1.3px;margin-top:3px}.brand-mark{width:44px;height:44px;object-fit:cover;border:1px solid #344653;border-radius:11px;display:block;flex:0 0 44px}.install-btn,.secondary{background:transparent;border:1px solid var(--line);border-radius:9px;color:var(--text);padding:10px 13px;font:600 12px Manrope;cursor:pointer}.shell{max-width:1120px;margin:auto;padding:42px 24px 24px}.hero{display:flex;justify-content:space-between;align-items:center;min-height:220px;padding:18px 5px 34px}.eyebrow{font:500 10px 'DM Mono';letter-spacing:2px;color:var(--accent);margin:0 0 10px}.hero h1{font-size:clamp(42px,7vw,68px);line-height:.99;letter-spacing:-3px;margin:0;font-weight:800}.hero h1 em{font-style:normal;color:var(--accent)}.sub{color:var(--muted);font-size:13px;max-width:380px;line-height:1.7;margin-top:18px}.hero-art{width:190px;height:160px;position:relative;display:grid;place-items:center;color:#e8a84a33;font:800 66px 'DM Mono';border:1px solid #e8a84a20;border-radius:50%;margin-right:6%;}.orbit{position:absolute;inset:15px -17px;border:1px solid #e8a84a35;border-radius:50%;transform:rotate(-25deg)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:5px 0 35px}.stats article{background:#ffffff08;border:1px solid #ffffff10;border-radius:12px;padding:16px 18px}.stats span{display:block;font:10px 'DM Mono';letter-spacing:1px;color:var(--muted)}.stats strong{display:block;font-size:22px;margin-top:8px}.tabs{display:flex;gap:22px;border-bottom:1px solid var(--line);margin-bottom:27px}.tab{background:none;border:0;color:var(--muted);padding:0 2px 13px;font:600 13px Manrope;cursor:pointer;border-bottom:2px solid transparent}.tab.active{color:var(--text);border-color:var(--accent)}.section-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}.section-head h2,.dialog h2{font-size:24px;letter-spacing:-.8px;margin:0}.primary{border:0;background:var(--accent);color:#1b2025;padding:12px 16px;border-radius:9px;font:800 12px Manrope;cursor:pointer}.primary:active{transform:translateY(1px)}.vehicle-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(245px,1fr));gap:15px}.vehicle-card{position:relative;overflow:hidden;background:linear-gradient(145deg,#1c2b39,#15212c);border:1px solid var(--line);border-radius:14px;padding:18px;cursor:pointer;transition:.2s}.vehicle-card:hover{border-color:#b98745;transform:translateY(-2px)}.vehicle-card:after{content:'';position:absolute;width:130px;height:130px;border:1px solid #e8a84a18;border-radius:50%;right:-50px;top:48px}.car-top{display:flex;align-items:center;gap:12px;min-height:54px}.car-logo{width:48px;height:48px;background:#f2f4f5;border-radius:10px;padding:7px;display:grid;place-items:center;flex-shrink:0}.car-logo img{width:100%;height:100%;object-fit:contain}.car-logo .fallback{display:none;color:#172330;font:800 12px 'DM Mono'}.car-brand{font:500 9px 'DM Mono';letter-spacing:1.3px;color:var(--muted);text-transform:uppercase}.car-model{font-size:25px;font-weight:800;letter-spacing:-1px;margin:17px 0 2px}.car-year{font:12px 'DM Mono';color:var(--accent2)}.car-meta{display:flex;gap:12px;color:var(--muted);font:10px 'DM Mono';margin-top:19px;padding-top:13px;border-top:1px solid var(--line)}.empty{border:1px dashed #405263;border-radius:14px;padding:42px 18px;text-align:center;color:var(--muted)}.empty-icon{margin:0 auto 12px;width:42px;height:42px;border-radius:50%;background:#e8a84a16;color:var(--accent);font-size:25px;display:grid;place-items:center}.empty h3{color:var(--text);font-size:16px;margin:0 0 7px}.empty p{font-size:12px;margin:0 0 18px}.data-tools{margin-top:38px;border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;align-items:center;justify-content:space-between;gap:15px}.data-tools b{font-size:12px}.data-tools small{display:block;color:var(--muted);font-size:10px;margin-top:4px}.tool-actions{display:flex;gap:8px}.file-label{display:inline-flex;align-items:center}.file-label input{display:none}footer{text-align:center;color:#657584;font:9px 'DM Mono';letter-spacing:1.3px;padding:35px 0 10px}footer span{color:var(--accent)}.dialog{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:16px;width:min(92vw,470px);max-height:90vh;padding:22px;box-shadow:0 25px 90px #0009}.dialog::backdrop{background:#050a10bb;backdrop-filter:blur(5px)}.dialog form{display:flex;flex-direction:column;gap:14px}.dialog-head{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:5px}.close{background:none;border:0;color:var(--muted);font-size:27px;cursor:pointer}.dialog label{display:flex;flex-direction:column;gap:7px;font-size:11px;color:#c8d0d7;font-weight:700}.dialog input,.dialog select,.dialog textarea{width:100%;background:#101923;border:1px solid var(--line);border-radius:8px;color:var(--text);padding:12px;font:13px Manrope;outline:none}.dialog input:focus,.dialog select:focus,.dialog textarea:focus{border-color:var(--accent)}.two-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}.optional{font-weight:400;color:var(--muted)}.preview{background:linear-gradient(140deg,#223546,#121d28);border:1px solid #425365;border-radius:12px;text-align:center;padding:17px 10px;margin:0 0 3px}.preview-logo{width:52px;height:52px;background:#f5f6f7;border-radius:11px;padding:8px;margin:0 auto 8px;display:grid;place-items:center}.preview-logo img{width:100%;height:100%;object-fit:contain}.preview-logo span{display:none;color:#172330;font:800 12px 'DM Mono'}.preview-brand{font:10px 'DM Mono';letter-spacing:1.5px;color:var(--muted)}.preview-model{font-size:25px;font-weight:800;margin-top:3px}.preview-year{font:11px 'DM Mono';color:var(--accent);margin-top:3px}.full{width:100%;margin-top:4px}.maintenance-list{display:grid;gap:10px}.maintenance-item{background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:14px;display:flex;justify-content:space-between;gap:12px}.maintenance-item b{font-size:13px}.maintenance-item small{display:block;color:var(--muted);font-size:10px;margin-top:5px}.maintenance-item strong{color:var(--accent2);font:12px 'DM Mono';white-space:nowrap}.detail-logo{display:flex;align-items:center;gap:13px;margin:15px 0 22px}.detail-logo .car-logo{width:58px;height:58px}.detail-logo h2{font-size:26px;margin:0}.detail-logo p{color:var(--muted);font:10px 'DM Mono';margin:3px 0}.detail-actions{display:flex;gap:8px;margin-top:18px}.danger{border:1px solid #8e4d4d;background:transparent;color:#f0a0a0;padding:10px 13px;border-radius:8px;font:600 11px Manrope}.detail-row{border-top:1px solid var(--line);padding:11px 0;display:flex;justify-content:space-between;font-size:12px}.detail-row span{color:var(--muted)}[hidden]{display:none!important}
+@media(max-width:620px){.shell{padding:28px 17px 20px}.topbar{padding:0 17px;height:67px}.hero{min-height:190px}.hero-art{width:110px;height:110px;font-size:40px;margin:0}.hero h1{font-size:48px}.sub{font-size:11px;max-width:260px}.stats{gap:7px}.stats article{padding:12px 10px}.stats span{font-size:8px;letter-spacing:.5px}.stats strong{font-size:16px}.section-head h2{font-size:21px}.primary{padding:11px 12px;font-size:10px}.data-tools{align-items:flex-start;flex-direction:column}.tool-actions{width:100%}.tool-actions>*{flex:1;justify-content:center;text-align:center}.vehicle-grid{grid-template-columns:1fr 1fr;gap:9px}.vehicle-card{padding:13px}.car-logo{width:39px;height:39px;padding:6px}.car-top{gap:8px}.car-brand{font-size:8px;letter-spacing:.6px}.car-model{font-size:21px;margin-top:14px}.car-meta{font-size:8px;gap:7px}.empty{padding:32px 14px}}
+@media(max-width:370px){.vehicle-grid{grid-template-columns:1fr}.hero-art{display:none}}
+
+
+/* Atualização: foto do veículo, cor e logotipo em destaque */
+.vehicle-card{min-height:230px;padding:16px 17px 14px;background:linear-gradient(145deg,#1c2b39,#15212c)}
+.vehicle-card .car-top{position:relative;z-index:2;min-height:24px}
+.vehicle-card .car-top .car-logo{display:none}
+.vehicle-card .car-brand{font-size:9px;letter-spacing:1.4px}
+.vehicle-card .car-model{position:relative;z-index:2;font-size:26px;margin:9px 0 1px;max-width:68%}
+.vehicle-card .car-year{position:relative;z-index:2}
+.vehicle-card .car-photo{width:100%;height:105px;object-fit:contain;object-position:center;margin:8px 0 0;position:relative;z-index:1}
+.vehicle-card .car-placeholder-card{width:100%;height:105px;display:grid;place-items:center;color:var(--vehicle-color,#aeb8c0);margin-top:8px}
+.vehicle-card .car-placeholder-card svg{width:90%;height:100%;filter:drop-shadow(0 8px 8px #0005)}
+.vehicle-card .car-watermark{position:absolute;right:13px;top:50px;width:112px;height:112px;display:grid;place-items:center;opacity:.17;z-index:0;pointer-events:none}
+.vehicle-card .car-watermark img{width:100%;height:100%;object-fit:contain;filter:grayscale(1) brightness(2)}
+.vehicle-card .car-meta{position:relative;z-index:2;margin-top:8px}
+.preview{padding:12px 15px;text-align:left;overflow:hidden}
+.preview-car-area{height:142px;position:relative;display:grid;place-items:center;overflow:hidden}
+.preview-car-area>img{width:100%;height:100%;object-fit:contain}
+.car-placeholder{width:100%;height:100%;display:grid;place-items:center;color:var(--vehicle-color,#b6c0c8)}
+.car-placeholder svg{width:100%;height:100%;filter:drop-shadow(0 8px 8px #0005)}
+.preview-car-logo{position:absolute;right:8px;top:8px;width:66px;height:66px;opacity:.72}
+.preview-car-logo img{width:100%;height:100%;object-fit:contain;filter:grayscale(1) brightness(1.7)}
+.preview-info{padding:3px 5px 5px}
+.preview-brand{font:10px 'DM Mono';letter-spacing:1.5px;color:var(--muted)}
+.preview-model{font-size:26px;font-weight:800;margin-top:2px}
+.preview-year{font:12px 'DM Mono';color:var(--accent);margin-top:2px}
+.upload-label input{padding:9px!important;font-size:11px!important}
+.upload-label small{color:var(--muted);font-size:10px;font-weight:400}
+.color-field{border:0;padding:0;margin:0}
+.color-field legend{font-size:11px;color:#c8d0d7;font-weight:700;margin-bottom:9px}
+.color-options{display:flex;gap:10px}
+.color-option{display:flex;align-items:center;gap:6px;background:#101923;border:1px solid var(--line);padding:8px 10px;border-radius:9px;font-size:11px!important;cursor:pointer}
+.color-option input{width:auto!important;accent-color:var(--accent);padding:0!important}
+.color-dot{width:17px;height:17px;border-radius:50%;border:1px solid #ffffff55;display:inline-block}
+.color-dot.silver{background:linear-gradient(135deg,#e4e7e9,#8e9aa3)}
+.color-dot.black{background:#171a1f}
+.color-dot.white{background:#f4f4ef}
+.text-action{align-self:flex-start;background:none;border:0;color:var(--accent2);font:600 11px Manrope;padding:0 0 3px;cursor:pointer}
+.vehicle-card .car-color-label{position:absolute;right:14px;bottom:48px;font:9px 'DM Mono';color:var(--muted);z-index:2}
+@media(max-width:620px){.vehicle-card{min-height:220px}.vehicle-card .car-photo,.vehicle-card .car-placeholder-card{height:95px}.preview-car-area{height:125px}.color-options{gap:6px}.color-option{padding:7px 8px}}
+
+.detail-photo{width:100%;max-height:190px;object-fit:contain;background:#101923;border-radius:10px;margin:8px 0}.detail-logo{justify-content:space-between}.detail-watermark{width:90px;height:75px;opacity:.7}.detail-watermark .car-logo{width:100%;height:100%;background:transparent;padding:0}.detail-watermark .car-logo img{filter:grayscale(1) brightness(1.7)}
+
+
+/* Tela de boas-vindas */
+.intro-screen{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:18px;background:radial-gradient(ellipse at 50% 5%,#263c4d 0%,#101923 52%,#0b1118 100%);overflow-y:auto}
+.intro-screen.is-hidden{display:none}
+.intro-card{width:min(100%,430px);padding:27px 25px 22px;border:1px solid #425365;border-radius:22px;background:linear-gradient(155deg,#1b2b39ed,#111b25f5);box-shadow:0 28px 90px #0008;position:relative;overflow:hidden}
+.intro-brand{display:flex;align-items:center;gap:11px;color:#dce4e9;font:11px 'DM Mono';letter-spacing:1.1px}
+.intro-brand b{color:#fff}
+.intro-mark{width:42px;height:42px;object-fit:cover;display:block;border:1px solid #344653;border-radius:11px;flex:0 0 42px}
+.intro-visual{height:142px;position:relative;display:grid;place-items:center;color:#b7c3cc;margin:12px 0 10px}
+.intro-visual svg{width:86%;height:100%;position:relative;z-index:2;filter:drop-shadow(0 12px 14px #0008)}
+.intro-orbit{position:absolute;border:1px solid #d79a4233;border-radius:50%;transform:rotate(-17deg)}
+.orbit-one{width:230px;height:95px}
+.orbit-two{width:290px;height:125px;border-color:#91a0ad22}
+.intro-card .eyebrow{margin:8px 0 9px;color:#d79a42}
+.intro-card h1{font-size:43px;line-height:.98;letter-spacing:-2px;margin:0}
+.intro-card h1 em{font-style:normal;color:#e2ad65}
+.intro-copy{color:#aab8c5;font-size:12px;line-height:1.6;max-width:320px;margin:12px 0 18px}
+.intro-features{display:grid;gap:12px;margin-bottom:20px}
+.intro-features>div{display:flex;align-items:center;gap:12px}
+.intro-features>div>span{font:11px 'DM Mono';color:#d79a42;border:1px solid #d79a4244;border-radius:8px;padding:8px}
+.intro-features p{margin:0;display:grid;gap:3px}
+.intro-features b{font-size:11px;color:#edf2f5}
+.intro-features small{font-size:10px;color:#8fa0ae}
+.intro-enter{width:100%;display:flex;justify-content:space-between;align-items:center;padding:14px 16px;font-size:12px}
+.intro-enter span{font-size:18px}
+.intro-remember{display:flex;justify-content:center;align-items:center;gap:7px;margin-top:14px;color:#8796a3;font-size:10px;font-weight:500}
+.intro-remember input{accent-color:#d79a42}
+@media(max-height:760px){.intro-card{padding:19px 21px 16px}.intro-visual{height:105px;margin:6px 0}.intro-card h1{font-size:36px}.intro-copy{margin:8px 0 12px}.intro-features{gap:8px;margin-bottom:13px}}
+
+/* v8 — cartão reorganizado e símbolo da montadora em destaque */
+.vehicle-card{position:relative;overflow:hidden;min-height:220px}
+.vehicle-card .car-top{position:relative;z-index:2;min-height:20px}
+.vehicle-card .car-top .car-logo{display:none}
+.vehicle-card .car-brand{position:relative;z-index:2;display:block;max-width:64%;font-size:9px;letter-spacing:1.2px}
+.vehicle-card .car-model{position:relative;z-index:2;display:block;max-width:66%;margin:12px 0 2px;font-size:24px;line-height:1.12;overflow-wrap:anywhere}
+.vehicle-card .car-year{position:relative;z-index:2;display:block;max-width:64%;margin-bottom:5px}
+.vehicle-card .car-watermark{position:absolute;right:12px;top:40px;width:108px;height:108px;display:grid;place-items:center;opacity:1;z-index:1;pointer-events:none}
+.vehicle-card .car-watermark .car-logo{width:100%;height:100%;display:grid;place-items:center;background:transparent!important;border:0!important;border-radius:0!important;padding:0!important}
+.vehicle-card .car-watermark .car-logo img{display:block;width:100%;height:100%;object-fit:contain;filter:none!important}
+.vehicle-card .car-watermark .car-logo .fallback{width:100%;height:100%;place-items:center;color:var(--accent2);font:800 20px 'DM Mono';background:transparent}
+.vehicle-card .car-photo,.vehicle-card .car-placeholder-card{position:relative;z-index:2}
+.preview-car-logo{opacity:1;filter:none}
+.preview-car-logo img{filter:none!important}
+.preview-logo-inner{width:100%;height:100%;display:grid;place-items:center;background:transparent!important;padding:0!important;border:0!important}
+.preview-logo-inner img{width:100%;height:100%;object-fit:contain;filter:none!important}
+.preview-logo-inner .fallback{display:grid;place-items:center;color:var(--accent2);font-weight:800}
+@media(max-width:620px){
+ .vehicle-card{min-height:205px}
+ .vehicle-card .car-watermark{right:8px;top:42px;width:82px;height:82px}
+ .vehicle-card .car-model{max-width:68%;font-size:20px}
+}
+
+/* v9 — ilustração do veículo em destaque e logo discreto */
+.vehicle-card{min-height:226px}
+.vehicle-card .car-top{display:flex;align-items:center;justify-content:space-between;min-height:38px;position:relative;z-index:3}
+.vehicle-card .car-top .car-logo{display:grid!important;width:34px;height:34px;padding:3px!important;background:transparent!important;border:0!important;border-radius:0!important;opacity:.9}
+.vehicle-card .car-top .car-logo img{width:100%;height:100%;object-fit:contain;filter:grayscale(1) brightness(0) invert(1)!important;opacity:.88}
+.vehicle-card .car-top .car-logo .fallback{display:none!important}
+.vehicle-card .car-watermark{display:none!important}
+.vehicle-card .car-model{margin-top:7px;max-width:100%;font-size:23px}
+.vehicle-card .car-year{margin-bottom:0}
+.vehicle-card .car-placeholder-card{width:100%;height:102px;margin:3px 0 0;display:flex;align-items:center;justify-content:center;position:relative;z-index:1;background:transparent}
+.vehicle-card .car-placeholder-card svg{width:100%;height:100%;max-width:290px;filter:drop-shadow(0 7px 8px #0005)}
+.vehicle-card .car-photo{width:100%;height:102px;object-fit:contain;object-position:center;margin:3px 0 0;position:relative;z-index:1}
+.vehicle-card .car-color-label{position:relative;z-index:2;margin-top:0}
+.preview-car-logo{width:42px;height:42px;opacity:.9}
+@media(max-width:620px){
+ .vehicle-card{min-height:220px}
+ .vehicle-card .car-top .car-logo{width:30px;height:30px}
+ .vehicle-card .car-model{font-size:21px}
+ .vehicle-card .car-placeholder-card,.vehicle-card .car-photo{height:92px}
+}
+
+/* v10 — separação entre manutenção e aprimoramentos */
+.record-tabs{display:flex;gap:9px;padding:5px;background:#17232f;border:1px solid var(--line);border-radius:13px;margin:18px 0 10px}
+.record-tab{flex:1;min-height:44px;border:1px solid transparent;border-radius:9px;background:transparent;color:var(--muted);font:600 13px inherit;cursor:pointer;padding:8px 10px}
+.record-tab span{display:inline-grid;place-items:center;min-width:22px;height:22px;margin-left:5px;padding:0 5px;border-radius:20px;background:#263543;color:#b8c4cd;font:11px 'DM Mono'}
+.record-tab.active{background:#263543;border-color:#405263;color:var(--text)}
+.record-tab.active span{background:var(--accent);color:#17202a}
+.record-hint{margin:0 2px 15px;color:var(--muted);font-size:12px}
+.maintenance-item{align-items:center}
+.maintenance-item small{display:block;line-height:1.5}
+#upgradeCategoryWrap[hidden],#maintenanceKmWrap[hidden]{display:none}
+@media(max-width:420px){.record-tab{font-size:12px;padding:7px 5px}}
+
+/* v11 — vetores com silhuetas e detalhes próprios por carroceria */
+.vehicle-card .car-placeholder-card{height:112px;margin:3px 0 0;display:flex;align-items:center;justify-content:center;background:transparent}
+.vehicle-card .car-placeholder-card svg{width:100%;height:100%;max-width:300px;overflow:visible;filter:drop-shadow(0 7px 7px #0006)}
+.vehicle-card .car-placeholder-card.pickup svg{max-width:310px}
+.vehicle-card .car-placeholder-card.suv svg{max-width:300px}
+.vehicle-card .car-placeholder-card.sedan svg{max-width:300px}
+.vehicle-card .car-placeholder-card.hatch svg{max-width:290px}
+.vehicle-card .car-placeholder-card path{vector-effect:non-scaling-stroke}
+@media(max-width:620px){.vehicle-card .car-placeholder-card{height:104px}.vehicle-card .car-placeholder-card svg{max-width:270px}}
+
+/* v19: logotipo compacto na tela de detalhes */
+.detail-brand{display:flex;flex-direction:row;align-items:center;justify-content:flex-start;text-align:left;gap:16px;margin:12px 0 22px}
+.detail-brand-logo{flex:0 0 76px!important;width:76px!important;height:76px!important;min-width:76px!important;max-width:76px!important;max-height:76px!important;display:grid;place-items:center;overflow:hidden;background:transparent!important;border:0!important;padding:4px!important}
+.detail-brand-logo img{display:block;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain;filter:grayscale(1) brightness(0) invert(1)!important;opacity:1}
+.detail-brand-logo .fallback{display:none!important}
+.detail-brand-info{display:flex;flex-direction:column;align-items:flex-start;gap:5px;min-width:0}
+.detail-brand-info h2{font-size:26px;margin:0;overflow-wrap:anywhere}
+.detail-brand-info p{color:var(--accent2);font:11px 'DM Mono';margin:0}
+.detail-actions-records{display:grid;grid-template-columns:1fr 1fr;margin-top:20px}
+.detail-actions-records #detailTechSearch{grid-column:1 / -1}
+.detail-actions-records button{min-height:44px;font-size:11px;padding:10px 8px}
+.detail-delete{width:100%;margin-top:10px}
+@media(max-width:620px){.vehicle-card{min-height:225px;padding:14px 11px 12px}.vehicle-card .vehicle-card-logo{height:82px}.vehicle-card .vehicle-card-logo .car-logo{max-width:150px}.vehicle-card .car-model{font-size:20px}}
+
+.vehicle-card .car-color-label{display:none!important}
+
+/* v20 — central de pendências do veículo */
+.pending-summary{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:16px 0}
+.pending-summary>div{display:flex;flex-direction:column;gap:5px;padding:13px 12px;background:#17232f;border:1px solid var(--line);border-radius:12px;min-width:0}
+.pending-summary strong{font-size:20px;line-height:1.1;color:var(--text);overflow-wrap:anywhere}
+.pending-summary span{font-size:9px;letter-spacing:.8px;color:var(--muted);font-weight:700}
+.pending-filters{display:flex;gap:7px;margin:4px 0 14px;overflow:auto}
+.pending-filter{border:1px solid var(--line);background:#17232f;color:var(--muted);border-radius:20px;padding:8px 13px;font-size:11px;font-weight:700;white-space:nowrap;cursor:pointer}
+.pending-filter.active{background:var(--accent);border-color:var(--accent);color:#17202a}
+.pending-list{display:grid;gap:10px}
+.pending-item{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;padding:14px;background:#17232f;border:1px solid var(--line);border-radius:13px}
+.pending-item.is-done{opacity:.72}
+.pending-item-main{min-width:0;flex:1}
+.pending-title-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.pending-title-row>b{font-size:13px;color:var(--text)}
+.pending-item small{display:block;color:var(--muted);font-size:10px;margin-top:6px;line-height:1.5}
+.pending-item p{font-size:11px;color:#b9c5ce;line-height:1.5;margin:8px 0 0;white-space:pre-wrap}
+.priority{font-size:9px;font-weight:800;border-radius:20px;padding:4px 7px;background:#34404b;color:#d2dbe2}
+.priority-high{background:#572f32;color:#ffb9b5}.priority-medium{background:#55452b;color:#f3d18e}.priority-low{background:#29463c;color:#a9ddc2}
+.pending-bottom{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px;color:var(--muted);font-size:10px}
+.pending-bottom b{color:var(--text)}
+.pending-actions{display:flex;flex-direction:column;align-items:flex-end;gap:7px;flex-shrink:0}
+.pending-actions button{font-size:10px;padding:8px 10px;min-height:32px}
+.icon-action{width:32px;height:32px;border:1px solid var(--line);border-radius:9px;background:transparent;color:var(--muted);font-size:19px;cursor:pointer}
+@media(max-width:420px){.pending-summary{gap:6px}.pending-summary>div{padding:10px 8px}.pending-summary strong{font-size:16px}.pending-summary span{font-size:8px}.pending-item{padding:11px;gap:7px}}
+
+/* Biblioteca local de ilustrações por modelo — v21 */
+.vehicle-card .car-placeholder-card.car-art{width:100%;height:105px;display:flex;align-items:center;justify-content:center;margin-top:8px;overflow:hidden}
+.vehicle-card .car-illustration-img{display:block;width:100%;height:100%;object-fit:contain;filter:none;mix-blend-mode:normal}
+@media(max-width:620px){.vehicle-card .car-placeholder-card.car-art{height:95px}}
+
+
+/* Assistente de voz — adição à estrutura visual original da v21 */
+.voice-assistant-btn{display:inline-flex;align-items:center;gap:11px;margin-top:17px;padding:9px 15px 9px 9px;border:1px solid #e8a84a55;border-radius:12px;background:#ffffff08;color:var(--text);text-align:left;cursor:pointer}.voice-mic{width:37px;height:37px;display:grid;place-items:center;border-radius:10px;background:#e8a84a1c;color:var(--accent);font-size:24px}.voice-assistant-btn b,.voice-assistant-btn small{display:block}.voice-assistant-btn b{font-size:11px}.voice-assistant-btn small{margin-top:3px;color:var(--muted);font-size:9px}.voice-inline{margin-top:12px;max-width:460px;padding:12px;border:1px solid var(--line);border-radius:12px;background:#ffffff08}.voice-inline[hidden]{display:none}.voice-inline textarea{width:100%;background:#101923;border:1px solid var(--line);border-radius:8px;color:var(--text);padding:10px;font:13px Manrope;resize:vertical}.voice-inline .secondary{margin-top:8px}.voice-confirm{margin-top:10px}.voice-assistant-btn.is-listening{border-color:var(--accent);box-shadow:0 0 0 3px #e8a84a22}.voice-assistant-btn.is-listening .voice-mic{background:var(--accent);color:#101923;animation:voicePulse 1s infinite alternate}@keyframes voicePulse{to{transform:scale(1.08);opacity:.7}}.voice-help{color:var(--muted);font-size:12px;line-height:1.6}.voice-start{width:100%;display:flex;align-items:center;justify-content:center;gap:10px;padding:15px;border:1px solid #e8a84a55;border-radius:12px;background:#e8a84a12;color:var(--accent);cursor:pointer}.voice-start span{font-size:25px}.voice-status{min-height:18px;color:var(--muted);font-size:11px;text-align:left}.voice-transcript-label{display:block;color:#c8d0d7;font-size:11px;font-weight:700;margin:12px 0 7px}.voice-result{margin-top:12px;padding:12px;border:1px solid var(--line);border-radius:10px;background:#ffffff08;color:var(--text);font-size:12px;line-height:1.7}@media(max-width:620px){.voice-assistant-btn{margin-top:13px}}
+
+
+/* Vetores minimalistas personalizáveis v22.4 */
+.color-options-wrap{flex-wrap:wrap;row-gap:8px}
+.color-options-wrap .color-option{padding:7px 8px}
+.color-options-wrap .color-option input{position:absolute;opacity:0;pointer-events:none}
+.color-options-wrap .color-option:has(input:checked){border-color:var(--accent);background:#1a2936}
+.vehicle-card .car-placeholder-card svg,.preview-car-area .car-placeholder svg{width:100%;height:100%;display:block;object-fit:contain}
+.vehicle-card .car-placeholder-card{overflow:hidden}
+.preview-car-area .car-placeholder{color:inherit}
+
+/* Ilustrações PNG aprovadas com máscaras de personalização */
+.vehicle-png-art{position:relative;width:100%;height:100%;min-height:90px;display:flex;align-items:center;justify-content:center;overflow:visible}
+.vehicle-png-base{display:block;width:100%;height:100%;max-width:100%;object-fit:contain;position:relative;z-index:1}
+.vehicle-png-mask{position:absolute;inset:0;display:block;pointer-events:none;z-index:2;-webkit-mask-image:var(--mask-url);mask-image:var(--mask-url);-webkit-mask-size:contain;mask-size:contain;-webkit-mask-position:center;mask-position:center;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
+.vehicle-png-mask.glass-mask{background:var(--glass-tint)}
+.vehicle-png-mask.wheel-mask{background:var(--wheel-tint);z-index:3}
+.preview-car-area .vehicle-png-art{width:100%;height:100%;min-height:115px}
+.vehicle-card .vehicle-png-art{height:100%;min-height:88px}
+/* Cards minimalistas com indicador real da cor — v22.7 */
+.vehicle-card{min-height:145px;padding:16px 17px 14px;background:linear-gradient(145deg,#1c2b39,#15212c)}
+.vehicle-card:after{display:none}.minimal-card-head{display:flex;align-items:center;gap:12px;position:relative;z-index:2}.vehicle-card .minimal-card-head .car-logo{display:grid;width:43px;height:43px}.minimal-card-title{min-width:0;flex:1}.vehicle-card .minimal-card-title .car-model{font-size:23px;margin:0 0 4px;max-width:none;display:flex;align-items:center;gap:8px}.vehicle-card .minimal-card-title .car-brand{font-size:9px;letter-spacing:1px}.vehicle-color-dot{display:inline-block;width:13px;height:13px;flex:none;border-radius:50%;border:1px solid #ffffff70;box-shadow:0 0 0 2px #ffffff0b}.color-branco{background:#f4f4f2}.color-prata{background:linear-gradient(135deg,#e3e6e9,#8e969e)}.color-cinza{background:#777d84}.color-grafite{background:#383d43}.color-preto{background:#111315}.color-azul{background:#174a91}.vehicle-use{font:9px 'DM Mono';color:var(--accent);border:1px solid #e8a84a55;border-radius:20px;padding:5px 7px;white-space:nowrap}.vehicle-card .car-meta{margin-top:20px;justify-content:space-between;flex-wrap:wrap}
+.fuel-summary{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:18px}.fuel-summary article,.drive-stats article{background:#ffffff08;border:1px solid var(--line);border-radius:11px;padding:14px}.fuel-summary span,.drive-stats span{display:block;font:9px 'DM Mono';color:var(--muted);letter-spacing:.7px}.fuel-summary strong{display:block;margin-top:7px;font-size:16px}.drive-dashboard{display:grid;grid-template-columns:180px 1fr;gap:14px;align-items:center}.speed-gauge{width:170px;height:170px;border-radius:50%;border:8px solid #263b4b;box-shadow:inset 0 0 0 2px #e8a84a55;display:flex;flex-direction:column;align-items:center;justify-content:center}.speed-gauge strong{font-size:54px;line-height:1}.speed-gauge span{font:11px 'DM Mono';color:var(--accent)}.speed-gauge small{font-size:9px;color:var(--muted);margin-top:7px}.drive-stats{display:grid;gap:9px}.drive-stats b{display:block;margin-top:7px;font-size:16px}.player-card{margin-top:18px;padding:18px;border:1px solid var(--line);border-radius:13px;background:linear-gradient(140deg,#1c2b39,#121d28)}.player-card h3{margin:0;font-size:18px}.player-card p:not(.eyebrow){color:var(--muted);font-size:11px}.player-controls{display:flex;gap:10px;margin:14px 0}.player-controls button{width:42px;height:38px;border-radius:9px;border:1px solid var(--line);background:#ffffff0b;color:var(--text);font-size:15px}.player-controls button:nth-child(2){background:var(--accent);color:#111923}.player-card>small{font-size:9px;color:var(--muted)}
+@media(max-width:620px){.vehicle-card{min-height:130px}.vehicle-card .minimal-card-head .car-logo{width:36px;height:36px;padding:5px}.vehicle-card .minimal-card-title .car-model{font-size:19px}.vehicle-use{font-size:8px;padding:4px 6px}.fuel-summary{gap:6px}.fuel-summary article{padding:10px 8px}.fuel-summary strong{font-size:12px}.drive-dashboard{grid-template-columns:120px 1fr;gap:9px}.speed-gauge{width:116px;height:116px;border-width:6px}.speed-gauge strong{font-size:40px}.drive-stats article{padding:10px}.drive-stats b{font-size:12px}}
+
+/* Ajuste exclusivo de posicionamento dos elementos dos cards em telas estreitas. */
+@media(max-width:620px){
+  .vehicle-card .minimal-card-head{
+    display:grid;
+    grid-template-columns:36px minmax(0,1fr);
+    grid-template-rows:auto auto;
+    column-gap:9px;
+    row-gap:5px;
+    align-items:center;
+    min-width:0;
+  }
+  .vehicle-card .minimal-card-head > .car-logo{
+    grid-column:1;
+    grid-row:1 / span 2;
+    width:36px;
+    height:36px;
+    min-width:36px;
+    flex:none;
+  }
+  .vehicle-card .minimal-card-title{
+    grid-column:2;
+    grid-row:1;
+    min-width:0;
+    width:100%;
+  }
+  .vehicle-card .minimal-card-title .car-model{
+    display:flex;
+    align-items:center;
+    gap:6px;
+    white-space:nowrap;
+    overflow-wrap:normal;
+    word-break:normal;
+    max-width:100%;
+    font-size:clamp(15px,4.3vw,19px);
+    letter-spacing:-.5px;
+    line-height:1.15;
+  }
+  .vehicle-card .minimal-card-title .car-brand{
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+  }
+  .vehicle-card .minimal-card-head .vehicle-use{
+    grid-column:2;
+    grid-row:2;
+    justify-self:start;
+    font-size:8px;
+    padding:3px 6px;
+  }
+}
+.vehicle-card .minimal-card-title .car-model{overflow-wrap:normal;word-break:normal}
+/* Mantém os logos centralizados sem alterar seus arquivos ou fontes. */
+.detail-logo .car-logo,.preview-logo{flex-shrink:0;display:grid;place-items:center}
+.detail-logo .car-logo img,.preview-logo img{display:block;width:100%;height:100%;object-fit:contain}
+
+/* Navegação horizontal adequada para celular: as abas rolam sem comprimir os rótulos. */
+.tabs{
+  display:flex;
+  flex-wrap:nowrap;
+  gap:22px;
+  max-width:100%;
+  overflow-x:auto;
+  overflow-y:hidden;
+  -webkit-overflow-scrolling:touch;
+  overscroll-behavior-x:contain;
+  scrollbar-width:thin;
+  scrollbar-color:#526273 transparent;
+  touch-action:pan-x;
+  scroll-snap-type:x proximity;
+}
+.tabs::-webkit-scrollbar{height:4px}
+.tabs::-webkit-scrollbar-track{background:transparent}
+.tabs::-webkit-scrollbar-thumb{background:#526273;border-radius:8px}
+.tabs .tab{
+  flex:0 0 auto;
+  white-space:nowrap;
+  scroll-snap-align:start;
+}
+@media(max-width:620px){
+  .tabs{gap:20px;margin-left:-2px;margin-right:-2px;padding:0 2px 2px}
+  .tabs .tab{padding:0 2px 13px;min-height:42px}
+}
+
+/* Em celulares, cada veículo ocupa uma linha para preservar a leitura dos cards. */
+@media(max-width:620px){
+  .vehicle-grid{grid-template-columns:minmax(0,1fr);gap:12px}
+  .vehicle-card{width:100%;min-width:0}
+  .vehicle-card .minimal-card-head{grid-template-columns:43px minmax(0,1fr);column-gap:12px}
+  .vehicle-card .minimal-card-head > .car-logo{width:43px;height:43px;min-width:43px}
+  .vehicle-card .minimal-card-title .car-model{font-size:clamp(18px,5vw,22px)}
+}
+
+/* Prévia do cadastro: logo à esquerda e informações à direita, sem ilustração */
+#vehiclePreview.preview{display:flex;align-items:center;gap:16px;text-align:left;padding:16px;min-height:112px}
+#vehiclePreview .preview-car-area{width:64px;height:64px;min-width:64px;flex:0 0 64px;display:grid;place-items:center;overflow:hidden}
+#vehiclePreview .preview-car-area .car-placeholder{display:none!important}
+#vehiclePreview .preview-car-area>img{width:64px;height:64px;object-fit:cover;border-radius:10px}
+#vehiclePreview .preview-car-logo{position:static;inset:auto;width:58px;height:58px;opacity:1;filter:none;display:grid;place-items:center}
+#vehiclePreview .preview-car-logo img{width:100%;height:100%;object-fit:contain;filter:none!important}
+#vehiclePreview .preview-info{flex:1;min-width:0;padding:0 4px}
+#vehiclePreview .preview-brand{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#vehiclePreview .preview-model{font-size:clamp(21px,5vw,26px);line-height:1.15;overflow-wrap:anywhere}
+#vehiclePreview .preview-year{margin-top:5px}
+
+
+/* Correção definitiva do empilhamento dos cards no celular — v22.7.5 */
+@media screen and (max-width: 700px){
+  #vehicleGrid.vehicle-grid{
+    display:grid !important;
+    grid-template-columns:minmax(0,1fr) !important;
+    grid-auto-flow:row !important;
+    gap:14px !important;
+    width:100% !important;
+  }
+  #vehicleGrid.vehicle-grid > .vehicle-card{
+    display:block !important;
+    width:100% !important;
+    min-width:0 !important;
+    max-width:100% !important;
+  }
+}
+
+/* v22.7.6 — layout mobile-first: elimina overflow e adapta todos os componentes */
+html{width:100%;max-width:100%;overflow-x:hidden;scrollbar-gutter:stable}
+body{width:100%;max-width:100%;overflow-x:hidden}
+img,svg,video,canvas{max-width:100%}
+button,input,select,textarea{font:inherit;max-width:100%}
+.shell,.topbar,.panel,.hero,.stats,.section-head,.data-tools{min-width:0;max-width:100%}
+.panel[hidden]{display:none!important}
+@media screen and (max-width:700px){
+  .topbar{width:100%;height:62px;padding:0 16px;gap:10px}
+  .brand{min-width:0;gap:9px;font-size:11px;letter-spacing:1px}
+  .brand-mark{width:38px;height:38px;flex:0 0 38px}
+  .install-btn{flex:0 0 auto;padding:9px 10px;font-size:11px}
+  .shell{width:100%;max-width:100%;margin:0;padding:24px 16px max(24px,env(safe-area-inset-bottom))}
+  .hero{width:100%;min-height:0;padding:10px 0 24px;gap:10px;align-items:center}
+  .hero>div:first-child{min-width:0;flex:1}
+  .hero h1{font-size:clamp(38px,10vw,52px);letter-spacing:-2px;line-height:1}
+  .hero-art{width:clamp(76px,22vw,112px);height:clamp(76px,22vw,112px);flex:0 0 auto;margin:0;font-size:clamp(30px,8vw,42px)}
+  .sub{max-width:100%;font-size:12px;line-height:1.55;margin-top:12px}
+  .voice-assistant-btn{max-width:100%;width:100%;padding:9px;gap:9px}
+  .voice-assistant-btn>span:last-child{min-width:0}
+  .voice-assistant-btn b{font-size:12px}
+  .voice-assistant-btn small{font-size:10px;white-space:normal}
+  .voice-inline{width:100%;max-width:100%}
+  .stats{width:100%;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:0 0 24px}
+  .stats article{min-width:0;padding:11px 9px}
+  .stats span{font-size:clamp(7px,1.8vw,9px);letter-spacing:.25px;line-height:1.35;overflow-wrap:anywhere}
+  .stats strong{font-size:clamp(14px,4vw,18px);overflow-wrap:anywhere}
+  .tabs{width:100%;max-width:100%;margin:0 0 22px;gap:18px;padding:0 0 3px;overscroll-behavior-inline:contain}
+  .tabs .tab{flex:0 0 auto;min-height:44px;padding:0 1px 12px;font-size:12px;white-space:nowrap}
+  .panel{width:100%;min-width:0}
+  .section-head{display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px;margin-bottom:16px}
+  .section-head>div{min-width:0;flex:1 1 140px}
+  .section-head h2{font-size:22px;overflow-wrap:anywhere}
+  .section-head>.primary{flex:0 0 auto;max-width:100%;font-size:11px;padding:11px 12px;white-space:nowrap}
+  .vehicle-grid,#vehicleGrid.vehicle-grid{display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-auto-flow:row!important;gap:12px;width:100%;min-width:0}
+  .vehicle-card,#vehicleGrid>.vehicle-card{width:100%!important;min-width:0!important;max-width:100%!important;min-height:0;padding:15px 14px;transform:none}
+  .vehicle-card .minimal-card-head{display:grid;grid-template-columns:42px minmax(0,1fr);column-gap:11px;align-items:center;min-width:0}
+  .vehicle-card .minimal-card-head>.car-logo{width:42px;height:42px;min-width:42px;max-width:42px}
+  .vehicle-card .minimal-card-title{min-width:0;width:100%}
+  .vehicle-card .minimal-card-title .car-model{max-width:100%;font-size:clamp(18px,5vw,22px);white-space:normal;overflow-wrap:anywhere;word-break:normal;line-height:1.15}
+  .vehicle-card .minimal-card-title .car-brand{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+  .vehicle-card .car-meta{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:14px;padding-top:11px;font-size:9px}
+  .maintenance-list,.pending-list{width:100%;min-width:0;display:grid;gap:10px}
+  .maintenance-item,.pending-item{width:100%;min-width:0;max-width:100%;gap:10px;flex-wrap:wrap}
+  .maintenance-item>div,.pending-item-main{min-width:0;flex:1 1 150px;overflow-wrap:anywhere}
+  .maintenance-item strong{white-space:normal}
+  .pending-summary{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+  .pending-summary>div{min-width:0;padding:11px 8px}
+  .pending-summary strong{font-size:clamp(14px,4vw,19px);overflow-wrap:anywhere}
+  .pending-summary span{font-size:8px;line-height:1.35;overflow-wrap:anywhere}
+  .pending-filters{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .fuel-summary{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+  .fuel-summary article{min-width:0;padding:11px 8px}
+  .fuel-summary span{font-size:8px;line-height:1.35;overflow-wrap:anywhere}
+  .fuel-summary strong{font-size:clamp(11px,3.2vw,15px);overflow-wrap:anywhere}
+  .drive-dashboard{grid-template-columns:minmax(0,112px) minmax(0,1fr);gap:10px;width:100%}
+  .speed-gauge{width:min(28vw,112px);height:min(28vw,112px);min-width:88px;min-height:88px;border-width:6px}
+  .speed-gauge strong{font-size:clamp(30px,9vw,40px)}
+  .drive-stats{min-width:0}
+  .drive-stats article{min-width:0;padding:10px}
+  .drive-stats span{font-size:8px;line-height:1.3;overflow-wrap:anywhere}
+  .drive-stats b{font-size:13px;overflow-wrap:anywhere}
+  .player-card{width:100%;min-width:0;padding:14px}
+  .player-card h3,.player-card p{overflow-wrap:anywhere}
+  .data-tools{width:100%;padding:14px;gap:12px}
+  .data-tools>div:first-child{min-width:0}
+  .tool-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;gap:8px}
+  .tool-actions>*{min-width:0;width:100%;padding:10px 7px;font-size:11px;overflow-wrap:anywhere}
+  footer{font-size:8px;line-height:1.6;overflow-wrap:anywhere}
+  .dialog{position:fixed;inset:auto;width:calc(100vw - 24px);max-width:520px;max-height:calc(100dvh - 24px);margin:auto;padding:18px 16px;border-radius:16px;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain}
+  .dialog form{width:100%;min-width:0;gap:13px}
+  .dialog-head{gap:10px;align-items:flex-start}
+  .dialog-head>div{min-width:0}
+  .dialog h2{font-size:clamp(20px,6vw,24px);overflow-wrap:anywhere}
+  .dialog label{min-width:0;width:100%}
+  .dialog input,.dialog select,.dialog textarea{min-width:0;width:100%;font-size:16px}
+  .preview{width:100%;min-width:0}
+  #vehiclePreview.preview{gap:12px;padding:13px;min-height:96px}
+  #vehiclePreview .preview-car-area{width:54px;height:54px;min-width:54px;flex-basis:54px}
+  #vehiclePreview .preview-car-logo{width:50px;height:50px}
+  #vehiclePreview .preview-info{min-width:0}
+  #vehiclePreview .preview-model{font-size:clamp(20px,6vw,25px);overflow-wrap:anywhere}
+  .color-options{max-width:100%;flex-wrap:wrap}
+  .detail-actions,.detail-actions-records{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .detail-actions>* ,.detail-actions-records>*{min-width:0;width:100%;font-size:11px;padding:11px 8px}
+}
+@media screen and (max-width:480px){
+  .shell{padding-left:13px;padding-right:13px}
+  .hero{align-items:flex-start}
+  .hero-art{width:74px;height:74px;font-size:29px;margin-top:18px}
+  .stats article{padding:10px 7px}
+  .stats span{font-size:7px}
+  .section-head{align-items:center}
+  .section-head>.primary{white-space:normal;max-width:45%;line-height:1.3}
+  .two-fields{grid-template-columns:minmax(0,1fr);gap:12px}
+  .pending-summary{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .drive-dashboard{grid-template-columns:1fr;justify-items:center}
+  .drive-stats{width:100%;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+  .drive-stats article{padding:9px 7px}
+  .drive-stats b{font-size:11px}
+  .player-controls{justify-content:center}
+  .detail-actions,.detail-actions-records{grid-template-columns:1fr}
+}
+@media screen and (max-width:360px){
+  .topbar{padding-left:11px;padding-right:11px}
+  .shell{padding-left:10px;padding-right:10px}
+  .hero-art{display:none}
+  .stats{gap:5px}
+  .stats article{padding:9px 6px}
+  .tabs{gap:15px}
+  .vehicle-card{padding:13px 11px}
+  .vehicle-card .minimal-card-head{grid-template-columns:36px minmax(0,1fr);column-gap:8px}
+  .vehicle-card .minimal-card-head>.car-logo{width:36px;height:36px;min-width:36px}
+  .tool-actions{grid-template-columns:1fr}
+}
+
+
+/* v22.7.7 — logos monocromáticos brancos, sem placas de fundo */
+.car-logo,
+.detail-brand-logo,
+.preview-logo,
+.preview-logo-inner,
+#vehiclePreview .preview-car-logo{
+  background:transparent !important;
+  border:0 !important;
+  border-radius:0 !important;
+  box-shadow:none !important;
+}
+.car-logo img,
+.detail-brand-logo img,
+.preview-logo img,
+.preview-logo-inner img,
+#vehiclePreview .preview-car-logo img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  filter:brightness(0) invert(1) !important;
+  opacity:1 !important;
+}
+.car-logo .fallback,
+.detail-brand-logo .fallback,
+.preview-logo .fallback,
+.preview-logo-inner .fallback{
+  color:#fff !important;
+  background:transparent !important;
+}
+
+
+/* v22.7.9 — emblemas locais corrigidos e cache-bust dos arquivos de marca */
+.car-logo img, .detail-brand-logo img, .preview-logo img, .preview-logo-inner img{object-fit:contain;max-width:100%;max-height:100%}
+
+/* Seletor visual de ano - v22.8.0 */
+.year-picker-trigger{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 14px;border:1px solid var(--line,#34414e);border-radius:12px;background:var(--surface,#17232f);color:var(--text,#f4f6f8);font:inherit;font-weight:700;text-align:left;cursor:pointer}
+.year-picker-trigger span:last-child{color:var(--accent,#f4c542);font-size:1.2rem}
+.year-picker{margin:10px 0 16px;padding:14px;border:1px solid var(--line,#34414e);border-radius:14px;background:var(--surface,#17232f)}
+.year-picker[hidden]{display:none}
+.year-picker-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.year-picker-head h3{margin:0;font-size:1.05rem}.year-picker-note{font-size:.82rem;color:var(--muted,#a6b1bc);margin:8px 0 12px}
+.year-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;max-height:240px;overflow:auto;padding:2px;overscroll-behavior:contain}
+.year-option{min-height:40px;border:1px solid var(--line,#34414e);border-radius:9px;background:#111c27;color:var(--text,#f4f6f8);font:inherit;font-weight:600;cursor:pointer}
+.year-option:active,.year-option.selected{background:var(--accent,#f4c542);border-color:var(--accent,#f4c542);color:#101923}
+@media(min-width:560px){.year-grid{grid-template-columns:repeat(6,minmax(0,1fr));max-height:280px}}
+
+
+/* v22.8.4 — Combustíveis Inteligentes (web) */
+.smart-fuel{margin:22px 0 26px;padding:17px;border:1px solid var(--line);border-radius:15px;background:linear-gradient(145deg,#1b2936,#121d28)}
+.smart-fuel-heading,.fuel-source-tools{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.smart-fuel-heading h3,.fuel-history-head h3{margin:3px 0 5px;font-size:20px;color:var(--text)}
+.smart-fuel-sub{margin:0;color:var(--muted);font-size:11px;line-height:1.5}
+.fuel-controls{display:grid;grid-template-columns:1.3fr .8fr auto;align-items:end;gap:10px;margin:16px 0}
+.fuel-controls label,.communityFuelForm label{display:grid;gap:6px;font-size:11px;color:var(--muted)}
+.fuel-controls select,.smart-fuel input,.smart-fuel select{width:100%;min-width:0;padding:11px 12px;border:1px solid var(--line);border-radius:9px;background:#101923;color:var(--text);font:inherit}
+.fuel-map{height:340px;width:100%;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#101923;z-index:0}
+.fuel-map-status{margin:9px 0 14px;color:var(--muted);font-size:10px;line-height:1.5}
+.fuel-source-tools{padding:13px 0;border-top:1px solid var(--line)}
+.fuel-source-tools>div{display:grid;gap:4px;min-width:0}.fuel-source-tools b{font-size:12px;color:var(--text)}.fuel-source-tools small{font-size:10px;color:var(--muted);line-height:1.45}
+.fuel-source-tools .file-label,.fuel-source-tools button{flex:0 0 auto;white-space:nowrap}
+.fuel-price-tabs{display:flex;gap:8px;margin:12px 0;overflow:auto}
+.fuel-price-tab{padding:8px 13px;border:1px solid var(--line);border-radius:20px;background:#ffffff08;color:var(--muted);font-size:10px;white-space:nowrap}
+.fuel-price-tab.active{background:var(--accent);border-color:var(--accent);color:#101923;font-weight:700}
+.smart-fuel-results{display:grid;gap:9px}
+.smart-price-card{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px;border:1px solid var(--line);border-radius:11px;background:#ffffff06}
+.smart-price-main{min-width:0;display:grid;gap:4px}.smart-price-main b{font-size:12px;color:var(--text)}.smart-price-main small{font-size:10px;color:var(--muted);line-height:1.4}
+.smart-price-value{text-align:right;flex:0 0 auto}.smart-price-value strong{display:block;font-size:18px;color:var(--accent)}.smart-price-value small{display:block;font-size:9px;color:var(--muted)}
+.fuel-source-badge{display:inline-flex;width:max-content;padding:3px 7px;border-radius:20px;background:#ffffff12;color:#c6d3df;font-size:8px;font-weight:700;letter-spacing:.4px}
+.fuel-source-badge.community{background:#234538;color:#a9e6c3}.fuel-data-note{margin:14px 0 0;color:var(--muted);font-size:9px;line-height:1.55}
+.fuel-history-head{margin:25px 0 12px}.fuel-history-head h3{font-size:16px}
+.maplibregl-map{font:12px 'DM Sans',sans-serif}.maplibregl-ctrl-group{background:#172431!important;border:1px solid #344452!important}.maplibregl-ctrl-group button{filter:invert(.88)}.maplibregl-ctrl-attrib{background:#101923d9!important;color:#aab7c2!important;font-size:8px!important}.maplibregl-ctrl-attrib a{color:#e8a84a!important}.maplibregl-popup-content{background:#172431;color:#f4f6f8;border:1px solid #344452;border-radius:12px;padding:12px}.maplibregl-popup-close-button{color:#fff;font-size:18px}.maplibregl-popup-tip{border-top-color:#172431!important;border-bottom-color:#172431!important}.mg-user-pin{width:22px;height:22px;border:3px solid #fff;border-radius:50%;background:#e8a84a;box-shadow:0 0 0 7px #e8a84a44;display:grid;place-items:center}.mg-user-pin span{width:5px;height:5px;background:#172431;border-radius:50%}.mg-station-marker{border:1px solid #fff;border-radius:9px;padding:5px 8px;min-width:34px;background:#263746;color:#fff;box-shadow:0 3px 12px #0008;display:grid;justify-items:center;gap:1px;font:700 10px 'DM Sans',sans-serif;cursor:pointer}.mg-station-marker.has-price{background:#e8a84a;color:#172431;border-color:#ffe0a5}.mg-station-marker.no-price{border-radius:50%;width:34px;height:34px;padding:0;font-size:16px}.marker-price{font-size:12px;line-height:1.1}.marker-fuel{font-size:8px;line-height:1}.mg-station-popup{display:grid;gap:5px;min-width:180px}.mg-station-popup b{font-size:13px}.mg-station-popup span,.mg-station-popup small{color:#aebdca;font-size:10px}.mg-station-popup strong{font-size:18px;color:#e8a84a}.mg-station-popup button{margin-top:5px;padding:8px;border:0;border-radius:8px;background:#e8a84a;color:#172431;font-weight:700}.fuel-map-legend{display:flex;gap:15px;flex-wrap:wrap;padding:8px 2px 2px;color:var(--muted);font-size:9px}.fuel-map-legend span{display:flex;align-items:center;gap:5px}.legend-dot{width:8px;height:8px;border-radius:50%;display:inline-block}.legend-dot.user{background:#e8a84a;box-shadow:0 0 0 3px #e8a84a44}.legend-dot.station{background:#7e91a2}.legend-price{font-size:8px;font-style:normal;padding:2px 4px;border-radius:4px;background:#e8a84a;color:#172431}
+@media(max-width:620px){.smart-fuel{padding:13px}.smart-fuel-heading{align-items:flex-start;flex-wrap:wrap}.smart-fuel-heading h3{font-size:18px}.fuel-controls{grid-template-columns:1fr 1fr}.fuel-controls button{grid-column:1/-1;width:100%}.fuel-map{height:300px}.fuel-source-tools{align-items:flex-start;flex-wrap:wrap}.fuel-source-tools .file-label,.fuel-source-tools button{width:100%;text-align:center}.smart-price-card{align-items:flex-start}.smart-price-value strong{font-size:16px}}

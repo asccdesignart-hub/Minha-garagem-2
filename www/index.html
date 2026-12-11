@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101923"><meta name="description" content="Controle seus veículos, manutenções e gastos.">
+  <link rel="manifest" href="manifest.json"><link rel="icon" type="image/png" sizes="64x64" href="icons/favicon.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png"><link rel="stylesheet" href="styles.css?v=22.8.9-android">
+  <title>Minha Garagem</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.css">
+</head>
+<body>
+
+<div class="intro-screen" id="introScreen" aria-modal="true" role="dialog" aria-labelledby="introTitle">
+  <div class="intro-card">
+    <div class="intro-brand"><img class="intro-mark" src="icons/brand-car.png?v=22.8.9-android" alt="Gol G4 em silhueta"><span>MINHA <b>GARAGEM</b></span></div>
+    <div class="intro-visual" aria-hidden="true">
+      <div class="intro-orbit orbit-one"></div><div class="intro-orbit orbit-two"></div>
+      <svg viewBox="0 0 360 150"><path d="M35 101 L52 70 Q60 59 80 56 L117 49 L151 20 Q160 12 177 12 H245 Q259 12 269 26 L298 62 L322 72 Q333 77 336 91 L340 111 H24 L28 105 Z" fill="currentColor"/><path d="M128 52 L159 25 Q165 20 178 20 H239 Q250 20 258 31 L280 61 Z" fill="#101923" opacity=".82"/><circle cx="91" cy="109" r="22" fill="#101923" stroke="#91a0ad" stroke-width="7"/><circle cx="279" cy="109" r="22" fill="#101923" stroke="#91a0ad" stroke-width="7"/></svg>
+    </div>
+    <p class="eyebrow">BEM-VINDO À SUA GARAGEM</p>
+    <h1 id="introTitle">Seu carro.<br><em>Seu cuidado.</em></h1>
+    <p class="intro-copy">Organize seus veículos, acompanhe manutenções e tenha os gastos sempre à mão.</p>
+    <div class="intro-features">
+      <div><span>01</span><p><b>Seus veículos</b><small>Modelos, cores e detalhes</small></p></div>
+      <div><span>02</span><p><b>Manutenção em dia</b><small>Histórico de serviços e despesas</small></p></div>
+      <div><span>03</span><p><b>Seus dados com você</b><small>Backup para guardar seus registros</small></p></div>
+    </div>
+    <button class="primary intro-enter" id="enterGarageBtn" type="button" onclick="(function(){var intro=document.getElementById('introScreen');var remember=document.getElementById('dontShowIntro');if(remember&&remember.checked){try{localStorage.setItem('mg_intro_seen','1')}catch(e){}}if(intro){intro.classList.add('is-hidden');intro.setAttribute('aria-hidden','true')}})()">Entrar na minha garagem <span>→</span></button>
+    <label class="intro-remember"><input type="checkbox" id="dontShowIntro"> Não mostrar novamente</label>
+  </div>
+</div>
+
+<header class="topbar"><a class="brand" href="#"><img class="brand-mark" src="icons/brand-car.png?v=22.8.9-android" alt=""><span>MINHA <b>GARAGEM</b><small>SEU CARRO, SEU CONTROLE</small></span></a><button id="installBtn" class="install-btn" hidden>Instalar app</button></header>
+<main class="shell">
+  <section class="hero"><div><p class="eyebrow">PAINEL DA GARAGEM</p><h1>Seu carro em<br><em>dia.</em></h1><p class="sub">Acompanhe veículos, manutenções e despesas em um só lugar.</p>
+  <button id="voiceAssistantBtn" class="voice-assistant-btn" type="button" aria-label="Começar comando de voz"><span class="voice-mic">🎙</span><span><b>Comando de voz</b><small>Toque e fale — sem abrir outra tela</small></span></button>
+  <div id="voiceInline" class="voice-inline" hidden><p id="voiceStatus" class="voice-status" aria-live="polite">Preparando microfone...</p><div id="voiceTranscriptWrap" hidden><label class="voice-transcript-label" for="voiceTranscript">Comando reconhecido</label><textarea id="voiceTranscript" rows="2" placeholder="Digite seu comando"></textarea><button id="interpretVoiceBtn" class="secondary" type="button">Interpretar</button></div><div id="voiceResult" class="voice-result" hidden aria-live="polite"></div><button id="confirmVoiceBtn" class="primary voice-confirm" type="button" hidden>Confirmar e salvar</button></div></div><div class="hero-art"><div class="orbit"></div><span>MG</span></div></section>
+  <section class="stats"><article><span>VEÍCULOS</span><strong id="vehicleCount">0</strong></article><article><span>MANUTENÇÕES</span><strong id="maintenanceCount">0</strong></article><article><span>GASTOS REGISTRADOS</span><strong id="totalSpent">R$ 0,00</strong></article></section>
+  <nav class="tabs"><button class="tab active" data-tab="garage">Minha garagem</button><button class="tab" data-tab="maintenance">Manutenções</button><button class="tab" data-tab="pending">Pendências</button><button class="tab" data-tab="fuel">Abastecimentos</button><button class="tab" data-tab="dashboard">Painel</button></nav>
+  <section id="garagePanel" class="panel">
+    <div class="section-head"><div><p class="eyebrow">SEUS VEÍCULOS</p><h2>Garagem</h2></div><button id="newVehicleBtn" class="primary">＋ Adicionar carro</button></div>
+    <div id="vehicleGrid" class="vehicle-grid"></div>
+    <div id="emptyGarage" class="empty"><div class="empty-icon">＋</div><h3>Sua garagem começa aqui</h3><p>Cadastre seu primeiro veículo para acompanhar tudo sobre ele.</p><button class="primary" id="emptyAddBtn">Adicionar veículo</button></div>
+  </section>
+  <section id="maintenancePanel" class="panel" hidden>
+    <div class="section-head"><div><p class="eyebrow">CUIDADOS E PERSONALIZAÇÃO</p><h2>Meu veículo</h2></div><button id="newMaintenanceBtn" class="primary">＋ Adicionar</button></div>
+    <div class="record-tabs" role="tablist" aria-label="Tipo de registro">
+      <button class="record-tab active" data-record-tab="maintenance" type="button">Manutenções <span id="maintenanceOnlyCount">0</span></button>
+      <button class="record-tab" data-record-tab="upgrade" type="button">Aprimoramentos <span id="upgradeCount">0</span></button>
+    </div>
+    <p class="record-hint" id="recordHint">Acompanhe o que precisa de revisão, troca ou reparo.</p>
+    <div id="maintenanceList" class="maintenance-list"></div>
+    <div id="emptyMaintenance" class="empty"><div class="empty-icon">⌁</div><h3>Nenhum registro ainda</h3><p>Adicione manutenções, melhorias estéticas, peças e acessórios do seu veículo.</p></div>
+  </section>
+  <section id="pendingPanel" class="panel" hidden>
+    <div class="section-head"><div><p class="eyebrow">O QUE PRECISA DE ATENÇÃO</p><h2>Pendências</h2></div><button id="newPendingBtn" class="primary">＋ Nova pendência</button></div>
+    <div class="pending-summary"><div><strong id="pendingOpenCount">0</strong><span>EM ABERTO</span></div><div><strong id="pendingDoneCount">0</strong><span>RESOLVIDAS</span></div><div><strong id="pendingEstimate">R$ 0,00</strong><span>VALOR ESTIMADO</span></div></div>
+    <div class="pending-filters"><button class="pending-filter active" data-pending-filter="open">Em aberto</button><button class="pending-filter" data-pending-filter="done">Resolvidas</button><button class="pending-filter" data-pending-filter="all">Todas</button></div>
+    <div id="pendingList" class="pending-list"></div>
+    <div id="emptyPending" class="empty"><div class="empty-icon">✓</div><h3>Nenhuma pendência por aqui</h3><p>Registre algo que precisa de atenção no seu veículo.</p><button class="primary" id="emptyPendingAdd">Adicionar pendência</button></div>
+  </section>
+  <section id="fuelPanel" class="panel" hidden>
+    <div class="section-head"><div><p class="eyebrow">CONSUMO E DESPESAS</p><h2>Abastecimentos</h2></div><button id="newFuelBtn" class="primary">＋ Registrar</button></div>
+    <div class="fuel-summary"><article><span>TOTAL ABASTECIDO</span><strong id="fuelTotal">R$ 0,00</strong></article><article><span>LITROS</span><strong id="fuelLiters">0,0 L</strong></article><article><span>PREÇO MÉDIO</span><strong id="fuelAverage">R$ 0,00/L</strong></article></div>
+    <section class="smart-fuel" aria-labelledby="smartFuelTitle">
+      <div class="smart-fuel-heading"><div><p class="eyebrow">PESQUISA NA REGIÃO</p><h3 id="smartFuelTitle">Combustíveis Inteligentes</h3><p class="smart-fuel-sub">Encontre postos próximos e compare preços disponíveis.</p></div><button id="fuelLocateBtn" class="secondary" type="button">Usar minha localização</button></div>
+      <div class="fuel-controls"><label>Combustível<select id="smartFuelType"><option value="Gasolina comum">Gasolina comum</option><option value="Gasolina aditivada">Gasolina aditivada</option><option value="Etanol">Etanol</option><option value="Diesel">Diesel</option><option value="Diesel S10">Diesel S10</option><option value="GNV">GNV</option></select></label><label>Distância<select id="fuelRadius"><option value="3000">3 km</option><option value="5000" selected>5 km</option><option value="10000">10 km</option><option value="20000">20 km</option></select></label><button id="fuelSearchBtn" class="primary" type="button">Buscar postos</button></div>
+      <div id="fuelMap" class="fuel-map" role="application" aria-label="Mapa de postos próximos"></div><div class="fuel-map-legend"><span><i class="legend-dot user"></i> Você</span><span><i class="legend-dot station"></i> Posto</span><span><i class="legend-price">R$</i> Preço informado</span></div>
+      <p id="fuelMapStatus" class="fuel-map-status" aria-live="polite">Ative sua localização para encontrar postos próximos.</p>
+      <div class="fuel-source-tools"><div><b>Preços oficiais da ANP</b><small>Importe a planilha de preços por posto. A data da coleta será exibida.</small></div><label class="secondary file-label">Importar planilha ANP<input id="anpFileInput" type="file" accept=".csv,.xlsx,.xls"></label></div>
+      <p id="anpImportStatus" class="fuel-map-status" aria-live="polite">Nenhuma planilha oficial importada nesta instalação.</p>
+      <div class="fuel-source-tools community-tools"><div><b>Preço informado por motorista</b><small>Contribuição local, separada dos dados oficiais.</small></div><button id="addCommunityPriceBtn" class="secondary" type="button">＋ Informar preço</button></div>
+      <div class="fuel-price-tabs"><button class="fuel-price-tab active" data-price-source="all" type="button">Todos</button><button class="fuel-price-tab" data-price-source="anp" type="button">ANP</button><button class="fuel-price-tab" data-price-source="community" type="button">Motoristas</button></div>
+      <div id="smartFuelResults" class="smart-fuel-results"><div class="empty"><h3>Pesquise postos próximos</h3><p>Os preços só aparecem quando houver informação válida para o posto e combustível selecionados.</p></div></div>
+      <p class="fuel-data-note">Os dados da ANP são de pesquisas periódicas, não preços em tempo real. Os preços colaborativos ficam salvos neste aparelho e não são compartilhados com outros usuários.</p>
+    </section>
+    <div class="fuel-history-head"><h3>Meu histórico de abastecimentos</h3></div>
+    <div id="fuelList" class="maintenance-list"></div><div id="fuelEmpty" class="empty"><h3>Nenhum abastecimento registrado</h3><p>Registre o primeiro para acompanhar consumo e gastos.</p></div>
+  </section>
+  <section id="dashboardPanel" class="panel" hidden>
+    <div class="section-head"><div><p class="eyebrow">CENTRAL DO VEÍCULO</p><h2>Painel</h2></div><button id="gpsStartBtn" class="primary">Ativar GPS</button></div>
+    <div class="drive-dashboard"><div class="speed-gauge"><strong id="gpsSpeed">0</strong><span>KM/H</span><small id="gpsStatus">GPS desligado</small></div><div class="drive-stats"><article><span>VELOCIDADE MÁXIMA</span><b id="gpsMax">0 km/h</b></article><article><span>DISTÂNCIA DA VIAGEM</span><b id="gpsDistance">0,0 km</b></article><article><span>TEMPO DE VIAGEM</span><b id="gpsDuration">00:00</b></article></div></div>
+    <div class="player-card"><div><p class="eyebrow">MÍDIA DO APARELHO</p><h3 id="mediaTitle">Nenhuma mídia identificada</h3><p id="mediaArtist">Abra seu aplicativo de música para iniciar a reprodução.</p></div><div class="player-controls"><button id="mediaPrev" type="button" aria-label="Faixa anterior">|◀</button><button id="mediaPlay" type="button" aria-label="Reproduzir ou pausar">▶</button><button id="mediaNext" type="button" aria-label="Próxima faixa">▶|</button></div><small id="mediaHint">O controle de outros aplicativos depende da integração nativa Android.</small></div>
+  </section>
+  <dialog id="fuelDialog" class="dialog"><form id="fuelForm" method="dialog"><div class="dialog-head"><div><p class="eyebrow">REGISTRO DE COMBUSTÍVEL</p><h2>Novo abastecimento</h2></div><button type="button" class="close" data-close="fuelDialog">×</button></div>
+    <label>Veículo<select id="fuelVehicle" required></select></label><label>Posto<input id="fuelStation" maxlength="80" placeholder="Nome do posto"></label><div class="two-fields"><label>Data<input id="fuelDate" type="date" required></label><label>Quilometragem<input id="fuelKm" type="number" min="0" required placeholder="Ex.: 145000"></label></div><div class="two-fields"><label>Litros<input id="fuelLitersInput" type="number" min="0.01" step="0.01" required></label><label>Valor total (R$)<input id="fuelCost" type="number" min="0.01" step="0.01" required></label></div><label>Combustível<select id="fuelType"><option>Gasolina</option><option>Etanol</option><option>Diesel</option><option>GNV</option><option>Flex</option><option>Outro</option></select></label><button class="primary full" type="submit">Salvar abastecimento</button></form></dialog>
+  <section class="data-tools"><div><b>Seus dados ficam neste aparelho.</b><small>Faça um backup para não perder seus registros.</small></div><div class="tool-actions"><button id="exportBtn" class="secondary">Exportar backup</button><label class="secondary file-label">Importar backup<input id="importFile" type="file" accept="application/json"></label></div></section>
+  <footer>MINHA GARAGEM <span>•</span> FEITO PARA CUIDAR DO QUE TE LEVA</footer>
+</main>
+<dialog id="communityFuelDialog" class="dialog"><form id="communityFuelForm" method="dialog"><div class="dialog-head"><div><p class="eyebrow">CONTRIBUIÇÃO DA COMUNIDADE</p><h2>Informar preço</h2></div><button type="button" class="close" data-close="communityFuelDialog">×</button></div>
+  <input id="communityStationId" type="hidden"><label>Nome do posto<input id="communityStation" maxlength="90" required placeholder="Ex.: Posto Tigrão"></label>
+  <label>Endereço ou bairro<input id="communityAddress" maxlength="140" required placeholder="Rua, bairro e cidade"></label>
+  <div class="two-fields"><label>Combustível<select id="communityType"><option>Gasolina comum</option><option>Gasolina aditivada</option><option>Etanol</option><option>Diesel</option><option>Diesel S10</option><option>GNV</option></select></label><label>Preço por litro (R$)<input id="communityPrice" type="number" min="0.01" max="99" step="0.001" required placeholder="0,00"></label></div>
+  <label>Quando foi conferido?<input id="communityCheckedAt" type="datetime-local" required></label>
+  <button class="primary full" type="submit">Salvar contribuição</button>
+</form></dialog>
+<dialog id="vehicleDialog" class="dialog"><form id="vehicleForm" method="dialog"><div class="dialog-head"><div><p class="eyebrow">NOVO CADASTRO</p><h2>Adicionar veículo</h2></div><button type="button" class="close" data-close="vehicleDialog">×</button></div>
+  <div class="preview" id="vehiclePreview">
+    <div class="preview-car-area"><div class="car-placeholder" id="previewCarPlaceholder" aria-hidden="true"><svg viewBox="0 0 360 150"><path d="M35 101 L52 70 Q60 59 80 56 L117 49 L151 20 Q160 12 177 12 H245 Q259 12 269 26 L298 62 L322 72 Q333 77 336 91 L340 111 H24 L28 105 Z" fill="currentColor"/><path d="M128 52 L159 25 Q165 20 178 20 H239 Q250 20 258 31 L280 61 Z" fill="#101923" opacity=".82"/><circle cx="91" cy="109" r="22" fill="#101923" stroke="#91a0ad" stroke-width="7"/><circle cx="279" cy="109" r="22" fill="#101923" stroke="#91a0ad" stroke-width="7"/></svg></div><div class="preview-car-logo" id="previewCarLogo"></div></div>
+    <div class="preview-info"><div class="preview-brand" id="previewBrand">VOLKSWAGEN</div><div class="preview-model" id="previewModel">Gol</div><div class="preview-year" id="previewYear">2008</div></div>
+  </div>
+  <label>Montadora<select id="makeSelect" required></select></label>
+  <label>Modelo<select id="modelSelect" required></select></label>
+  <button type="button" class="text-action" id="addModelBtn">＋ Meu modelo não está na lista</button>
+  <label id="customModelWrap" hidden>Nome do modelo<input id="customModelInput" maxlength="50" placeholder="Digite o modelo que não está na lista"></label>
+  <label id="customMakeWrap" hidden>Nome da montadora<input id="customMakeInput" maxlength="40" placeholder="Digite a montadora"></label>
+  <fieldset class="color-field"><legend>Cor da carroceria</legend><div class="color-options color-options-wrap">
+    <label class="color-option"><input type="radio" name="carColor" value="Branco" ><span class="color-dot" style="background:#F4F4F2"></span><span>Branco</span></label>
+    <label class="color-option"><input type="radio" name="carColor" value="Prata" checked><span class="color-dot" style="background:#BFC4C9"></span><span>Prata</span></label>
+    <label class="color-option"><input type="radio" name="carColor" value="Cinza" ><span class="color-dot" style="background:#777D84"></span><span>Cinza</span></label>
+    <label class="color-option"><input type="radio" name="carColor" value="Grafite" ><span class="color-dot" style="background:#383D43"></span><span>Grafite</span></label>
+    <label class="color-option"><input type="radio" name="carColor" value="Preto" ><span class="color-dot" style="background:#111315"></span><span>Preto</span></label>
+    <label class="color-option"><input type="radio" name="carColor" value="Azul" ><span class="color-dot" style="background:#174A91"></span><span>Azul</span></label>
+  </div></fieldset>
+  <div class="two-fields"><label>Vidros<select id="glassColor"><option value="Claro">Claro</option><option value="Médio" selected>Médio</option><option value="Escuro">Escuro</option><option value="Fumê">Fumê</option></select></label><label>Rodas<select id="wheelColor"><option value="Prata" selected>Prata</option><option value="Cinza">Cinza</option><option value="Grafite">Grafite</option><option value="Preta">Preta</option><option value="Branca">Branca</option></select></label></div>
+  <label>Versão / motorização <span class="optional">(opcional, ajuda na consulta técnica)</span><input id="engineInput" maxlength="80" placeholder="Ex.: 1.0 MPI, 1.6 16V, 2.0 turbo"></label>
+  <div class="two-fields"><label>Ano do veículo<button type="button" id="yearPickerTrigger" class="year-picker-trigger" aria-haspopup="dialog" aria-expanded="false"><span id="yearPickerValue">2026</span><span aria-hidden="true">▦</span></button><input id="yearInput" type="hidden" value="2026"><small>Selecione o ano na grade, sem digitar.</small></label><label>Placa <span class="optional">(opcional)</span><input id="plateInput" maxlength="8" placeholder="ABC1D23"></label></div>
+  <div id="yearPicker" class="year-picker" hidden role="dialog" aria-modal="true" aria-labelledby="yearPickerTitle"><div class="year-picker-head"><div><p class="eyebrow">ANO DO VEÍCULO</p><h3 id="yearPickerTitle">Escolha o ano</h3></div><button type="button" id="yearPickerClose" class="close" aria-label="Fechar seletor">×</button></div><div class="year-picker-note" id="yearPickerNote">Toque no ano correspondente ao documento do veículo. A lista mostra somente os anos disponíveis para o modelo selecionado.</div><div id="yearGrid" class="year-grid"></div></div>
+  <label>Quilometragem atual <span class="optional">(opcional)</span><input id="kmInput" type="number" min="0" placeholder="Ex.: 145000"></label>
+  <button class="primary full" type="submit">Salvar veículo</button>
+</form></dialog>
+<dialog id="maintenanceDialog" class="dialog"><form id="maintenanceForm" method="dialog"><div class="dialog-head"><div><p class="eyebrow" id="recordEyebrow">HISTÓRICO DO VEÍCULO</p><h2 id="recordDialogTitle">Registrar manutenção</h2></div><button type="button" class="close" data-close="maintenanceDialog">×</button></div>
+  <label>Veículo<select id="maintenanceVehicle" required></select></label>
+  <label>O que foi feito ou comprado?<input id="serviceInput" placeholder="Ex.: Troca de óleo" required></label>
+  <div id="upgradeCategoryWrap" hidden><label>Categoria<select id="upgradeCategory"><option value="Estética">Estética</option><option value="Peças">Peças</option><option value="Acessórios">Acessórios</option><option value="Conforto">Conforto</option><option value="Tecnologia">Tecnologia</option><option value="Desempenho">Desempenho</option><option value="Segurança">Segurança</option><option value="Outros">Outros</option></select></label></div>
+  <div class="two-fields"><label>Data<input id="dateInput" type="date" required></label><label>Valor (R$)<input id="costInput" type="number" min="0" step="0.01" placeholder="0,00"></label></div>
+  <label id="maintenanceKmWrap">Quilometragem <span class="optional">(opcional)</span><input id="maintenanceKm" type="number" min="0" placeholder="Ex.: 145000"></label>
+  <label>Observações <span class="optional">(opcional)</span><textarea id="notesInput" rows="3" placeholder="Detalhes, marca da peça, acabamento, etc."></textarea></label><button class="primary full" type="submit">Salvar registro</button>
+</form></dialog>
+<dialog id="detailDialog" class="dialog"><div id="detailContent"></div></dialog>
+<dialog id="pendingDialog" class="dialog"><form id="pendingForm" method="dialog"><div class="dialog-head"><div><p class="eyebrow">CUIDADOS DO VEÍCULO</p><h2>Nova pendência</h2></div><button type="button" class="close" data-close="pendingDialog">×</button></div>
+  <label>Veículo<select id="pendingVehicle" required></select></label>
+  <label>O que precisa ser resolvido?<input id="pendingTitle" maxlength="90" placeholder="Ex.: Verificar suspensão" required></label>
+  <div class="two-fields"><label>Categoria<select id="pendingCategory"><option>Mecânica</option><option>Elétrica</option><option>Suspensão</option><option>Pneus e rodas</option><option>Lataria e pintura</option><option>Documentação</option><option>Estética e acessórios</option><option>Outros</option></select></label><label>Prioridade<select id="pendingPriority"><option value="low">Baixa</option><option value="medium" selected>Média</option><option value="high">Alta</option></select></label></div>
+  <div class="two-fields"><label>Prazo desejado<input id="pendingDue" type="date"></label><label>Valor estimado (R$)<input id="pendingCost" type="number" min="0" step="0.01" placeholder="0,00"></label></div>
+  <label>Observações <span class="optional">(opcional)</span><textarea id="pendingNotes" rows="3" placeholder="Detalhes, sintomas ou o que verificar..."></textarea></label>
+  <button class="primary full" type="submit">Salvar pendência</button>
+</form></dialog>
+<script src="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+<script src="app.js?v=22.8.5"></script><script src="enhancements.js?v=22.8.5"></script>
+</body></html>
